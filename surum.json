@@ -1,17 +1,42 @@
 {
-  "version": "5.69",
-  "date": "2026-11-28",
+  "version": "5.70",
+  "date": "2026-11-29",
   "notes": [
-    "Siyer: Şemâil bölümü",
-    "Siyer: Hz. Peygamber'in (s.a.v.) aile ağacı",
-    "Siyer: Buhârî bağlantıları, savaşlar tablosu, yeni adım adım haritalar",
-    "Siyer: Mekke ve Medine'nin tarihî mekânları, zaman çizelgesinde dünya olayları",
-    "Biyografide sahâbîlerin siyerdeki olayları"
+    "Siyer: yeni tasarım (gazveler, savaşlar, aile ağacı, Şemâil)",
+    "Zaman çizelgesi: yakınlaştırma, dönem filtreleri ve dönüm noktaları",
+    "Düzeltmeler ve iyileştirmeler"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Kurulum.exe",
-  "sha256": "86e5bae584d1098c6e005c1366d719278883ff7cc846ca182a605e015d0e67ae",
-  "size": 41765888,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Kurulum.exe",
+  "sha256": "3178aa3828c9817a83ed835d6f7f077806527e0b275113a95b73451deba7da81",
+  "size": 41775616,
   "history": [
+    {
+      "version": "5.69",
+      "date": "2026-11-28",
+      "notes": [
+        "Siyer: Şemâil bölümü",
+        "Siyer: Hz. Peygamber'in (s.a.v.) aile ağacı",
+        "Siyer: Buhârî bağlantıları, savaşlar tablosu, yeni adım adım haritalar",
+        "Siyer: Mekke ve Medine'nin tarihî mekânları, zaman çizelgesinde dünya olayları",
+        "Biyografide sahâbîlerin siyerdeki olayları"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sīra: the Shama'il",
+          "Sīra: the family tree of the Prophet ﷺ",
+          "Sīra: links to al-Bukhari, a table of the battles, new step-by-step maps",
+          "Sīra: the historical places of Mecca and Medina, world events on the timeline",
+          "Biographies: the Companions' events in the sīra"
+        ],
+        "ar": [
+          "السيرة: الشمائل",
+          "السيرة: شجرة أسرة النبي ﷺ",
+          "السيرة: روابط صحيح البخاري وجدول المعارك وخرائط جديدة خطوة بخطوة",
+          "السيرة: الأماكن التاريخية في مكة والمدينة وأحداث العالم في الخط الزمني",
+          "التراجم: أحداث الصحابة في السيرة"
+        ]
+      }
+    },
     {
       "version": "5.68",
       "date": "2026-11-27",
@@ -2318,31 +2343,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.69/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "f5792d5137b5daa44b4bb682c016c0c264b3e9d58eb66ee92fb7755d91c7b507",
-    "size": 15348928
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "d4073b6c5d742ec9d1c9f39fcdae86f5729a97251f046b0760691ddbb10261b9",
+    "size": 15357120
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sīra: the Shama'il",
-      "Sīra: the family tree of the Prophet ﷺ",
-      "Sīra: links to al-Bukhari, a table of the battles, new step-by-step maps",
-      "Sīra: the historical places of Mecca and Medina, world events on the timeline",
-      "Biographies: the Companions' events in the sīra"
+      "Sīra: a new design (campaigns, battles, family tree, Shama'il)",
+      "Timeline: zoom, period filters and turning points",
+      "Fixes and improvements"
     ],
     "ar": [
-      "السيرة: الشمائل",
-      "السيرة: شجرة أسرة النبي ﷺ",
-      "السيرة: روابط صحيح البخاري وجدول المعارك وخرائط جديدة خطوة بخطوة",
-      "السيرة: الأماكن التاريخية في مكة والمدينة وأحداث العالم في الخط الزمني",
-      "التراجم: أحداث الصحابة في السيرة"
+      "السيرة: تصميم جديد (الغزوات والمعارك وشجرة الأسرة والشمائل)",
+      "الخط الزمني: تكبير وتصغير وتصفية الحقب ومحطات فاصلة",
+      "إصلاحات وتحسينات"
     ]
   }
 }
