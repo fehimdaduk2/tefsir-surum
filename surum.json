@@ -1,15 +1,35 @@
 {
-  "version": "5.70",
+  "version": "5.71",
   "date": "2026-11-29",
   "notes": [
-    "Siyer: yeni tasarım (gazveler, savaşlar, aile ağacı, Şemâil)",
-    "Zaman çizelgesi: yakınlaştırma, dönem filtreleri ve dönüm noktaları",
+    "Şemâil'de düzeltmeler",
     "Düzeltmeler ve iyileştirmeler"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Kurulum.exe",
-  "sha256": "3178aa3828c9817a83ed835d6f7f077806527e0b275113a95b73451deba7da81",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Kurulum.exe",
+  "sha256": "18a40701edcfe2431dc44cbf637548fdac926eb5c380f33376c15128c9e7100d",
   "size": 41775616,
   "history": [
+    {
+      "version": "5.70",
+      "date": "2026-11-29",
+      "notes": [
+        "Siyer: yeni tasarım (gazveler, savaşlar, aile ağacı, Şemâil)",
+        "Zaman çizelgesi: yakınlaştırma, dönem filtreleri ve dönüm noktaları",
+        "Düzeltmeler ve iyileştirmeler"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sīra: a new design (campaigns, battles, family tree, Shama'il)",
+          "Timeline: zoom, period filters and turning points",
+          "Fixes and improvements"
+        ],
+        "ar": [
+          "السيرة: تصميم جديد (الغزوات والمعارك وشجرة الأسرة والشمائل)",
+          "الخط الزمني: تكبير وتصغير وتصفية الحقب ومحطات فاصلة",
+          "إصلاحات وتحسينات"
+        ]
+      }
+    },
     {
       "version": "5.69",
       "date": "2026-11-28",
@@ -2343,26 +2363,24 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.70/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "d4073b6c5d742ec9d1c9f39fcdae86f5729a97251f046b0760691ddbb10261b9",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "11d0aa67723cec6d32b836c4e70bc2d2b436bee56d213d1f7cdeb7a2025fe043",
     "size": 15357120
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sīra: a new design (campaigns, battles, family tree, Shama'il)",
-      "Timeline: zoom, period filters and turning points",
+      "Fixes in the Shama'il",
       "Fixes and improvements"
     ],
     "ar": [
-      "السيرة: تصميم جديد (الغزوات والمعارك وشجرة الأسرة والشمائل)",
-      "الخط الزمني: تكبير وتصغير وتصفية الحقب ومحطات فاصلة",
+      "إصلاحات في الشمائل",
       "إصلاحات وتحسينات"
     ]
   }
