@@ -30,4 +30,5 @@ jobs:
           MSSTORE_SECRET: ${{ secrets.MSSTORE_SECRET }}
           MSSTORE_STAT_CLIENT: ${{ secrets.MSSTORE_STAT_CLIENT }}
           MSSTORE_STAT_SECRET: ${{ secrets.MSSTORE_STAT_SECRET }}
+          SPONSORS_TOKEN: ${{ secrets.SPONSORS_TOKEN }}
         run: python3 araclar/sayim.py

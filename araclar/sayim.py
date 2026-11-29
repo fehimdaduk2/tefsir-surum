@@ -364,6 +364,46 @@ def durum(rels):
     return out
 
 
+# ---- GitHub Sponsors: the support coming in (fehimdaduk2's own read-only key, SPONSORS_TOKEN: a classic token with
+# read:user only); amounts, kinds and dates; a sponsor's name only when they chose to be shown publicly ----
+def sponsors():
+    tok = os.environ.get("SPONSORS_TOKEN", "").strip()
+    if not tok:
+        return None
+    def gq(q):
+        req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps({"query": q}).encode(), method="POST",
+                                     headers={"Authorization": "bearer " + tok, "Content-Type": "application/json", "User-Agent": "tefsir-sayim"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    ent = "sponsorEntity { ... on User { login } ... on Organization { login } }"
+    full = """{ viewer { monthlyEstimatedSponsorsIncomeInCents estimatedNextSponsorsPayoutInCents
+      sponsorshipsAsMaintainer(first: 100, includePrivate: true, activeOnly: false) { totalCount nodes { createdAt isActive isOneTimePayment privacyLevel
+        tier { monthlyPriceInCents isOneTime isCustomAmount } %s } }
+      sponsorsActivities(first: 100, period: ALL, includePrivate: true) { nodes { action timestamp currentPrivacyLevel
+        sponsorsTier { monthlyPriceInCents isOneTime } sponsor { ... on User { login } ... on Organization { login } } } } } }""" % ent
+    small = """{ viewer { monthlyEstimatedSponsorsIncomeInCents
+      sponsorshipsAsMaintainer(first: 100, includePrivate: true) { totalCount nodes { createdAt isOneTimePayment privacyLevel tier { monthlyPriceInCents isOneTime } %s } } } }""" % ent
+    d = gq(full)
+    if d.get("errors"):
+        print("Sponsors: ayrıntılı sorgu olmadı, sade sorgu:", "; ".join(e.get("message", "")[:120] for e in d["errors"])[:400])
+        d = gq(small)
+        if d.get("errors"):
+            print("Sponsors okunamadı:", "; ".join(e.get("message", "")[:120] for e in d["errors"])[:400]); return None
+    v = (d.get("data") or {}).get("viewer") or {}
+    name = lambda x, pub: ((x or {}).get("login") or "") if pub else ""
+    sp = v.get("sponsorshipsAsMaintainer") or {}
+    liste = [{"ts": n.get("createdAt") or "", "tutar": ((n.get("tier") or {}).get("monthlyPriceInCents") or 0) / 100,
+              "tek": bool(n.get("isOneTimePayment") or (n.get("tier") or {}).get("isOneTime")), "aktif": n.get("isActive", True),
+              "ad": name(n.get("sponsorEntity"), n.get("privacyLevel") == "PUBLIC")} for n in (sp.get("nodes") or [])]
+    olay = [{"ts": n.get("timestamp") or "", "tur": n.get("action") or "", "tutar": ((n.get("sponsorsTier") or {}).get("monthlyPriceInCents") or 0) / 100,
+             "tek": bool((n.get("sponsorsTier") or {}).get("isOneTime")), "ad": name(n.get("sponsor"), n.get("currentPrivacyLevel") == "PUBLIC")}
+            for n in ((v.get("sponsorsActivities") or {}).get("nodes") or [])]
+    out = {"aylik": (v.get("monthlyEstimatedSponsorsIncomeInCents") or 0) / 100, "sonraki": (v.get("estimatedNextSponsorsPayoutInCents") or 0) / 100,
+           "toplam": sp.get("totalCount") or 0, "liste": liste, "olay": olay, "ts": int(time.time())}
+    print("Sponsors:", out["toplam"], "destek kaydı,", len(olay), "hareket")
+    return out
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -407,8 +447,13 @@ def main():
         print("Mağaza durumu:", ", ".join(k for k in dr if k != "ts"))
     except Exception as e:
         print("Mağaza durumu atlandı:", e); dr = None
+    try:
+        spn = sponsors()
+    except Exception as e:
+        print("Sponsors atlandı:", str(e)[:200]); spn = None
     payload = {"github": data, "appstore": app}
     if dr: payload["durum"] = dr
+    if spn: payload["sponsor"] = spn
     if gp: payload["play"] = gp
     if ms: payload["msstore"] = ms
     if yor: payload["yorum"] = yor
