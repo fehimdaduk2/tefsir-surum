@@ -42,6 +42,8 @@ def call(tok, method, path, body=None, ok404=False):
             with urllib.request.urlopen(req, timeout=120) as r:
                 t = r.read(); return json.loads(t) if t else {}
         except urllib.error.HTTPError as e:
+            if e.code >= 500 and method == "GET" and tries < 5:   # the Store's own passing fault (500, 503): a read is asked again
+                time.sleep(10 * (tries + 1)); continue
             if e.code == 429 and tries < 5:   # the Store's own limit: wait as long as it says, then ask again
                 try: w = int(e.headers.get("Retry-After") or 0)
                 except ValueError: w = 0
