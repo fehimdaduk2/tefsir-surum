@@ -168,6 +168,12 @@ header.top nav a:hover { border-bottom-color: var(--brand); }
 .bagis-btn:hover { filter: brightness(1.07); }
 .bagis-btn svg { width: 16px; height: 16px; fill: currentColor; }
 .bagis-btn[hidden] { display: none; }
+.bg-gs { display: flex; align-items: center; gap: 12px; margin: 4px 0 14px; padding: 12px 14px; border: 1px solid #f0c3d6; border-radius: 14px; background: color-mix(in srgb, #db61a2 8%, var(--bg)); color: var(--text); text-decoration: none; }
+.bg-gs:hover { border-color: #db61a2; }
+.bg-gs svg { flex: none; width: 22px; height: 22px; fill: #db61a2; }
+.bg-gs span { flex: 1; display: grid; gap: 2px; }
+.bg-gs small { color: var(--muted); font-size: 13px; line-height: 1.45; }
+.bg-gs i { font-style: normal; color: #db61a2; }
 section[id] { scroll-margin-top: 104px; }
 dialog.bagis { width: min(620px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); color: var(--text); box-shadow: 0 24px 70px rgba(0,0,0,.35); }
 dialog.bagis::backdrop { background: rgba(10, 20, 18, .55); backdrop-filter: blur(3px); }
@@ -502,7 +508,7 @@ fetch("https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/surum.jso
 <script id="arapcaAc">(function(){function ac(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}addEventListener("hashchange",ac);ac();})();</script>
 <script id="bagisJs">/* Destek Ol: the accounts set in the project's admin panel (tefsir-sayac › /bagis), in this page's language */
 (() => {
-  const L = {"btn": "ادعمنا", "intro": "مكتبة التفسير والحديث مجانية وستبقى كذلك: بلا إعلانات ولا حساب ولا ميزات مدفوعة. إن رغبتم في الإسهام في تطوير البرنامج وإعداد كتب جديدة ونفقات مثل الخوادم، فيمكنكم دعمه تطوعًا عبر الحسابات أدناه. لا يُعطى شيء في المقابل، ولا تتوقف أي ميزة من البرنامج على ذلك.", "empty": "ستُنشر معلومات حسابات الدعم هنا قريبًا جدًا.", "sahip": "صاحب الحساب", "banka": "البنك", "hesapNo": "رقم الحساب", "not_": "البيان", "copy": "نسخ", "copied": "تم النسخ ✓", "load": "جارٍ التحميل…", "err": "تعذّر جلب المعلومات الآن؛ يُرجى المحاولة بعد قليل.", "links": "طرق أخرى", "other": "التوصية بالبرنامج والإبلاغ عن الأخطاء والدعاء له دعمٌ كبير أيضًا."}, LG = "ar", URL_ = "https://tefsir-sayac.tefsirkutuphanesi.workers.dev/bagis";
+  const L = {"gs": "ادعم عبر GitHub Sponsors", "gsNot": "دعم شهري أو لمرة واحدة بالبطاقة من أي بلد، ويتولى GitHub الدفع دون أي عمولة.", "btn": "ادعمنا", "intro": "مكتبة التفسير والحديث مجانية وستبقى كذلك: بلا إعلانات ولا حساب ولا ميزات مدفوعة. إن رغبتم في الإسهام في تطوير البرنامج وإعداد كتب جديدة ونفقات مثل الخوادم، فيمكنكم دعمه تطوعًا عبر الحسابات أدناه. لا يُعطى شيء في المقابل، ولا تتوقف أي ميزة من البرنامج على ذلك.", "empty": "ستُنشر معلومات حسابات الدعم هنا قريبًا جدًا.", "sahip": "صاحب الحساب", "banka": "البنك", "hesapNo": "رقم الحساب", "not_": "البيان", "copy": "نسخ", "copied": "تم النسخ ✓", "load": "جارٍ التحميل…", "err": "تعذّر جلب المعلومات الآن؛ يُرجى المحاولة بعد قليل.", "links": "طرق أخرى", "other": "التوصية بالبرنامج والإبلاغ عن الأخطاء والدعاء له دعمٌ كبير أيضًا."}, LG = "ar", URL_ = "https://tefsir-sayac.tefsirkutuphanesi.workers.dev/bagis";
   const btn = document.getElementById("bagisBtn"), dlg = document.getElementById("bagisDlg"), body = document.getElementById("bagisBody");
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const pick = o => (o && (o[LG] || o.tr)) || "";
@@ -512,9 +518,10 @@ fetch("https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/surum.jso
   get().then(d => { if (d.on === false) btn.hidden = true; }).catch(() => {});
   const row = (k, v, mono, cp) => v ? `<div class="bg-row"><span>${esc(k)}</span><span class="v${mono ? " mono" : ""}">${esc(v)}</span>${cp ? `<button class="bg-cp" data-cp="${esc(cp)}">${esc(L.copy)}</button>` : ""}</div>` : "";
   function draw() {
-    const d = D || {}, H = Array.isArray(d.hesap) ? d.hesap : [], B = (Array.isArray(d.bag) ? d.bag : []).filter(x => /^https:\/\//.test(x.url || ""));
+    const d = D || {}, H = Array.isArray(d.hesap) ? d.hesap : [], B = (Array.isArray(d.bag) ? d.bag : []).filter(x => /^https:\/\//.test(x.url || "")).filter(x => !/github\.com\/sponsors/.test(x.url)), GS = "https://github.com/sponsors/fehimdaduk2";
     let h = `<p>${esc(pick(d.metin) || L.intro)}</p>`;
-    if (!H.length && !B.length) h += `<div class="bg-empty">${esc(L.empty)}</div>`;
+    // GitHub Sponsors: monthly or once, by card from anywhere
+    h += `<a class="bg-gs" href="${GS}" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.25.345 6.6a4.25 4.25 0 0 1 6.01-6.01L8 2.24l1.645-1.65a4.25 4.25 0 0 1 6.01 6.01Z"/></svg><span><b>${esc(L.gs)}</b><small>${esc(L.gsNot)}</small></span><i>↗</i></a>`;
     h += H.map(x => `<div class="bg-acc"><h3>${esc(x.banka || L.banka)}${x.para ? `<span class="cur">${esc(x.para)}</span>` : ""}</h3>${row(L.sahip, x.sahip, false, x.sahip)}${row("IBAN", iban(x.iban), true, x.iban)}${row(L.hesapNo, x.hesapNo, true, x.hesapNo)}${row("SWIFT / BIC", x.swift, true, x.swift)}${row(L.not_, pick(x.not), false, pick(x.not))}</div>`).join("");
     if (B.length) h += `<h3 style="margin:16px 0 8px;font-size:16px">${esc(L.links)}</h3><div class="bg-links">${B.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.ad || x.url.replace(/^https:\/\//, ""))} ↗</a>`).join("")}</div>`;
     h += `<p class="bg-foot">${esc(L.other)}</p>`;
