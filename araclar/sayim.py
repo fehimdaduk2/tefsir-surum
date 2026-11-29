@@ -91,13 +91,17 @@ def reviews():
     kid, iss, p8 = (os.environ.get(k, "").strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8"))
     if kid and iss and p8:
         try:
-            req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps/%s/customerReviews?sort=-createdDate&limit=100" % APP_ID,
+            req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps/%s/customerReviews?sort=-createdDate&limit=100&include=response" % APP_ID,
                                          headers={"Authorization": "Bearer " + apple_jwt(kid, iss, p8)})
             with urllib.request.urlopen(req, timeout=60) as r:
-                for x in json.load(r).get("data", []):
+                j = json.load(r)
+                resp = {x["id"]: (x.get("attributes") or {}).get("responseBody") for x in j.get("included", []) if x.get("type") == "customerReviewResponses"}
+                for x in j.get("data", []):
                     a = x.get("attributes", {})
                     ts = int(datetime.datetime.fromisoformat(a["createdDate"].replace("Z", "+00:00")).timestamp())
-                    out.append({"id": "app:" + x["id"], "ts": ts, "puan": a.get("rating"), "baslik": a.get("title") or "", "metin": a.get("body") or "", "ulke": (a.get("territory") or "")[:3]})
+                    rid = (((x.get("relationships") or {}).get("response") or {}).get("data") or {}).get("id")
+                    out.append({"id": "app:" + x["id"], "ts": ts, "puan": a.get("rating"), "baslik": a.get("title") or "", "metin": a.get("body") or "", "ulke": (a.get("territory") or "")[:3],
+                                "cevap": resp.get(rid) if rid else None})
         except Exception as e:
             print("App Store yorumları alınamadı:", e)
     raw = os.environ.get("GOOGLE_PLAY_ANAHTAR", "").strip()
@@ -109,8 +113,9 @@ def reviews():
                 for x in json.load(r).get("reviews", []):
                     c = next((k["userComment"] for k in x.get("comments", []) if "userComment" in k), None)
                     if not c: continue
+                    dv = next((k["developerComment"] for k in x.get("comments", []) if "developerComment" in k), None)
                     out.append({"id": "play:" + x["reviewId"], "ts": int(c.get("lastModified", {}).get("seconds", 0)), "puan": c.get("starRating"), "metin": (c.get("text") or "").strip(),
-                                "dil": (c.get("reviewerLanguage") or "")[:12], "surum": c.get("appVersionName") or ""})
+                                "dil": (c.get("reviewerLanguage") or "")[:12], "surum": c.get("appVersionName") or "", "cevap": (dv or {}).get("text")})
         except urllib.error.HTTPError as e:
             try: why = json.loads(e.read().decode()).get("error", {}).get("message", "")
             except Exception: why = ""
@@ -404,6 +409,58 @@ def sponsors():
     return out
 
 
+# ---- the replies written in the panel to the stores' reviews: taken from the counter, sent to each store ----
+def oidc():
+    return get(os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=tefsir-sayac", os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"])["value"]
+
+
+def cevap_gonder():
+    try:
+        req = urllib.request.Request(SAYAC.replace("/indirme", "/cevaplar"), headers={"Authorization": "Bearer " + oidc(), "User-Agent": "tefsir-sayim"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            bek = json.load(r)
+    except Exception as e:
+        print("Cevap kuyruğu okunamadı:", str(e)[:150]); return []
+    if not bek: return []
+    out = []
+    def hata(e):
+        if isinstance(e, urllib.error.HTTPError):
+            try: b = e.read().decode(errors="replace")
+            except Exception: b = ""
+            return ("HTTP %d %s" % (e.code, b))[:300]
+        return str(e)[:300]
+    gtok = atok = mtok = None
+    for c in bek:
+        kay, rid = c["id"].split(":", 1); txt = c["metin"]
+        try:
+            if kay == "play":
+                if gtok is None: gtok = google_token(json.loads(os.environ["GOOGLE_PLAY_ANAHTAR"]), ["https://www.googleapis.com/auth/androidpublisher"])
+                u = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/%s/reviews/%s:reply" % (PKG, urllib.parse.quote(rid, safe=""))
+                urllib.request.urlopen(urllib.request.Request(u, data=json.dumps({"replyText": txt[:350]}).encode(), method="POST", headers={"Authorization": "Bearer " + gtok, "Content-Type": "application/json"}), timeout=60).read()
+            elif kay == "app":
+                if atok is None: atok = apple_jwt(*(os.environ[k].strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8")))
+                body = {"data": {"type": "customerReviewResponses", "attributes": {"responseBody": txt[:5970]}, "relationships": {"review": {"data": {"type": "customerReviews", "id": rid}}}}}
+                urllib.request.urlopen(urllib.request.Request("https://api.appstoreconnect.apple.com/v1/customerReviewResponses", data=json.dumps(body).encode(), method="POST",
+                                                              headers={"Authorization": "Bearer " + atok, "Content-Type": "application/json"}), timeout=60).read()
+            elif kay == "ms":
+                sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+                import msstore as M
+                if mtok is None: mtok = M.token(stat=True)
+                r = M.call(mtok, "POST", "https://manage.devcenter.microsoft.com/v1.0/my/reviews/responses",
+                           {"Responses": [{"ApplicationId": M.APP, "ReviewId": rid, "ResponseText": txt[:1000], "SupportEmail": "tefsirhadiskutuphanesi@gmail.com", "IsPublic": True}]}) or {}
+                res = (r.get("Result") or [{}])[0]
+                if res.get("Successful") is False: raise RuntimeError(res.get("FailureReason") or "Microsoft kabul etmedi")
+            else:
+                continue
+            out.append({"id": c["id"], "ok": True})
+        except SystemExit as e:
+            out.append({"id": c["id"], "ok": False, "hata": str(e)[:300]})
+        except Exception as e:
+            out.append({"id": c["id"], "ok": False, "hata": hata(e)})
+    print("Yorum cevabı:", sum(1 for x in out if x["ok"]), "gönderildi,", sum(1 for x in out if not x["ok"]), "olmadı")
+    return out
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -451,14 +508,16 @@ def main():
         spn = sponsors()
     except Exception as e:
         print("Sponsors atlandı:", str(e)[:200]); spn = None
+    cs = cevap_gonder()
     payload = {"github": data, "appstore": app}
+    if cs: payload["cevapSonuc"] = cs
     if dr: payload["durum"] = dr
     if spn: payload["sponsor"] = spn
     if gp: payload["play"] = gp
     if ms: payload["msstore"] = ms
     if yor: payload["yorum"] = yor
     # GitHub's signed identity token for this job
-    t = get(os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=tefsir-sayac", os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"])["value"]
+    t = oidc()
     req = urllib.request.Request(SAYAC, data=json.dumps(payload).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + t, "User-Agent": "tefsir-sayim"})
     with urllib.request.urlopen(req, timeout=30) as r:
