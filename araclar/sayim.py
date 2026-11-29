@@ -380,12 +380,12 @@ def sponsors():
                                      headers={"Authorization": "bearer " + tok, "Content-Type": "application/json", "User-Agent": "tefsir-sayim"})
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
-    ent = "sponsorEntity { ... on User { login } ... on Organization { login } }"
+    ent = "sponsorEntity { ... on User { login } }"   # an organization's name would need read:org; left out
     full = """{ viewer { monthlyEstimatedSponsorsIncomeInCents estimatedNextSponsorsPayoutInCents
       sponsorshipsAsMaintainer(first: 100, includePrivate: true, activeOnly: false) { totalCount nodes { createdAt isActive isOneTimePayment privacyLevel
         tier { monthlyPriceInCents isOneTime isCustomAmount } %s } }
       sponsorsActivities(first: 100, period: ALL, includePrivate: true) { nodes { action timestamp currentPrivacyLevel
-        sponsorsTier { monthlyPriceInCents isOneTime } sponsor { ... on User { login } ... on Organization { login } } } } } }""" % ent
+        sponsorsTier { monthlyPriceInCents isOneTime } sponsor { ... on User { login } } } } } }""" % ent
     small = """{ viewer { monthlyEstimatedSponsorsIncomeInCents
       sponsorshipsAsMaintainer(first: 100, includePrivate: true) { totalCount nodes { createdAt isOneTimePayment privacyLevel tier { monthlyPriceInCents isOneTime } %s } } } }""" % ent
     d = gq(full)
