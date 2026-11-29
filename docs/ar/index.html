@@ -199,6 +199,7 @@ dialog.bagis::backdrop { background: rgba(10, 20, 18, .55); backdrop-filter: blu
 .bg-foot { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
 @media (max-width: 520px) { .bg-row { flex-wrap: wrap; } .bg-row > span:first-child { width: 100%; } .bagis-btn { padding: 7px 12px; font-size: 13.5px; gap: 5px; margin-inline-start: 6px; } }
 kbd{display:inline-block;font:600 .82em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:0 .45em;border:1px solid var(--line,#d9d4c7);border-bottom-width:2px;border-radius:6px;background:var(--surface);color:inherit;white-space:nowrap}
+.kutub-link { display: inline-block; margin: 4px 0 12px; color: var(--brand); font-weight: 600; text-decoration: none; border-bottom: 1px dashed var(--brand); }
 </style>
 <script>/* kullanım sayacı: sayfa, süre ve indirme düğmesi; kimlik ve çerez yok (gizlilik.html) */(()=>{const U='https://tefsir-sayac.tefsirkutuphanesi.workers.dev/c';let r='';try{r=sessionStorage.getItem('tsr')||''}catch(e){}if(!/^[a-z0-9]{16}$/.test(r)){r=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');try{sessionStorage.setItem('tsr',r)}catch(e){}}
 const pg=(location.pathname.replace(/^\/tefsir-surum/,'').replace(/index\.html$/,'')||'/').toLowerCase().replace(/[^a-z0-9_\-\/.]/g,'').slice(0,40),w=innerWidth<600?'s':innerWidth<1024?'m':innerWidth<1600?'l':'xl',ua=navigator.userAgent;
@@ -211,7 +212,7 @@ document.addEventListener('click',ev=>{if(ev.target.closest&&ev.target.closest('
 <header class="top"><div class="wrap row1">
   <a class="brand" href="#"><img src="../img/icon256.png" alt="">مكتبة التفسير والحديث</a><span class="grow"></span><span class="langsw"><a href="../" hreflang="tr">TR</a><a href="../en/" hreflang="en">EN</a><a href="./" lang="ar" aria-current="page">عربي</a></span><button class="bagis-btn" id="bagisBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.6h2c.7-1.5 2.2-2.6 4.3-2.6 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span>ادعمنا</span></button>
 </div><div class="wrap row2">
-  <nav><a href="#video">الفيديو</a><a href="#kuran">القرآن</a><a href="#ezber">الحفظ</a><a href="#takip">المتابعة</a><a href="#hadis">الحديث</a><a href="#fikih">الفقه</a><a href="#biyografi">التراجم</a><a href="#siyer">السيرة</a><a href="#notlar">الملاحظات</a><a href="#diller">اللغات</a><a href="#telefon">الأجهزة</a><a href="#kutuphane">المكتبة</a><a href="#kurulum">التنزيل</a><a href="#sss">الأسئلة</a></nav>
+  <nav><a href="#video">الفيديو</a><a href="#kuran">القرآن</a><a href="#ezber">الحفظ</a><a href="#takip">المتابعة</a><a href="#hadis">الحديث</a><a href="#fikih">الفقه</a><a href="#biyografi">التراجم</a><a href="#siyer">السيرة</a><a href="#notlar">الملاحظات</a><a href="#diller">اللغات</a><a href="#telefon">الأجهزة</a><a href="#kutuphane">المكتبة</a><a href="kutub.html">قائمة الكتب</a><a href="#kurulum">التنزيل</a><a href="#sss">الأسئلة</a></nav>
 </div></header>
 <dialog class="bagis" id="bagisDlg" aria-labelledby="bagisT"><div class="bg-head"><h2 id="bagisT">ادعم المشروع</h2><button class="bg-x" type="button" aria-label="إغلاق" title="إغلاق">✕</button></div><div class="bg-body" id="bagisBody"></div></dialog>
 
@@ -360,7 +361,7 @@ document.addEventListener('click',ev=>{if(ev.target.closest&&ev.target.closest('
 </div></section>
 
 <section id="kutuphane" style="background:var(--surface-2);border-block:1px solid var(--line)"><div class="wrap">
-  <h2>المكتبة</h2>
+  <h2>المكتبة</h2><p><a class="kutub-link" href="kutub.html">القائمة الكاملة للكتب: أكثر من 200 كتاب بأسمائها ومؤلفيها ›</a></p>
   <p class="sub">كل النصوص قائمة على طبعات مطبوعة؛ ويُذكر الجزء والصفحة في الشروح والمعاجم، ويمكن الإحالة إليها.</p>
   <div class="lib">
     <div><h4>Türkçe</h4><p>ألمالِلي محمد حمدي يازر، «حق ديني قرآن ديلي» (الطبعة الأولى 1935–1939). الترجمات: صحيح إنترناشونال (الإنجليزية)، ألمالِلي، مجمع الملك فهد، مركز رواد للترجمة</p></div>
