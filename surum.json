@@ -1,15 +1,36 @@
 {
-  "version": "5.72",
+  "version": "5.73",
   "date": "2026-11-29",
   "notes": [
-    "Bölümler kaldığın yerden açılır",
-    "Arama bulunduğun bölümün üstünde açılır",
-    "Duyurular her ekranda görünür"
+    "Duyurulara düğme: ilgili bölüm tek tıkla açılır",
+    "Zamanlı duyurular tam vaktinde görünür",
+    "Düzeltmeler ve iyileştirmeler"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Kurulum.exe",
-  "sha256": "cdd5ce44f92dcf10de4201f6a64724f904f939bb77ca5cd68160201b0afa130f",
-  "size": 41776640,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Kurulum.exe",
+  "sha256": "03aae9926e89eea69ae2f24324e857c0f29e0c5aa72c329bcb12d7eb4a440693",
+  "size": 41777152,
   "history": [
+    {
+      "version": "5.72",
+      "date": "2026-11-29",
+      "notes": [
+        "Bölümler kaldığın yerden açılır",
+        "Arama bulunduğun bölümün üstünde açılır",
+        "Duyurular her ekranda görünür"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sections open where you left off",
+          "Search opens over the section you are in",
+          "Announcements show on every screen"
+        ],
+        "ar": [
+          "تُفتح الأقسام حيث توقفت",
+          "يُفتح البحث فوق القسم الذي أنت فيه",
+          "تظهر الإعلانات في كل شاشة"
+        ]
+      }
+    },
     {
       "version": "5.71",
       "date": "2026-11-29",
@@ -2382,27 +2403,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "9dc0c2776491afd4b9889b631ed1a05ead18ba51ad7274bfe7ba933b50e41274",
-    "size": 15357120
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.73/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "f0f7fa931a151d30bae95dd4f4f99001281e7b8cb7cb24d46947db20988d5474",
+    "size": 15361216
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sections open where you left off",
-      "Search opens over the section you are in",
-      "Announcements show on every screen"
+      "Buttons on announcements: open the related section in one click",
+      "Timed announcements appear right on time",
+      "Fixes and improvements"
     ],
     "ar": [
-      "تُفتح الأقسام حيث توقفت",
-      "يُفتح البحث فوق القسم الذي أنت فيه",
-      "تظهر الإعلانات في كل شاشة"
+      "أزرار في الإعلانات: افتح القسم المعني بنقرة واحدة",
+      "تظهر الإعلانات المجدولة في وقتها تمامًا",
+      "إصلاحات وتحسينات"
     ]
   }
 }
