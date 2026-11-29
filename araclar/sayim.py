@@ -461,6 +461,52 @@ def cevap_gonder():
     return out
 
 
+# ---- Google Play's staged rollout, from the panel: widen the share, open to all, halt, go on ----
+def play_islem():
+    try:
+        req = urllib.request.Request(SAYAC.replace("/indirme", "/playislem"), headers={"Authorization": "Bearer " + oidc(), "User-Agent": "tefsir-sayim"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            o = json.load(r)
+    except Exception as e:
+        print("Play komutu okunamadı:", str(e)[:150]); return None
+    if not o: return None
+    try:
+        tok = google_token(json.loads(os.environ["GOOGLE_PLAY_ANAHTAR"]), ["https://www.googleapis.com/auth/androidpublisher"])
+        base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/%s/edits" % PKG
+        def gc(method, u, body=None):
+            req = urllib.request.Request(u, method=method, data=None if body is None else json.dumps(body).encode(), headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                t = r.read(); return json.loads(t) if t else {}
+        eid = gc("POST", base, {})["id"]
+        tr = gc("GET", "%s/%s/tracks/production" % (base, eid))
+        rels = tr.get("releases") or []
+        kod = str(o.get("kod") or "")
+        x = next((r for r in rels if kod in (r.get("versionCodes") or [])), None) or next((r for r in rels if r.get("status") in ("inProgress", "halted")), None)
+        if not x: raise RuntimeError("üretimde kademeli bir sürüm yok")
+        islem = o.get("islem")
+        if islem == "oran":
+            f = float(o.get("oran") or 0)
+            if not 0 < f < 1: raise RuntimeError("oran geçersiz")
+            x["status"] = "inProgress"; x["userFraction"] = round(f, 3)
+        elif islem == "tamam":
+            x["status"] = "completed"; x.pop("userFraction", None)
+        elif islem == "durdur":
+            x["status"] = "halted"
+        elif islem == "devam":
+            x["status"] = "inProgress"
+        else:
+            raise RuntimeError("bilinmeyen komut")
+        gc("PUT", "%s/%s/tracks/production" % (base, eid), {"track": "production", "releases": rels})
+        gc("POST", "%s/%s:commit" % (base, eid))
+        print("Play komutu uygulandı:", islem); return {"ok": True}
+    except urllib.error.HTTPError as e:
+        try: why = json.loads(e.read().decode()).get("error", {}).get("message", "")
+        except Exception: why = ""
+        print("Play komutu olmadı: HTTP", e.code); return {"ok": False, "hata": ("HTTP %d %s" % (e.code, why))[:300]}
+    except Exception as e:
+        print("Play komutu olmadı:", str(e)[:150]); return {"ok": False, "hata": str(e)[:300]}
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -499,6 +545,7 @@ def main():
     print("Mağaza yorumu:", len(yor))
     if gp: print("Google Play:", len(gp["gun"]), "gün,", len(gp["ulke"]), "ülke satırı,", len(gp["vital"]), "vitals günü")
     if gp and not (gp["gun"] or gp["ulke"] or gp["vital"]): gp = None
+    pi = play_islem()   # before the stores' states are read, so the card shows the outcome
     try:
         dr = durum(rels)
         print("Mağaza durumu:", ", ".join(k for k in dr if k != "ts"))
@@ -511,6 +558,7 @@ def main():
     cs = cevap_gonder()
     payload = {"github": data, "appstore": app}
     if cs: payload["cevapSonuc"] = cs
+    if pi: payload["playSonuc"] = pi
     if dr: payload["durum"] = dr
     if spn: payload["sponsor"] = spn
     if gp: payload["play"] = gp
