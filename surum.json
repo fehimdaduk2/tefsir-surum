@@ -1,14 +1,33 @@
 {
-  "version": "5.71",
+  "version": "5.72",
   "date": "2026-11-29",
   "notes": [
-    "Şemâil'de düzeltmeler",
-    "Düzeltmeler ve iyileştirmeler"
+    "Bölümler kaldığın yerden açılır",
+    "Arama bulunduğun bölümün üstünde açılır",
+    "Duyurular her ekranda görünür"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Kurulum.exe",
-  "sha256": "18a40701edcfe2431dc44cbf637548fdac926eb5c380f33376c15128c9e7100d",
-  "size": 41775616,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Kurulum.exe",
+  "sha256": "cdd5ce44f92dcf10de4201f6a64724f904f939bb77ca5cd68160201b0afa130f",
+  "size": 41776640,
   "history": [
+    {
+      "version": "5.71",
+      "date": "2026-11-29",
+      "notes": [
+        "Şemâil'de düzeltmeler",
+        "Düzeltmeler ve iyileştirmeler"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Fixes in the Shama'il",
+          "Fixes and improvements"
+        ],
+        "ar": [
+          "إصلاحات في الشمائل",
+          "إصلاحات وتحسينات"
+        ]
+      }
+    },
     {
       "version": "5.70",
       "date": "2026-11-29",
@@ -2363,25 +2382,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.71/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "11d0aa67723cec6d32b836c4e70bc2d2b436bee56d213d1f7cdeb7a2025fe043",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.72/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "9dc0c2776491afd4b9889b631ed1a05ead18ba51ad7274bfe7ba933b50e41274",
     "size": 15357120
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Fixes in the Shama'il",
-      "Fixes and improvements"
+      "Sections open where you left off",
+      "Search opens over the section you are in",
+      "Announcements show on every screen"
     ],
     "ar": [
-      "إصلاحات في الشمائل",
-      "إصلاحات وتحسينات"
+      "تُفتح الأقسام حيث توقفت",
+      "يُفتح البحث فوق القسم الذي أنت فيه",
+      "تظهر الإعلانات في كل شاشة"
     ]
   }
 }
