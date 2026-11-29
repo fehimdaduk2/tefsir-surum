@@ -292,6 +292,78 @@ def msstore():
         print("Microsoft Store:", e); return None, []
 
 
+# ---- each store's newest version and its state, for the panel's «Mağazalar» card: a store that does not answer is
+# left out (its keys not set, a permission missing); only versions and states, nothing about anyone ----
+def durum(rels):
+    out = {}
+    r = next((x for x in rels if not x.get("draft") and not x.get("prerelease")), None)
+    if r:
+        out["github"] = {"surum": r["tag_name"].lstrip("v"), "durum": "yayinda", "ts": r.get("published_at") or ""}
+    kid, iss, p8 = (os.environ.get(k, "").strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8"))
+    if kid and iss and p8:
+        try:
+            tok = apple_jwt(kid, iss, p8)
+            def ag(u):
+                with urllib.request.urlopen(urllib.request.Request("https://api.appstoreconnect.apple.com" + u, headers={"Authorization": "Bearer " + tok}), timeout=60) as r:
+                    return json.load(r)
+            vs = ag("/v1/apps/%s/appStoreVersions?filter[platform]=IOS&limit=5&fields[appStoreVersions]=versionString,appStoreState,appVersionState,createdDate" % APP_ID).get("data", [])
+            vs.sort(key=lambda v: v["attributes"].get("createdDate") or "", reverse=True)
+            a = {"surumler": [{"surum": v["attributes"].get("versionString"), "durum": v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")} for v in vs[:3]]}
+            bs = ag("/v1/builds?filter[app]=%s&sort=-uploadedDate&limit=1&fields[builds]=version,processingState,uploadedDate&include=preReleaseVersion&fields[preReleaseVersions]=version" % APP_ID)
+            if bs.get("data"):
+                b0 = bs["data"][0]["attributes"]; pv = (bs.get("included") or [{}])[0].get("attributes", {}).get("version", "")
+                a["yapi"] = {"surum": pv, "no": b0.get("version"), "durum": b0.get("processingState"), "ts": b0.get("uploadedDate") or ""}
+            out["appstore"] = a
+        except Exception as e:
+            print("App Store durumu alınamadı:", str(e)[:200])
+    raw = os.environ.get("GOOGLE_PLAY_ANAHTAR", "").strip()
+    if raw:
+        try:
+            tok = google_token(json.loads(raw), ["https://www.googleapis.com/auth/androidpublisher"])
+            base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/%s/edits" % PKG
+            def gc(method, u, body=None):
+                req = urllib.request.Request(u, method=method, data=None if body is None else json.dumps(body).encode(), headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    t = r.read(); return json.loads(t) if t else {}
+            eid = gc("POST", base, {})["id"]
+            try:
+                tr = gc("GET", "%s/%s/tracks" % (base, eid)).get("tracks", [])
+            finally:
+                try: gc("DELETE", "%s/%s" % (base, eid))
+                except Exception: pass
+            p = {}
+            for t in tr:
+                if t.get("track") not in ("production", "beta", "alpha", "internal"): continue
+                p[t["track"]] = [{"surum": x.get("name") or "", "kod": max(map(int, x.get("versionCodes") or [0])), "durum": x.get("status"), "oran": x.get("userFraction")} for x in (t.get("releases") or [])][:3]
+            out["play"] = p
+        except urllib.error.HTTPError as e:
+            print("Google Play durumu alınamadı: HTTP", e.code)
+        except Exception as e:
+            print("Google Play durumu alınamadı:", str(e)[:200])
+    if os.environ.get("MSSTORE_SECRET"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import msstore as M
+        try:
+            tok = M.token()
+            ap = M.call(tok, "GET", "/applications/%s" % M.APP, ok404=True) or {}
+            m = {}
+            for k, ad in (("lastPublishedApplicationSubmission", "yayinda"), ("pendingApplicationSubmission", "bekleyen")):
+                sid = (ap.get(k) or {}).get("id")
+                if not sid: continue
+                time.sleep(2)
+                sb = M.call(tok, "GET", "/applications/%s/submissions/%s" % (M.APP, sid), ok404=True) or {}
+                pk = [x.get("version") or "" for x in (sb.get("applicationPackages") or []) if x.get("fileStatus") != "PendingDelete"]
+                surum = max(pk, key=lambda v: [int(n) if n.isdigit() else 0 for n in v.split(".")]) if pk else ""
+                m[ad] = {"surum": ".".join(surum.split(".")[:2]), "durum": sb.get("status") or "", "id": sid[-6:]}
+            out["msstore"] = m
+        except SystemExit as e:
+            print("Microsoft Store durumu alınamadı:", str(e)[:200])
+        except Exception as e:
+            print("Microsoft Store durumu alınamadı:", str(e)[:200])
+    out["ts"] = int(time.time())
+    return out
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -330,7 +402,13 @@ def main():
     print("Mağaza yorumu:", len(yor))
     if gp: print("Google Play:", len(gp["gun"]), "gün,", len(gp["ulke"]), "ülke satırı,", len(gp["vital"]), "vitals günü")
     if gp and not (gp["gun"] or gp["ulke"] or gp["vital"]): gp = None
+    try:
+        dr = durum(rels)
+        print("Mağaza durumu:", ", ".join(k for k in dr if k != "ts"))
+    except Exception as e:
+        print("Mağaza durumu atlandı:", e); dr = None
     payload = {"github": data, "appstore": app}
+    if dr: payload["durum"] = dr
     if gp: payload["play"] = gp
     if ms: payload["msstore"] = ms
     if yor: payload["yorum"] = yor
