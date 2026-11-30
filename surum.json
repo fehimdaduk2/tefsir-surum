@@ -1,15 +1,36 @@
 {
-  "version": "5.75",
+  "version": "5.76",
   "date": "2026-11-30",
   "notes": [
-    "Arapça arayüz: ilk açılışta Arapça tefsirler seçili gelir",
-    "Duyurular: ana duyurunun yanında zamanlı duyurular",
-    "Telif izni alınan eserler programı güncellemeden açılır"
+    "Duyurular: görülme sayımı (yalnız duyuru numarası)",
+    "Arama: hiçbir kaynakta sonuç çıkmayan aramalar eksik kitapları bulmak için sayılır (yalnız harfler, cihazsız)",
+    "Gizlilik açıklaması güncellendi"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Kurulum.exe",
-  "sha256": "a74ee3d15b72efc49097e5311327cfa032ead5d31aa3a7a2cfd1a8e1f20ff926",
-  "size": 41779200,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Kurulum.exe",
+  "sha256": "35701abb6899c645fb9c915d711c5a5e7d8213a6411767837e124b56efe2850f",
+  "size": 41781760,
   "history": [
+    {
+      "version": "5.75",
+      "date": "2026-11-30",
+      "notes": [
+        "Arapça arayüz: ilk açılışta Arapça tefsirler seçili gelir",
+        "Duyurular: ana duyurunun yanında zamanlı duyurular",
+        "Telif izni alınan eserler programı güncellemeden açılır"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Arabic interface: Arabic tafsirs are selected on first start",
+          "Announcements: timed notices beside the main one",
+          "Works cleared for copyright open without an update"
+        ],
+        "ar": [
+          "الواجهة العربية: تُختار التفاسير العربية عند أول تشغيل",
+          "الإعلانات: إعلانات مؤقتة بجانب الإعلان الرئيسي",
+          "الكتب التي يُؤذن بنشرها تُفتح دون تحديث البرنامج"
+        ]
+      }
+    },
     {
       "version": "5.74",
       "date": "2026-11-29",
@@ -2445,27 +2466,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "e43ffa9907fb110cc92855eace11e69c3e4721407eda3ac86de6dbf7574ed5f1",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "e9ec58ea5a0f614ea071e91b9d3d5bc6c775ad29493e7ab69c0a68b21be4f6f7",
     "size": 15365312
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Arabic interface: Arabic tafsirs are selected on first start",
-      "Announcements: timed notices beside the main one",
-      "Works cleared for copyright open without an update"
+      "Announcements: view counts (the announcement's number only)",
+      "Search: searches that find nothing in any source are counted to find missing books (letters only, no device)",
+      "Privacy text updated"
     ],
     "ar": [
-      "الواجهة العربية: تُختار التفاسير العربية عند أول تشغيل",
-      "الإعلانات: إعلانات مؤقتة بجانب الإعلان الرئيسي",
-      "الكتب التي يُؤذن بنشرها تُفتح دون تحديث البرنامج"
+      "الإعلانات: إحصاء المشاهدة (رقم الإعلان وحده)",
+      "البحث: يُحصى البحث الذي لا يجد نتيجة في أي مصدر لمعرفة الكتب الناقصة (الحروف وحدها، دون جهاز)",
+      "تحديث نص الخصوصية"
     ]
   }
 }
