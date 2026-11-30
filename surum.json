@@ -1,15 +1,36 @@
 {
-  "version": "5.76",
+  "version": "5.77",
   "date": "2026-11-30",
   "notes": [
-    "Duyurular: görülme sayımı (yalnız duyuru numarası)",
-    "Arama: hiçbir kaynakta sonuç çıkmayan aramalar eksik kitapları bulmak için sayılır (yalnız harfler, cihazsız)",
-    "Gizlilik açıklaması güncellendi"
+    "Arapça arayüz: bütün bölümler Arapça (fıkıh, hadis, siyer, biyografi, Hakkında ve Telif sayfaları)",
+    "Namaz vakitleri: Arap şehirleri ve şehre göre hesap yöntemi",
+    "İngilizce arayüzde eksik çeviriler tamamlandı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Kurulum.exe",
-  "sha256": "35701abb6899c645fb9c915d711c5a5e7d8213a6411767837e124b56efe2850f",
-  "size": 41781760,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Kurulum.exe",
+  "sha256": "70f0e43b6b382a322894b147dd820e270cf4dc121ec2bcdb2aa12d440e7de9d8",
+  "size": 41820672,
   "history": [
+    {
+      "version": "5.76",
+      "date": "2026-11-30",
+      "notes": [
+        "Duyurular: görülme sayımı (yalnız duyuru numarası)",
+        "Arama: hiçbir kaynakta sonuç çıkmayan aramalar eksik kitapları bulmak için sayılır (yalnız harfler, cihazsız)",
+        "Gizlilik açıklaması güncellendi"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Announcements: view counts (the announcement's number only)",
+          "Search: searches that find nothing in any source are counted to find missing books (letters only, no device)",
+          "Privacy text updated"
+        ],
+        "ar": [
+          "الإعلانات: إحصاء المشاهدة (رقم الإعلان وحده)",
+          "البحث: يُحصى البحث الذي لا يجد نتيجة في أي مصدر لمعرفة الكتب الناقصة (الحروف وحدها، دون جهاز)",
+          "تحديث نص الخصوصية"
+        ]
+      }
+    },
     {
       "version": "5.75",
       "date": "2026-11-30",
@@ -2466,27 +2487,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.76/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "e9ec58ea5a0f614ea071e91b9d3d5bc6c775ad29493e7ab69c0a68b21be4f6f7",
-    "size": 15365312
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "91e1a95320a141346a8382288381c6485617ac5d54f94379192df05827f97f6e",
+    "size": 15406272
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Announcements: view counts (the announcement's number only)",
-      "Search: searches that find nothing in any source are counted to find missing books (letters only, no device)",
-      "Privacy text updated"
+      "Arabic interface: every section in Arabic (fiqh, hadith, sira, biographies, About and Copyright pages)",
+      "Prayer times: Arab cities and the method by city",
+      "Missing English translations completed"
     ],
     "ar": [
-      "الإعلانات: إحصاء المشاهدة (رقم الإعلان وحده)",
-      "البحث: يُحصى البحث الذي لا يجد نتيجة في أي مصدر لمعرفة الكتب الناقصة (الحروف وحدها، دون جهاز)",
-      "تحديث نص الخصوصية"
+      "الواجهة العربية: الأقسام كلها بالعربية (الفقه والحديث والسيرة والتراجم وصفحتا «حول البرنامج» و«الحقوق»)",
+      "مواقيت الصلاة: مدن عربية، وطريقة الحساب بحسب المدينة",
+      "استكمال الترجمات الناقصة في الواجهة الإنجليزية"
     ]
   }
 }
