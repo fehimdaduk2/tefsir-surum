@@ -1,15 +1,36 @@
 {
-  "version": "5.74",
-  "date": "2026-11-29",
+  "version": "5.75",
+  "date": "2026-11-30",
   "notes": [
-    "Arama: hadis düğmeleri doğrudan Hadis sekmesinde açılır",
-    "Yapıştırılan Arapça metnin harekeleri kaldırılır",
-    "Siyer zaman çizelgesinde düzeltme"
+    "Arapça arayüz: ilk açılışta Arapça tefsirler seçili gelir",
+    "Duyurular: ana duyurunun yanında zamanlı duyurular",
+    "Telif izni alınan eserler programı güncellemeden açılır"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Kurulum.exe",
-  "sha256": "c18aae3d276ad35c091107275d3d203f57b86af68b9ea9c39af4cf996d4b12c8",
-  "size": 41777664,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Kurulum.exe",
+  "sha256": "a74ee3d15b72efc49097e5311327cfa032ead5d31aa3a7a2cfd1a8e1f20ff926",
+  "size": 41779200,
   "history": [
+    {
+      "version": "5.74",
+      "date": "2026-11-29",
+      "notes": [
+        "Arama: hadis düğmeleri doğrudan Hadis sekmesinde açılır",
+        "Yapıştırılan Arapça metnin harekeleri kaldırılır",
+        "Siyer zaman çizelgesinde düzeltme"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Search: hadith buttons open straight on the Hadith tab",
+          "Vowel marks are removed from pasted Arabic text",
+          "Fix in the Sīra timeline"
+        ],
+        "ar": [
+          "البحث: أزرار الحديث تفتح مباشرة على تبويب الحديث",
+          "تُزال الحركات من النص العربي الملصق",
+          "إصلاح في الخط الزمني للسيرة"
+        ]
+      }
+    },
     {
       "version": "5.73",
       "date": "2026-11-29",
@@ -2424,27 +2445,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.74/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "25177011870bb751c75af7519814dc481d24fe36c7cc1b64eefdfe251e6c6e32",
-    "size": 15361216
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.75/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "e43ffa9907fb110cc92855eace11e69c3e4721407eda3ac86de6dbf7574ed5f1",
+    "size": 15365312
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Search: hadith buttons open straight on the Hadith tab",
-      "Vowel marks are removed from pasted Arabic text",
-      "Fix in the Sīra timeline"
+      "Arabic interface: Arabic tafsirs are selected on first start",
+      "Announcements: timed notices beside the main one",
+      "Works cleared for copyright open without an update"
     ],
     "ar": [
-      "البحث: أزرار الحديث تفتح مباشرة على تبويب الحديث",
-      "تُزال الحركات من النص العربي الملصق",
-      "إصلاح في الخط الزمني للسيرة"
+      "الواجهة العربية: تُختار التفاسير العربية عند أول تشغيل",
+      "الإعلانات: إعلانات مؤقتة بجانب الإعلان الرئيسي",
+      "الكتب التي يُؤذن بنشرها تُفتح دون تحديث البرنامج"
     ]
   }
 }
