@@ -26,6 +26,8 @@ def FIX(L):
              ('href="img/', 'href="../img/'), ('src="img/', 'src="../img/'), ('poster="img/', 'poster="../img/'),
              ('content="img/', 'content="../img/'), ('src="tanitim.mp4"', 'src="../tanitim.mp4"'), ('href="tanitim.mp4"', 'href="../tanitim.mp4"'),
              ('href="./">', 'href="./">'), (SW_TR, SW[L])]
+        if L == 'ar':   # the Arabic page shows the video made from the Arabic interface
+            r += [('src="../tanitim.mp4"', 'src="../tanitim-ar.mp4"'), ('href="../tanitim.mp4"', 'href="../tanitim-ar.mp4"'), ('poster="../img/tanitim.jpg"', 'poster="../img/tanitim-ar.jpg"')]
         if page == 'gizlilik.html':
             r += [('<span class="langsw"><a href="gizlilik.html" aria-current="page">TR</a><a href="en/gizlilik.html">EN</a><a href="ar/gizlilik.html" lang="ar">عربي</a></span>',
                    '<span class="langsw"><a href="../gizlilik.html" hreflang="tr">TR</a>' + ('<a href="gizlilik.html" aria-current="page">EN</a><a href="../ar/gizlilik.html" lang="ar">عربي</a>' if L == 'en' else '<a href="../en/gizlilik.html">EN</a><a href="gizlilik.html" lang="ar" aria-current="page">عربي</a>') + '</span>')]
