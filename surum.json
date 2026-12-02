@@ -1,15 +1,36 @@
 {
-  "version": "5.77",
-  "date": "2026-11-30",
+  "version": "5.78",
+  "date": "2026-12-02",
   "notes": [
-    "Arapça arayüz: bütün bölümler Arapça (fıkıh, hadis, siyer, biyografi, Hakkında ve Telif sayfaları)",
-    "Namaz vakitleri: Arap şehirleri ve şehre göre hesap yöntemi",
-    "İngilizce arayüzde eksik çeviriler tamamlandı"
+    "Hadis kütüphanesi: yeni ana sayfa tasarımı (arama başlıkta, sade kitap rafları, okuma ilerlemesi)",
+    "Telefonda hadis kitapları iki sütunda",
+    "iPhone ve iPad: tilâvet ekran kilitliyken sürer, kilit ekranında âyet ve kâri"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Kurulum.exe",
-  "sha256": "70f0e43b6b382a322894b147dd820e270cf4dc121ec2bcdb2aa12d440e7de9d8",
-  "size": 41820672,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Kurulum.exe",
+  "sha256": "8909758717e4b2473c722e06de2a256fb61357aec7f9b35d14fcf3ba0650ec84",
+  "size": 41823744,
   "history": [
+    {
+      "version": "5.77",
+      "date": "2026-11-30",
+      "notes": [
+        "Arapça arayüz: bütün bölümler Arapça (fıkıh, hadis, siyer, biyografi, Hakkında ve Telif sayfaları)",
+        "Namaz vakitleri: Arap şehirleri ve şehre göre hesap yöntemi",
+        "İngilizce arayüzde eksik çeviriler tamamlandı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Arabic interface: every section in Arabic (fiqh, hadith, sira, biographies, About and Copyright pages)",
+          "Prayer times: Arab cities and the method by city",
+          "Missing English translations completed"
+        ],
+        "ar": [
+          "الواجهة العربية: الأقسام كلها بالعربية (الفقه والحديث والسيرة والتراجم وصفحتا «حول البرنامج» و«الحقوق»)",
+          "مواقيت الصلاة: مدن عربية، وطريقة الحساب بحسب المدينة",
+          "استكمال الترجمات الناقصة في الواجهة الإنجليزية"
+        ]
+      }
+    },
     {
       "version": "5.76",
       "date": "2026-11-30",
@@ -2487,27 +2508,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.77/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "91e1a95320a141346a8382288381c6485617ac5d54f94379192df05827f97f6e",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.78/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "4b11d392d0265aaf954a1e24da71ccd5ca81007f06209af21efae3dd7dd3dfc5",
     "size": 15406272
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Arabic interface: every section in Arabic (fiqh, hadith, sira, biographies, About and Copyright pages)",
-      "Prayer times: Arab cities and the method by city",
-      "Missing English translations completed"
+      "Hadith library: a new home page (search at the top, clean bookshelves, reading progress)",
+      "On phones the hadith books in two columns",
+      "iPhone and iPad: the recitation goes on with the screen locked; the verse and reciter on the lock screen"
     ],
     "ar": [
-      "الواجهة العربية: الأقسام كلها بالعربية (الفقه والحديث والسيرة والتراجم وصفحتا «حول البرنامج» و«الحقوق»)",
-      "مواقيت الصلاة: مدن عربية، وطريقة الحساب بحسب المدينة",
-      "استكمال الترجمات الناقصة في الواجهة الإنجليزية"
+      "مكتبة الحديث: تصميم جديد للصفحة الرئيسية (البحث في أعلاها، ورفوف كتب أبسط، ومقدار ما قرأت)",
+      "كتب الحديث على الهاتف في عمودين",
+      "آيفون وآيباد: تستمر التلاوة والشاشة مقفلة، مع الآية والقارئ على شاشة القفل"
     ]
   }
 }
