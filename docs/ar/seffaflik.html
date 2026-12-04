@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشفافية · مكتبة التفسير والحديث</title>
+<meta name="description" content="كم شخصًا تصل إليه مكتبة التفسير والحديث: التثبيتات والبلدان والأقسام المقروءة. أرقام إجمالية فقط.">
+<link rel="icon" href="../img/icon32.png">
+<style>
+:root { --bg: #fbfaf6; --surface: #ffffff; --line: #e4e0d4; --text: #1c2421; --muted: #5d6762; --brand: #14735a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0f1513; --surface: #161e1b; --line: #2a3631; --text: #e8ece9; --muted: #9aa6a0; --brand: #3fb58f; }
+}
+:root[data-theme="dark"] { --bg: #0f1513; --surface: #161e1b; --line: #2a3631; --text: #e8ece9; --muted: #9aa6a0; --brand: #3fb58f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header { border-bottom: 1px solid var(--line); padding: 18px 0; }
+header a { color: var(--brand); font-weight: 600; text-decoration: none; }
+h1 { font-size: 30px; line-height: 1.25; margin: 36px 0 6px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); font-size: 14px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; background: var(--surface); }
+th, td { text-align: start; vertical-align: top; padding: 9px 10px; border: 1px solid var(--line); }
+th { font-weight: 600; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+.mail { font-weight: 600; user-select: all; overflow-wrap: anywhere; }
+.langsw { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; }
+.langsw a { padding: 3px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 700; }
+.langsw a[aria-current] { background: var(--brand); color: #fff; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+@media (max-width: 560px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border-top: 0; } tr { border-top: 1px solid var(--line); margin-bottom: 8px; } td:first-child { font-weight: 600; } }
+</style>
+<script>/* kullanım sayacı: sayfa, süre ve indirme düğmesi; kimlik ve çerez yok (gizlilik.html) */(()=>{const U='https://tefsir-sayac.tefsirkutuphanesi.workers.dev/c';let r='';try{r=sessionStorage.getItem('tsr')||''}catch(e){}if(!/^[a-z0-9]{16}$/.test(r)){r=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');try{sessionStorage.setItem('tsr',r)}catch(e){}}
+const pg=(location.pathname.replace(/^\/tefsir-surum/,'').replace(/index\.html$/,'')||'/').toLowerCase().replace(/[^a-z0-9_\-\/.]/g,'').slice(0,40),w=innerWidth<600?'s':innerWidth<1024?'m':innerWidth<1600?'l':'xl',ua=navigator.userAgent;
+const o=/Android/.test(ua)?'android':/iPhone|iPad/.test(ua)?'ios':/Windows/.test(ua)?'windows':/Mac OS/.test(ua)?'darwin':/Linux/.test(ua)?'linux':'';let f='';try{const h=document.referrer?new URL(document.referrer).hostname:'';if(h&&h!==location.hostname)f=h.toLowerCase().replace(/[^a-z0-9.\-]/g,'').slice(0,60)}catch(e){}
+const send=(e,b)=>{const d=JSON.stringify({k:'w',r,s:pg,e:e||'',l:(document.documentElement.lang||'').slice(0,12),o,v:'',w,f:e?'':f});if(b&&navigator.sendBeacon)navigator.sendBeacon(U,new Blob([d],{type:'text/plain'}));else fetch(U,{method:'POST',body:d,keepalive:true,headers:{'Content-Type':'text/plain'}}).catch(()=>{})};
+send('');let n=0;setInterval(()=>{if(document.visibilityState==='visible'&&n<120){n++;send('acik')}},30000);
+document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;const h=a.href,k=/Kurulum\.exe/.test(h)?'windows':/macOS-arm64/.test(h)?'mac-arm':/macOS-amd64/.test(h)?'mac-intel':/Linux/.test(h)?'linux':/play\.google/.test(h)?'play':/\.apk/i.test(h)?'apk':'';if(k)send('indir:'+k,true)},true)})();</script>
+<style>
+.kp { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 18px 0; }
+.kp div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.kp b { display: block; font-size: 26px; line-height: 1.2; color: var(--brand); }
+.kp span { font-size: 13px; color: var(--muted); }
+.br { display: grid; grid-template-columns: minmax(110px, 1fr) 2fr 56px; gap: 8px; align-items: center; margin: 5px 0; font-size: 15px; }
+.br i { display: block; height: 9px; border-radius: 5px; background: var(--brand); opacity: .85; }
+.br em { font-style: normal; text-align: end; color: var(--muted); font-size: 14px; }
+@media (max-width: 560px) { #ay { display: table; } #ay tr { display: table-row; margin: 0; } #ay th, #ay td { display: table-cell; border: 1px solid var(--line); padding: 6px 7px; font-size: 13.5px; } }
+</style>
+</head>
+<body>
+<body>
+<header><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><a href="./">← مكتبة التفسير والحديث</a><span class="langsw"><a href="../seffaflik.html" hreflang="tr">TR</a><a href="../en/seffaflik.html">EN</a><a href="seffaflik.html" lang="ar" aria-current="page">عربي</a></span></div></header>
+<main class="wrap">
+<h1>الشفافية</h1>
+<p>البرنامج مجاني بلا إعلانات، ولا يُطلب من أحد مال ولا معلومات شخصية. تعرض هذه الصفحة بوضوح عدد من يصل إليهم هذا العمل. تأتي الأرقام كل ساعة من العدّ المجهول لاستخدام البرنامج (<a href="gizlilik.html">سياسة الخصوصية</a>)، ولا تحوي شيئًا عن أي شخص.</p>
+<div class="kp" id="kp"><p class="muted">جارٍ التحميل…</p></div>
+<h2>شهرًا بشهر</h2>
+<table id="ay"></table>
+<h2>البلدان</h2>
+<div id="ulke"></div>
+<p class="muted">تُعرض البلدان التي فيها 5 تثبيتات على الأقل.</p>
+<h2>الأقسام الأكثر فتحًا في آخر 30 يومًا</h2>
+<div id="bolum"></div>
+<h2>ما في المكتبة</h2>
+<ul><li>62 تفسيرًا متاحًا (بالعربية والتركية)</li><li>17 كتابًا في الحديث (منها الكتب الستة) مع شروحها وتراجم الرواة</li><li>47 كتابًا في الفقه على المذاهب الأربعة</li><li>السيرة والشمائل والتراجم</li><li>قراءة القرآن، والتلاوة بأصوات 29 قارئًا، والترجمات والمعجم</li></ul>
+<p class="muted" id="son"></p>
+</main>
+<footer><div class="wrap">© 2026 فهيم دادوك وكرم أوزونر · التواصل: <span class="mail">tefsirhadiskutuphanesi@gmail.com</span></div></footer>
+<script>
+(() => {
+  const T = {"k": ["التثبيتات (الإجمالي)", "استُخدم في آخر 30 يومًا", "البلدان", "مرات الفتح في آخر 30 يومًا", "التنزيلات (الموقع)"], "ayh": ["الشهر", "تثبيتات جديدة", "أجهزة مستخدِمة", "مرات الفتح"], "sec": {"tefsir": "التفسير", "mealler": "الترجمات", "mushaf": "المصحف", "hadis": "الحديث", "serh": "الشروح", "fikih": "الفقه", "sozluk": "المعجم", "arama": "البحث", "notlar": "الملاحظات", "kuranoku": "قراءة القرآن", "biyografi": "التراجم", "siyer": "السيرة"}, "son": "آخر تحديث", "yok": "تعذّر جلب الأرقام الآن؛ أعد المحاولة لاحقًا."}, $ = id => document.getElementById(id), nf = new Intl.NumberFormat('ar'), F = n => nf.format(n || 0);
+  let RN = null; try { RN = new Intl.DisplayNames(['ar'], { type: 'region' }); } catch (e) {}
+  fetch('https://tefsir-sayac.tefsirkutuphanesi.workers.dev/etki').then(r => r.json()).then(d => {
+    $('kp').innerHTML = [d.cihaz, d.aktif30, d.ulkeSay, d.oturum30, d.indirme].map((v, i) => '<div><b>' + F(v) + '</b><span>' + T.k[i] + '</span></div>').join('');
+    const bar = (L, ad) => { const m = Math.max(1, ...L.map(r => r.n)); return L.map(r => '<div class="br"><span>' + ad(r.x) + '</span><i style="width:' + Math.round(100 * r.n / m) + '%"></i><em>' + F(r.n) + '</em></div>').join(''); };
+    $('ulke').innerHTML = bar(d.ulke || [], x => { try { return RN ? RN.of(x) : x; } catch (e) { return x; } });
+    $('bolum').innerHTML = bar((d.bolum || []).filter(r => T.sec[r.x]), x => T.sec[x]);
+    const ay = m => { const [y, a] = m.split('-'); return new Date(+y, +a - 1, 15).toLocaleDateString('ar', { month: 'long', year: 'numeric' }); };
+    $('ay').innerHTML = '<tr>' + T.ayh.map(x => '<th>' + x + '</th>').join('') + '</tr>' + (d.ay || []).map(r => '<tr><td>' + ay(r.m) + '</td><td>' + F(r.yeni) + '</td><td>' + F(r.aktif) + '</td><td>' + F(r.oturum) + '</td></tr>').join('');
+    $('son').textContent = T.son + ': ' + new Date(d.ts * 1000).toLocaleString('ar', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+  }).catch(() => { $('kp').innerHTML = '<p class="muted">' + T.yok + '</p>'; });
+})();
+</script>
+</body>
+</html>
