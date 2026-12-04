@@ -1,0 +1,153 @@
+# Yayın merkezi, ikinci yarı: fehim1'deki «Yayın merkezi» işi paketleri derleyince sayaç bunu başlatır (yönetim
+# paneli › Yayın). Mac imzası ve GitHub sürümü (yayin.yml), iOS (ios.yml, TestFlight) ve Microsoft Store (msstore.yml)
+# başlatılır; sürüm oluşunca dosyalar GitHub'ın sağlamasıyla denetlenir ve surum.json güncellenir (programlar
+# güncellemeyi buradan görür); iOS işi Mac bulunamadığı için düşerse on dakika sonra yeniden denenir (üç kez).
+# «Geri al»: surum.json bir önceki sürüme döner (yeni kurulumlar ve güncellemeler o sürümü alır).
+# Dosyalar fehim1 işinin çıktısından sayaç üzerinden alınır (GitHub'ın imzalı kimlik belgesiyle; anahtar saklanmaz).
+name: Yayın merkezi
+run-name: "${{ inputs.islem == 'geri_al' && 'Geri al' || inputs.islem == 'deneme' && 'Deneme' || 'Yayın' }} ${{ inputs.surum }}"
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "fehim1 yayın merkezi işi (run id)"
+        default: ""
+      surum:
+        description: "Sürüm"
+        required: true
+      kanallar:
+        description: "Kanallar"
+        default: "masaustu,android,ios,msstore"
+      islem:
+        description: "yayin, deneme (yalnız dosyaların gelişi denenir) ya da geri_al"
+        default: "yayin"
+permissions:
+  contents: write
+  actions: write
+  id-token: write
+concurrency:
+  group: yayin-al
+  cancel-in-progress: false
+jobs:
+  yayin:
+    if: inputs.islem == 'yayin'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      V: ${{ inputs.surum }}
+      RUN: ${{ inputs.run }}
+      KANAL: ${{ inputs.kanallar }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sürüm bilgisi (fehim1 işinin çıktısı)
+        run: |
+          TOK=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=tefsir-sayac" | python3 -c 'import json,sys;print(json.load(sys.stdin)["value"])')
+          U=$(curl -sSf --retry 3 -X POST -H "Authorization: Bearer $TOK" -H "Content-Type: application/json" -d "{\"run\": \"$RUN\", \"ad\": \"surum\"}" https://tefsir-sayac.tefsirkutuphanesi.workers.dev/yayin/artifakt)
+          mkdir -p "$RUNNER_TEMP/surum" && curl -sSfL --retry 3 -o "$RUNNER_TEMP/s.zip" "$U" && python3 -m zipfile -e "$RUNNER_TEMP/s.zip" "$RUNNER_TEMP/surum" && ls -la "$RUNNER_TEMP/surum"
+      - name: İşleri başlat (Mac imzası ve sürüm, iOS, Microsoft Store)
+        run: |
+          date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/basla"
+          case ",$KANAL," in *,masaustu,*) gh workflow run yayin.yml -f run="$RUN" -f surum="$V" && echo "Yayın (Mac imzası, GitHub sürümü) başladı";; esac
+          case ",$KANAL," in *,ios,*) gh workflow run ios.yml -f run="$RUN" -f surum="$V" && echo "iOS başladı";; esac
+          case ",$KANAL," in *,msstore,*) gh workflow run msstore.yml -f run="$RUN" -f surum="$V" && echo "Microsoft Store başladı";; esac
+      - name: GitHub sürümü ve surum.json
+        if: contains(inputs.kanallar, 'masaustu')
+        run: |
+          set -e
+          ok=0; for i in $(seq 1 240); do
+            gh api "repos/$GH_REPO/releases/tags/v$V" > "$RUNNER_TEMP/api.json" 2>/dev/null && { ok=1; break; }
+            R=$(gh run list -w yayin.yml -L 5 --json databaseId,displayTitle,status,conclusion -q "[.[] | select(.displayTitle==\"Yayın $V\")][0] | .conclusion")
+            [ "$R" = failure ] && { echo "Yayın işi (yayin.yml) başarısız"; exit 1; }
+            sleep 15; done
+          [ $ok = 1 ] || { echo "sürüm GitHub'da oluşmadı"; exit 1; }
+          echo "yayın: https://github.com/$GH_REPO/releases/tag/v$V"
+          # the files may still be going up: checked again for a few minutes before it counts as wrong
+          for i in 1 2 3 4 5 6 7 8 0; do sleep 20; gh api "repos/$GH_REPO/releases/tags/v$V" > "$RUNNER_TEMP/api.json"
+            python3 "$RUNNER_TEMP/surum/yayin_dogrula.py" "$RUNNER_TEMP/surum/yayin.sha" "$RUNNER_TEMP/api.json" && break; [ $i = 0 ] && exit 1; done
+          git pull -q --ff-only origin main
+          python3 "$RUNNER_TEMP/surum/surum_guncelle.py" . "$V" "$RUNNER_TEMP/surum/notlar.json" "$RUNNER_TEMP/surum/yayin-bilgi.json" "$RUNNER_TEMP"/surum/Tefsir-Paket-*.zip
+          git add -A surum.json veri
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Sürüm $V"
+          for d in 2 4 8 16 0; do git push -q origin HEAD:main && break; [ $d = 0 ] && exit 1; sleep $d; git pull -q --rebase origin main; done
+          echo "SURUM.JSON GUNCELLENDI $V"
+      - name: iOS (Mac bulunamazsa yeniden dene)
+        if: contains(inputs.kanallar, 'ios')
+        run: |
+          B=$(cat "$RUNNER_TEMP/basla")
+          until R=$(gh run list -w ios.yml -L 10 --json databaseId,displayTitle,createdAt -q "[.[] | select(.displayTitle==\"iOS derlemesi $V\" and .createdAt >= \"$B\")][0].databaseId") && [ -n "$R" ] && [ "$R" != null ]; do sleep 10; done
+          echo "iOS işi: https://github.com/$GH_REPO/actions/runs/$R"
+          for t in 1 2 3 4; do
+            gh run watch "$R" -i 30 >/dev/null 2>&1 || true
+            X=$(gh run view "$R" --json conclusion -q .conclusion); echo "iOS deneme $t: $X"
+            [ "$X" = success ] && break
+            # no Mac given: the job is cancelled with no step run; anything else is a real failure
+            S=$(gh run view "$R" --json jobs -q '[.jobs[].steps[]? | select(.conclusion=="success")] | length')
+            [ "$X" = cancelled ] || [ "${S:-0}" = 0 ] || { echo "iOS işi başarısız"; exit 1; }
+            [ $t = 4 ] && { echo "iOS: Mac bulunamadı (dört deneme)"; exit 1; }
+            sleep 600; gh run rerun "$R"; sleep 20
+          done
+          gh run view "$R" --log 2>/dev/null | grep -ao 'YUKLENDI surum=[0-9.]* yapi=[0-9]*' | tail -1 || true
+      - name: Microsoft Store
+        if: contains(inputs.kanallar, 'msstore')
+        run: |
+          B=$(cat "$RUNNER_TEMP/basla")
+          until R=$(gh run list -w msstore.yml -L 10 --json databaseId,displayTitle,createdAt -q "[.[] | select(.displayTitle==\"Microsoft Store paketi $V\" and .createdAt >= \"$B\")][0].databaseId") && [ -n "$R" ] && [ "$R" != null ]; do sleep 10; done
+          echo "Store işi: https://github.com/$GH_REPO/actions/runs/$R"
+          gh run watch "$R" -i 30 --exit-status >/dev/null 2>&1 && echo "MICROSOFT STORE TAMAM" || { echo "Microsoft Store işi başarısız"; exit 1; }
+  # a trial from the panel: the fehim1 build's output reaches here through the counter; nothing is published
+  deneme:
+    if: inputs.islem == 'deneme'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sürüm bilgisi (fehim1 işinin çıktısı)
+        env:
+          RUN: ${{ inputs.run }}
+        run: |
+          TOK=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=tefsir-sayac" | python3 -c 'import json,sys;print(json.load(sys.stdin)["value"])')
+          U=$(curl -sSf --retry 3 -X POST -H "Authorization: Bearer $TOK" -H "Content-Type: application/json" -d "{\"run\": \"$RUN\", \"ad\": \"surum\"}" https://tefsir-sayac.tefsirkutuphanesi.workers.dev/yayin/artifakt)
+          mkdir -p s && curl -sSfL --retry 3 -o s.zip "$U" && python3 -m zipfile -e s.zip s && ls -la s && cat s/notlar.json s/yayin-bilgi.json
+          echo "DENEME TAMAM: dosyalar geldi, hiçbir şey yayımlanmadı"
+  geri_al:
+    if: inputs.islem == 'geri_al'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      V: ${{ inputs.surum }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: surum.json
+      - name: surum.json'u önceki sürüme döndür
+        run: |
+          set -e
+          python3 - <<'PY'
+          import json, os, subprocess
+          V = os.environ['V']; d = json.load(open('surum.json', encoding='utf-8'))
+          if d['version'] != V: raise SystemExit('surum.json şu an %s; %s geri alınamaz' % (d['version'], V))
+          p = d['history'][0]; P = p['version']
+          a = {x['name']: x for x in json.loads(subprocess.check_output(['gh', 'api', 'repos/%s/releases/tags/v%s' % (os.environ['GH_REPO'], P)]))['assets']}
+          U = 'https://github.com/%s/releases/download/v%s' % (os.environ['GH_REPO'], P)
+          sha = lambda n: (a[n].get('digest') or '').replace('sha256:', '')
+          k, ap = 'Guncelleme-Kurulum.exe', 'Guncelleme-Tefsir-Hadis-Android.apk'
+          if not sha(k) or not sha(ap): raise SystemExit('önceki sürümün dosyalarının sağlaması yok')
+          d['history'] = d['history'][1:]
+          d['version'], d['date'], d['notes'] = P, p['date'], p['notes']
+          if p.get('notes_i18n'): d['notes_i18n'] = p['notes_i18n']
+          else: d.pop('notes_i18n', None)
+          d['kurulum'], d['sha256'], d['size'] = U + '/' + k, sha(k), a[k]['size']
+          d['diger'] = {'darwin-arm64': U + '/Guncelleme-Tefsir-Hadis-macOS-arm64.zip', 'darwin-amd64': U + '/Guncelleme-Tefsir-Hadis-macOS-amd64.zip',
+                        'linux-amd64': U + '/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz', 'android-arm64': U + '/' + ap}
+          d['apk'] = {'url': U + '/' + ap, 'sha256': sha(ap), 'size': a[ap]['size']}
+          d['geri_alindi'] = V
+          json.dump(d, open('surum.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open('surum.json', 'a').write('\n')
+          print('surum.json: %s → %s' % (V, P))
+          PY
+          git add surum.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Geri al: $V"
+          for d in 2 4 8 16 0; do git push -q origin HEAD:main && break; [ $d = 0 ] && exit 1; sleep $d; git pull -q --rebase origin main; done
+          echo "GERI ALINDI $V"
+          # the "latest" mark of the releases page goes back to the previous version as well
+          P=$(python3 -c 'import json;print(json.load(open("surum.json"))["version"])'); gh release edit "v$P" --latest || true
