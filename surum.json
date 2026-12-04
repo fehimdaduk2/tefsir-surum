@@ -1,14 +1,31 @@
 {
-  "version": "5.79",
-  "date": "2026-12-03",
+  "version": "5.80",
+  "date": "2026-12-04",
   "notes": [
-    "Hadis bölümü: arama sonuçları, râvi sayfaları, konular, dosyalar, «Hadis mi?», kök ve şerh araması ile isnad şeceresi yeni tasarımda",
-    "Râvi sayfasında isim, Takrîb mertebesi ve işaretler başlıkta"
+    "Arama: sûre adı yazılınca (İsrâ, Kehf, Al-Baqara, الإسراء) en üstte sûre kartı; dokununca sûre açılır"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Kurulum.exe",
-  "sha256": "470f831c3de2e508b54ff90d2956c437e3af3fb9735faacbdd6f1436dee61f08",
-  "size": 41825280,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Kurulum.exe",
+  "sha256": "3ddba515472b2ea5a92512fea67764ed321d50c23a57e59db9b9d43a0dc6c14b",
+  "size": 41826816,
   "history": [
+    {
+      "version": "5.79",
+      "date": "2026-12-03",
+      "notes": [
+        "Hadis bölümü: arama sonuçları, râvi sayfaları, konular, dosyalar, «Hadis mi?», kök ve şerh araması ile isnad şeceresi yeni tasarımda",
+        "Râvi sayfasında isim, Takrîb mertebesi ve işaretler başlıkta"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Hadith section: search results, narrator pages, topics, files, «Is it a hadith?», root and commentary search and the isnad tree in the new design",
+          "On the narrator page the name, the Taqrib rank and the marks in the header"
+        ],
+        "ar": [
+          "قسم الحديث: نتائج البحث وصفحات الرواة والموضوعات والملفات و«أحديث هو؟» والبحث بالجذر وفي الشروح وشجرة الإسناد بالتصميم الجديد",
+          "في صفحة الراوي: الاسم ومرتبته في التقريب والعلامات في أعلى الصفحة"
+        ]
+      }
+    },
     {
       "version": "5.78",
       "date": "2026-12-02",
@@ -2528,25 +2545,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.79/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "de0087d9caabca51ddddb744aed8fef69e52e5db6270b3c25f2e56c41b64ea69",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.80/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "0ab1bb1a03856471f7a3f0b9d99475e53e765ae12038e298bbf6b53482fe1a04",
     "size": 15410368
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Hadith section: search results, narrator pages, topics, files, «Is it a hadith?», root and commentary search and the isnad tree in the new design",
-      "On the narrator page the name, the Taqrib rank and the marks in the header"
+      "Search: type a surah's name (Al-Isra, Kahf, Baqarah, الإسراء) and a card for the surah appears at the top; tap it to open the surah"
     ],
     "ar": [
-      "قسم الحديث: نتائج البحث وصفحات الرواة والموضوعات والملفات و«أحديث هو؟» والبحث بالجذر وفي الشروح وشجرة الإسناد بالتصميم الجديد",
-      "في صفحة الراوي: الاسم ومرتبته في التقريب والعلامات في أعلى الصفحة"
+      "البحث: اكتب اسم السورة (الإسراء، الكهف، البقرة) فتظهر بطاقة السورة في أعلى النتائج، وتفتحها بلمسة"
     ]
   }
 }
