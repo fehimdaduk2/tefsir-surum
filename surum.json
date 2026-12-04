@@ -1,16 +1,39 @@
 {
-  "version": "5.81",
+  "version": "5.82",
   "date": "2026-12-04",
   "notes": [
-    "Hadis okuma: metin öne çıktı; senet, tahrîc, hükümler, şerh, tefsirler ve fıkıh metnin altında sekmeler hâlinde",
-    "Tahrîc özeti kitap kutucuklarıyla; numaraya dokununca o hadis açılır",
-    "Senet: renk açıklaması, uyarı râvinin üzerinde; telefonda dikey zincir",
-    "Geniş ekranda şerh metnin yanında; kitapta ilerleme çizgisi"
+    "Hakkında: güncel tanıtım; tefsir, hadis, fıkıh, siyer, biyografi ve sözlük sayıları bölüm bölüm",
+    "Destek ol: GitHub Sponsors (mağaza sürümlerinde mağazada değerlendir)",
+    "İngilizce ve Arapça arayüzde eksik çeviriler tamamlandı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Kurulum.exe",
-  "sha256": "06b8df3a738b662ccf453818e4c6d0f49a16c8e05b0138268ccbda4c95639526",
-  "size": 41829376,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Kurulum.exe",
+  "sha256": "7317c39533c7438e413de5c82010aabb0935a8b6c577d4087ab7024e67125a34",
+  "size": 41833472,
   "history": [
+    {
+      "version": "5.81",
+      "date": "2026-12-04",
+      "notes": [
+        "Hadis okuma: metin öne çıktı; senet, tahrîc, hükümler, şerh, tefsirler ve fıkıh metnin altında sekmeler hâlinde",
+        "Tahrîc özeti kitap kutucuklarıyla; numaraya dokununca o hadis açılır",
+        "Senet: renk açıklaması, uyarı râvinin üzerinde; telefonda dikey zincir",
+        "Geniş ekranda şerh metnin yanında; kitapta ilerleme çizgisi"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Reading hadith: the text comes first; chain, takhrij, verdicts, commentary, tafsirs and fiqh as tabs under it",
+          "Takhrij summary as book boxes; tap a number to open that hadith",
+          "Chain: a colour key, the warning on the narrator himself; a vertical chain on phones",
+          "On wide screens the commentary beside the text; a progress line through the book"
+        ],
+        "ar": [
+          "قراءة الحديث: المتن أولًا، والإسناد والتخريج والأحكام والشرح والتفاسير والفقه تبويبات تحته",
+          "ملخص التخريج في بطاقات للكتب، وبلمسة على الرقم يُفتح الحديث",
+          "الإسناد: مفتاح للألوان، والتنبيه على الراوي نفسه، وسلسلة رأسية على الهاتف",
+          "على الشاشات العريضة الشرح بجانب المتن، وخط يبيّن موضعك من الكتاب"
+        ]
+      }
+    },
     {
       "version": "5.80",
       "date": "2026-12-04",
@@ -2563,29 +2586,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.81/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "3c433a91728e817f661f49952dd52b35818384a7570b5a9aa8aca54fe86b83f7",
-    "size": 15410368
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.82/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "f728b2f92c5acfcdfe905bb7bd90a6416f2a4ee36e69dfeb3bf66a48cfae51fd",
+    "size": 15418560
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Reading hadith: the text comes first; chain, takhrij, verdicts, commentary, tafsirs and fiqh as tabs under it",
-      "Takhrij summary as book boxes; tap a number to open that hadith",
-      "Chain: a colour key, the warning on the narrator himself; a vertical chain on phones",
-      "On wide screens the commentary beside the text; a progress line through the book"
+      "About: an up-to-date introduction; the numbers of tafsir, hadith, fiqh, sira, biographies and dictionaries by field",
+      "Support us: GitHub Sponsors (in the store versions, rate it in the store)",
+      "Missing translations completed in the English and Arabic interfaces"
     ],
     "ar": [
-      "قراءة الحديث: المتن أولًا، والإسناد والتخريج والأحكام والشرح والتفاسير والفقه تبويبات تحته",
-      "ملخص التخريج في بطاقات للكتب، وبلمسة على الرقم يُفتح الحديث",
-      "الإسناد: مفتاح للألوان، والتنبيه على الراوي نفسه، وسلسلة رأسية على الهاتف",
-      "على الشاشات العريضة الشرح بجانب المتن، وخط يبيّن موضعك من الكتاب"
+      "حول البرنامج: تعريف محدَّث، وأعداد التفاسير والحديث والفقه والسيرة والتراجم والمعاجم قسمًا قسمًا",
+      "ادعمنا: عبر GitHub Sponsors (وفي نسخ المتاجر: قيّم البرنامج في المتجر)",
+      "استكمال الترجمات الناقصة في الواجهتين الإنجليزية والعربية"
     ]
   }
 }
