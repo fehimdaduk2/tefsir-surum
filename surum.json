@@ -1,16 +1,37 @@
 {
-  "version": "5.85",
+  "version": "5.86",
   "date": "2026-12-05",
   "notes": [
-    "Bildirimlerim: gönderdiğiniz mesajların durumu ve cevabımız artık programda",
-    "Metin düzeltmeleri: bildirdiğiniz hatalar düzeltilince sürüm beklemeden programa geliyor",
-    "Okuma kampanyası: birlikte hatim kampanyalarına katılıp günlük cüzünüzü işaretleyebilirsiniz",
-    "İyileştirmeler: hata bildirimleri ve yeni kurulumun ilk ayarları daha akıllı"
+    "Düzeltme: Fıkıh'ta büyük kitaplardan bölüm dışa aktarma (Word, yazdır) yeniden çalışıyor"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Kurulum.exe",
-  "sha256": "671f2eb05fa57c46b0a211d8aca398c73f93db675ba3bee269fc7ab3f0ebb54f",
-  "size": 41899520,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Kurulum.exe",
+  "sha256": "8dffda314d63c63dba0f336f661c75ace282eb8a36c2145704cb1969366dfc09",
+  "size": 41900032,
   "history": [
+    {
+      "version": "5.85",
+      "date": "2026-12-05",
+      "notes": [
+        "Bildirimlerim: gönderdiğiniz mesajların durumu ve cevabımız artık programda",
+        "Metin düzeltmeleri: bildirdiğiniz hatalar düzeltilince sürüm beklemeden programa geliyor",
+        "Okuma kampanyası: birlikte hatim kampanyalarına katılıp günlük cüzünüzü işaretleyebilirsiniz",
+        "İyileştirmeler: hata bildirimleri ve yeni kurulumun ilk ayarları daha akıllı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "My messages: the state of the messages you sent and our reply are now in the program",
+          "Text corrections: errors you report reach the program as soon as they are fixed, without waiting for an update",
+          "Reading campaign: join shared khatm campaigns and mark your daily juz",
+          "Improvements: smarter error reports and first settings for new installs"
+        ],
+        "ar": [
+          "رسائلي: حالة رسائلك وردّنا عليها صارت داخل البرنامج",
+          "تصحيح النصوص: الأخطاء التي تبلغ عنها تصل إلى البرنامج فور تصحيحها دون انتظار تحديث",
+          "حملة القراءة: انضم إلى حملات الختم المشتركة وعلّم جزءك اليومي",
+          "تحسينات: تقارير أخطاء أذكى وإعدادات أولى أفضل للتثبيت الجديد"
+        ]
+      }
+    },
     {
       "version": "5.84",
       "date": "2026-12-05",
@@ -2653,29 +2674,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.85/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "4fa4d13e07f9005d95d847cf3de00ab4f7f66ebc9cb5d184fac107aaec0056a3",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.86/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "eb51132d5af5d05c950cba3a0177c7cd62319ccb30b10425ee1a83b17a126dd0",
     "size": 15443136
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "My messages: the state of the messages you sent and our reply are now in the program",
-      "Text corrections: errors you report reach the program as soon as they are fixed, without waiting for an update",
-      "Reading campaign: join shared khatm campaigns and mark your daily juz",
-      "Improvements: smarter error reports and first settings for new installs"
+      "Fix: exporting a section of the large fiqh books (Word, print) works again"
     ],
     "ar": [
-      "رسائلي: حالة رسائلك وردّنا عليها صارت داخل البرنامج",
-      "تصحيح النصوص: الأخطاء التي تبلغ عنها تصل إلى البرنامج فور تصحيحها دون انتظار تحديث",
-      "حملة القراءة: انضم إلى حملات الختم المشتركة وعلّم جزءك اليومي",
-      "تحسينات: تقارير أخطاء أذكى وإعدادات أولى أفضل للتثبيت الجديد"
+      "إصلاح: تصدير باب من كتب الفقه الكبيرة (وورد، طباعة) يعمل من جديد"
     ]
   }
 }
