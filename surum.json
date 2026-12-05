@@ -1,17 +1,41 @@
 {
-  "version": "5.83",
-  "date": "2026-12-04",
+  "version": "5.84",
+  "date": "2026-12-05",
   "notes": [
-    "Metin hatası bildirme: tefsir, hadis, şerh ve fıkıh sayfalarından yer bilgisiyle",
-    "Arama: sonuç çıkmayan kelimelerde «şunu da ara» önerisi",
-    "Hakkında: Destek bölümü yenilendi",
-    "Duyurular: kısa anketler ve size uygun duyurular",
-    "Hız ve kararlılık iyileştirmeleri"
+    "Hız: Biyografi ve Fıkıh bölümleri ile büyük fıkıh kitapları çok daha hızlı açılıyor",
+    "Fıkıh: âyet ve hadislerin fıkıh kitaplarındaki yerleri anında geliyor"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Kurulum.exe",
-  "sha256": "e14c4ccd10b500b62fd3dbe20bcef571c3d6f5db1b9fa08131ad0af4b2cc23ee",
-  "size": 41857024,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Kurulum.exe",
+  "sha256": "07ecd119ea74a5db6a4098e0c2dfa7f07bff927a017c7e181ddee337862a10d7",
+  "size": 41880576,
   "history": [
+    {
+      "version": "5.83",
+      "date": "2026-12-04",
+      "notes": [
+        "Metin hatası bildirme: tefsir, hadis, şerh ve fıkıh sayfalarından yer bilgisiyle",
+        "Arama: sonuç çıkmayan kelimelerde «şunu da ara» önerisi",
+        "Hakkında: Destek bölümü yenilendi",
+        "Duyurular: kısa anketler ve size uygun duyurular",
+        "Hız ve kararlılık iyileştirmeleri"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Report a text error: from tafsir, hadith, commentary and fiqh pages, with the location added",
+          "Search: a “you can also search for this” suggestion when a word finds nothing",
+          "About: the Support section renewed",
+          "Announcements: short surveys and announcements that fit you",
+          "Speed and stability improvements"
+        ],
+        "ar": [
+          "الإبلاغ عن خطأ في النص: من صفحات التفسير والحديث والشروح والفقه مع إضافة الموضع",
+          "البحث: اقتراح «يمكنك البحث عن هذا أيضًا» عندما لا تجد الكلمة نتيجة",
+          "حول البرنامج: تجديد قسم الدعم",
+          "الإعلانات: استبيانات قصيرة وإعلانات تناسبك",
+          "تحسينات في السرعة والثبات"
+        ]
+      }
+    },
     {
       "version": "5.82",
       "date": "2026-12-04",
@@ -2609,31 +2633,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.83/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "a13b1ab4e99259a86d099296d0bfc9779df18505396ee6e1c195e27ca6471da9",
-    "size": 15426752
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.84/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "8b17c150f4069e6551eefd06832bca5f52509efcfee724c64ccd373315e31e92",
+    "size": 15434944
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Report a text error: from tafsir, hadith, commentary and fiqh pages, with the location added",
-      "Search: a “you can also search for this” suggestion when a word finds nothing",
-      "About: the Support section renewed",
-      "Announcements: short surveys and announcements that fit you",
-      "Speed and stability improvements"
+      "Speed: the Biographies and Fiqh sections and the large fiqh books open much faster",
+      "Fiqh: the places of verses and hadiths in the fiqh books appear at once"
     ],
     "ar": [
-      "الإبلاغ عن خطأ في النص: من صفحات التفسير والحديث والشروح والفقه مع إضافة الموضع",
-      "البحث: اقتراح «يمكنك البحث عن هذا أيضًا» عندما لا تجد الكلمة نتيجة",
-      "حول البرنامج: تجديد قسم الدعم",
-      "الإعلانات: استبيانات قصيرة وإعلانات تناسبك",
-      "تحسينات في السرعة والثبات"
+      "السرعة: قسما التراجم والفقه وكتب الفقه الكبيرة تُفتح أسرع بكثير",
+      "الفقه: مواضع الآيات والأحاديث في كتب الفقه تظهر فورًا"
     ]
   }
 }
