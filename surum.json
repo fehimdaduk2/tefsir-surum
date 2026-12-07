@@ -1,13 +1,28 @@
 {
-  "version": "5.87",
-  "date": "2026-12-06",
+  "version": "5.88",
+  "date": "2026-12-07",
   "notes": [
-    "Kelime kökü: kök penceresinden «Sözlüklerde ara» ile kök kadim Arapça sözlüklerde açılıyor"
+    "Düzeltme: veri paketi indirilirken pencere kapatılınca oluşan hata giderildi; indirme arka planda tamamlanıyor"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Kurulum.exe",
-  "sha256": "9b62fb036b492d22e9de6787fa49ff9f1a48801f8c552c3eb3bdd8d8d1287cce",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Kurulum.exe",
+  "sha256": "15dfc353020e25d7227a567ada435d8dbfd5f2bb9a91c5a385414a6d34648946",
   "size": 41900544,
   "history": [
+    {
+      "version": "5.87",
+      "date": "2026-12-06",
+      "notes": [
+        "Kelime kökü: kök penceresinden «Sözlüklerde ara» ile kök kadim Arapça sözlüklerde açılıyor"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Word roots: «Search the dictionaries» in the root window opens the root in the classical Arabic dictionaries"
+        ],
+        "ar": [
+          "جذر الكلمة: زر «ابحث في المعاجم» في نافذة الجذر يفتح الجذر في المعاجم العربية القديمة"
+        ]
+      }
+    },
     {
       "version": "5.86",
       "date": "2026-12-05",
@@ -2689,23 +2704,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.87/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "1f9e3d531081f8913cc6df4f32455448e0374abd9e1954a7e6e69bbef7d79a1f",
-    "size": 15447232
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "cea75db6e4e854e9947246b084c0a47e02bea948caba802232d549ab71070e0a",
+    "size": 15443136
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Word roots: «Search the dictionaries» in the root window opens the root in the classical Arabic dictionaries"
+      "Fix: closing the window while a data pack downloads no longer causes an error; the download finishes in the background"
     ],
     "ar": [
-      "جذر الكلمة: زر «ابحث في المعاجم» في نافذة الجذر يفتح الجذر في المعاجم العربية القديمة"
+      "إصلاح: إغلاق النافذة أثناء تنزيل حزمة البيانات لم يعد يسبب خطأ؛ يكتمل التنزيل في الخلفية"
     ]
   }
 }
