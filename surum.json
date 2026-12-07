@@ -1,13 +1,28 @@
 {
-  "version": "5.89",
+  "version": "5.90",
   "date": "2026-12-07",
   "notes": [
-    "Düzeltme: telefonda Siyer ve Biyografi'de «Paketi indir» düğmesi yeniden çalışıyor"
+    "İndirme: bağlantı bir süre gidince veri indirmesi artık durmuyor, bağlantı dönünce kaldığı yerden devam ediyor"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Kurulum.exe",
-  "sha256": "ed0ef96d305d03cc784da3c89b8e6e3760e81005e29107eb820ed788181bde5a",
-  "size": 41900544,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Kurulum.exe",
+  "sha256": "5f1b7890711c2bf94afa8b8cd7ab8f64af493f37a522c50b92d6ad231bdb1cc8",
+  "size": 41901568,
   "history": [
+    {
+      "version": "5.89",
+      "date": "2026-12-07",
+      "notes": [
+        "Düzeltme: telefonda Siyer ve Biyografi'de «Paketi indir» düğmesi yeniden çalışıyor"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Fix: the «Download pack» button in Siyer and Biographies works again on phones"
+        ],
+        "ar": [
+          "إصلاح: زر «تنزيل الحزمة» في السيرة والتراجم يعمل من جديد على الهاتف"
+        ]
+      }
+    },
     {
       "version": "5.88",
       "date": "2026-12-07",
@@ -2719,23 +2734,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "7622c011f96a8498fa82e03b5ea389c8786aea0088e830639ac2f5b8f6f148fa",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "8b741b99de25c1fd2fda5bbfe9f7c497da8d0be235dbfaec617a79e9a6569ca7",
     "size": 15447232
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Fix: the «Download pack» button in Siyer and Biographies works again on phones"
+      "Downloads: the data download no longer stops when the connection drops for a while; it resumes when it comes back"
     ],
     "ar": [
-      "إصلاح: زر «تنزيل الحزمة» في السيرة والتراجم يعمل من جديد على الهاتف"
+      "التنزيل: لم يعد تنزيل البيانات يتوقف عند انقطاع الاتصال مؤقتًا، بل يستأنف من حيث توقف عند عودته"
     ]
   }
 }
