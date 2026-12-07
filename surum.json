@@ -1,13 +1,28 @@
 {
-  "version": "5.88",
+  "version": "5.89",
   "date": "2026-12-07",
   "notes": [
-    "Düzeltme: veri paketi indirilirken pencere kapatılınca oluşan hata giderildi; indirme arka planda tamamlanıyor"
+    "Düzeltme: telefonda Siyer ve Biyografi'de «Paketi indir» düğmesi yeniden çalışıyor"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Kurulum.exe",
-  "sha256": "15dfc353020e25d7227a567ada435d8dbfd5f2bb9a91c5a385414a6d34648946",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Kurulum.exe",
+  "sha256": "ed0ef96d305d03cc784da3c89b8e6e3760e81005e29107eb820ed788181bde5a",
   "size": 41900544,
   "history": [
+    {
+      "version": "5.88",
+      "date": "2026-12-07",
+      "notes": [
+        "Düzeltme: veri paketi indirilirken pencere kapatılınca oluşan hata giderildi; indirme arka planda tamamlanıyor"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Fix: closing the window while a data pack downloads no longer causes an error; the download finishes in the background"
+        ],
+        "ar": [
+          "إصلاح: إغلاق النافذة أثناء تنزيل حزمة البيانات لم يعد يسبب خطأ؛ يكتمل التنزيل في الخلفية"
+        ]
+      }
+    },
     {
       "version": "5.87",
       "date": "2026-12-06",
@@ -2704,23 +2719,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.88/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "cea75db6e4e854e9947246b084c0a47e02bea948caba802232d549ab71070e0a",
-    "size": 15443136
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.89/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "7622c011f96a8498fa82e03b5ea389c8786aea0088e830639ac2f5b8f6f148fa",
+    "size": 15447232
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Fix: closing the window while a data pack downloads no longer causes an error; the download finishes in the background"
+      "Fix: the «Download pack» button in Siyer and Biographies works again on phones"
     ],
     "ar": [
-      "إصلاح: إغلاق النافذة أثناء تنزيل حزمة البيانات لم يعد يسبب خطأ؛ يكتمل التنزيل في الخلفية"
+      "إصلاح: زر «تنزيل الحزمة» في السيرة والتراجم يعمل من جديد على الهاتف"
     ]
   }
 }
