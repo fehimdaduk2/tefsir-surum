@@ -1,13 +1,30 @@
 {
-  "version": "5.90",
-  "date": "2026-12-07",
+  "version": "5.91",
+  "date": "2026-12-08",
   "notes": [
-    "İndirme: bağlantı bir süre gidince veri indirmesi artık durmuyor, bağlantı dönünce kaldığı yerden devam ediyor"
+    "İndirme: bazı ülkelerde veri dosyaları daha yakın bir sunucudan iniyor",
+    "İlk açılış: cihazda yeterli boş yer yoksa indirmeden önce bildiriliyor",
+    "Kararlılık: programın kendi hataları daha çabuk bulunup düzeltilecek"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Kurulum.exe",
-  "sha256": "5f1b7890711c2bf94afa8b8cd7ab8f64af493f37a522c50b92d6ad231bdb1cc8",
-  "size": 41901568,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Kurulum.exe",
+  "sha256": "357fc6a23ae6e1938e008c5b44ad3cb779e888085d8b9e1b32a1c82a54d1dcaf",
+  "size": 41917440,
   "history": [
+    {
+      "version": "5.90",
+      "date": "2026-12-07",
+      "notes": [
+        "İndirme: bağlantı bir süre gidince veri indirmesi artık durmuyor, bağlantı dönünce kaldığı yerden devam ediyor"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Downloads: the data download no longer stops when the connection drops for a while; it resumes when it comes back"
+        ],
+        "ar": [
+          "التنزيل: لم يعد تنزيل البيانات يتوقف عند انقطاع الاتصال مؤقتًا، بل يستأنف من حيث توقف عند عودته"
+        ]
+      }
+    },
     {
       "version": "5.89",
       "date": "2026-12-07",
@@ -2734,23 +2751,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.90/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "8b741b99de25c1fd2fda5bbfe9f7c497da8d0be235dbfaec617a79e9a6569ca7",
-    "size": 15447232
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "1a2e90b6955a59be490eee2e1df3d3c4d764483425a8b677c394fd339388f31a",
+    "size": 15451328
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Downloads: the data download no longer stops when the connection drops for a while; it resumes when it comes back"
+      "Downloads: in some countries the data files come from a nearer server",
+      "First start: if the device lacks free space, you are told before the download",
+      "Stability: the program's own errors will be found and fixed sooner"
     ],
     "ar": [
-      "التنزيل: لم يعد تنزيل البيانات يتوقف عند انقطاع الاتصال مؤقتًا، بل يستأنف من حيث توقف عند عودته"
+      "التنزيل: في بعض البلدان تُنزَّل ملفات البيانات من خادم أقرب",
+      "التشغيل الأول: إن لم تكفِ مساحة الجهاز يُنبَّه إلى ذلك قبل التنزيل",
+      "الثبات: ستُكتشف أخطاء البرنامج نفسه وتُصلح أسرع"
     ]
   }
 }
