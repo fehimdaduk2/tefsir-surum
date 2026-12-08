@@ -1,15 +1,35 @@
 {
-  "version": "5.91",
+  "version": "5.92",
   "date": "2026-12-08",
   "notes": [
-    "İndirme: bazı ülkelerde veri dosyaları daha yakın bir sunucudan iniyor",
-    "İlk açılış: cihazda yeterli boş yer yoksa indirmeden önce bildiriliyor",
-    "Kararlılık: programın kendi hataları daha çabuk bulunup düzeltilecek"
+    "Android: Kur'an okuma arka planda ve ekran kilitliyken sürüyor",
+    "Kilit ekranı ve bildirim: sûre, âyet ve kâri ile önceki, durdur, sonraki düğmeleri"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Kurulum.exe",
-  "sha256": "357fc6a23ae6e1938e008c5b44ad3cb779e888085d8b9e1b32a1c82a54d1dcaf",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Kurulum.exe",
+  "sha256": "16ea4dc1c54714f4030cf654a59e0a71b100106d2bd03ae77a0b5cc7ff757c69",
   "size": 41917440,
   "history": [
+    {
+      "version": "5.91",
+      "date": "2026-12-08",
+      "notes": [
+        "İndirme: bazı ülkelerde veri dosyaları daha yakın bir sunucudan iniyor",
+        "İlk açılış: cihazda yeterli boş yer yoksa indirmeden önce bildiriliyor",
+        "Kararlılık: programın kendi hataları daha çabuk bulunup düzeltilecek"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Downloads: in some countries the data files come from a nearer server",
+          "First start: if the device lacks free space, you are told before the download",
+          "Stability: the program's own errors will be found and fixed sooner"
+        ],
+        "ar": [
+          "التنزيل: في بعض البلدان تُنزَّل ملفات البيانات من خادم أقرب",
+          "التشغيل الأول: إن لم تكفِ مساحة الجهاز يُنبَّه إلى ذلك قبل التنزيل",
+          "الثبات: ستُكتشف أخطاء البرنامج نفسه وتُصلح أسرع"
+        ]
+      }
+    },
     {
       "version": "5.90",
       "date": "2026-12-07",
@@ -2751,27 +2771,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.91/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "1a2e90b6955a59be490eee2e1df3d3c4d764483425a8b677c394fd339388f31a",
-    "size": 15451328
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "c446ee8ea29e1d438d710b42a98506a29f82773a877522b3460d2a67387c5342",
+    "size": 15455495
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Downloads: in some countries the data files come from a nearer server",
-      "First start: if the device lacks free space, you are told before the download",
-      "Stability: the program's own errors will be found and fixed sooner"
+      "Android: Qur'an recitation keeps playing in the background and with the screen locked",
+      "Lock screen and notification: surah, verse and reciter with previous, pause and next buttons"
     ],
     "ar": [
-      "التنزيل: في بعض البلدان تُنزَّل ملفات البيانات من خادم أقرب",
-      "التشغيل الأول: إن لم تكفِ مساحة الجهاز يُنبَّه إلى ذلك قبل التنزيل",
-      "الثبات: ستُكتشف أخطاء البرنامج نفسه وتُصلح أسرع"
+      "أندرويد: تستمر تلاوة القرآن في الخلفية ومع قفل الشاشة",
+      "شاشة القفل والإشعار: السورة والآية والقارئ مع أزرار السابق والإيقاف والتالي"
     ]
   }
 }
