@@ -2752,6 +2752,13 @@
         "url": "https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/veri/Tefsir-Paket-Siyer.zip",
         "sha256": "e4e8c954f737d0905b700aa1a2f5d1e9d0396337fda78fe6969315e864060309",
         "size": 12672473
+      },
+      {
+        "name": "Tefsir-Paket-Tahavi.zip",
+        "kind": "tahavi",
+        "url": "https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/veri/Tefsir-Paket-Tahavi.zip",
+        "sha256": "3a1491532410940509024e0f4bda24d9af2c6f7801eee12de32d9c0155cec9ef",
+        "size": 3146464
       }
     ]
   },
