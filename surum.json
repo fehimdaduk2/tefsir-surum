@@ -1,13 +1,30 @@
 {
-  "version": "5.94",
+  "version": "5.95",
   "date": "2026-12-11",
   "notes": [
-    "Düzeltme: Açılış sırasında ekran döndürülünce ya da boyutu değişince çıkan hata giderildi."
+    "Tasarım: telefonda âyete daha çok yer, kısa bölüm başlıkları",
+    "Üst çubuk sadeleşti; telif nedeniyle kapalı tefsirler listenin sonunda",
+    "Koyu tema telefonun ayarını izliyor; arama penceresinde son ve örnek aramalar"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Kurulum.exe",
-  "sha256": "1745db3ea26295b53bad470dc1b098b64840fa3a9bd2b3ba51049ea6af624433",
-  "size": 41944064,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Kurulum.exe",
+  "sha256": "1503e20b2f818dc42057c2b59f02e795617f452c82c748eb889227ea66bc1544",
+  "size": 41946624,
   "history": [
+    {
+      "version": "5.94",
+      "date": "2026-12-11",
+      "notes": [
+        "Düzeltme: Açılış sırasında ekran döndürülünce ya da boyutu değişince çıkan hata giderildi."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Fix: An error when the screen was rotated or resized while the app was starting has been fixed."
+        ],
+        "ar": [
+          "إصلاح: تم إصلاح خطأ كان يظهر عند تدوير الشاشة أو تغيير حجمها أثناء بدء التشغيل."
+        ]
+      }
+    },
     {
       "version": "5.93",
       "date": "2026-12-11",
@@ -2813,23 +2830,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "5b2a2344299c56905849c690e783f99756a08c31cf17e2d45c4945a491bc0e0b",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.95/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "90f46b8a836f61f74c25f09ae5d6fbb2409bf44577a1ebd5d3c84ed5b961ae46",
     "size": 15471879
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Fix: An error when the screen was rotated or resized while the app was starting has been fixed."
+      "Design: more room for the verse on phones, shorter section headers",
+      "A tidier top bar; tafsirs closed for copyright at the end of the list",
+      "Dark theme follows the device; recent and example searches in the search window"
     ],
     "ar": [
-      "إصلاح: تم إصلاح خطأ كان يظهر عند تدوير الشاشة أو تغيير حجمها أثناء بدء التشغيل."
+      "التصميم: مساحة أكبر للآية على الهاتف، وعناوين أقصر للأقسام",
+      "شريط علوي أبسط؛ والتفاسير المغلقة لحقوق النشر في آخر القائمة",
+      "السمة الداكنة تتبع إعداد الجهاز؛ وعمليات البحث الأخيرة والأمثلة في نافذة البحث"
     ]
   }
 }
