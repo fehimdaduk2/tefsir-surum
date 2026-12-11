@@ -1,14 +1,31 @@
 {
-  "version": "5.93",
+  "version": "5.94",
   "date": "2026-12-11",
   "notes": [
-    "Hadis: İmam Tahâvî'nin Şerhu Müşkili'l-Âsâr ve Şerhu Meâni'l-Âsâr'ı, Arapça aslıyla; hadisler 17 kitaptaki nazîrlerine, râviler tercemelerine bağlı",
-    "Ahkâm tefsirleri: Tahâvî'nin Ahkâmü'l-Kur'ân'ı âyetlere bağlı olarak Cessâs, İbnü'l-Arabî ve Kiyâ el-Herrâsî'nin yanında"
+    "Düzeltme: Açılış sırasında ekran döndürülünce ya da boyutu değişince çıkan hata giderildi."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Kurulum.exe",
-  "sha256": "4b2f19e3d769eb5c35333c479ba84b06c9bf7a748a606e1d4f20cecd38f0a79f",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Kurulum.exe",
+  "sha256": "1745db3ea26295b53bad470dc1b098b64840fa3a9bd2b3ba51049ea6af624433",
   "size": 41944064,
   "history": [
+    {
+      "version": "5.93",
+      "date": "2026-12-11",
+      "notes": [
+        "Hadis: İmam Tahâvî'nin Şerhu Müşkili'l-Âsâr ve Şerhu Meâni'l-Âsâr'ı, Arapça aslıyla; hadisler 17 kitaptaki nazîrlerine, râviler tercemelerine bağlı",
+        "Ahkâm tefsirleri: Tahâvî'nin Ahkâmü'l-Kur'ân'ı âyetlere bağlı olarak Cessâs, İbnü'l-Arabî ve Kiyâ el-Herrâsî'nin yanında"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Hadith: Imam al-Tahawi's Sharh Mushkil al-Athar and Sharh Ma'ani al-Athar in Arabic, each hadith linked to its parallels in the 17 books and its narrators to their biographies",
+          "Commentaries on the verses of law: al-Tahawi's Ahkam al-Qur'an, linked to its verses, beside al-Jassas, Ibn al-Arabi and al-Kiya al-Harrasi"
+        ],
+        "ar": [
+          "الحديث: شرح مشكل الآثار وشرح معاني الآثار للإمام الطحاوي بنصهما العربي، وكل حديث موصول بنظائره في الكتب السبعة عشر والرواة بتراجمهم",
+          "تفسير آيات الأحكام: أحكام القرآن للطحاوي موصولًا بآياته، بجانب الجصاص وابن العربي والكيا الهراسي"
+        ]
+      }
+    },
     {
       "version": "5.92",
       "date": "2026-12-08",
@@ -2796,25 +2813,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "9a858a02a470204884f7d2f3af7067195e389a0ce41cc7e45728b56662c53137",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.94/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "5b2a2344299c56905849c690e783f99756a08c31cf17e2d45c4945a491bc0e0b",
     "size": 15471879
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Hadith: Imam al-Tahawi's Sharh Mushkil al-Athar and Sharh Ma'ani al-Athar in Arabic, each hadith linked to its parallels in the 17 books and its narrators to their biographies",
-      "Commentaries on the verses of law: al-Tahawi's Ahkam al-Qur'an, linked to its verses, beside al-Jassas, Ibn al-Arabi and al-Kiya al-Harrasi"
+      "Fix: An error when the screen was rotated or resized while the app was starting has been fixed."
     ],
     "ar": [
-      "الحديث: شرح مشكل الآثار وشرح معاني الآثار للإمام الطحاوي بنصهما العربي، وكل حديث موصول بنظائره في الكتب السبعة عشر والرواة بتراجمهم",
-      "تفسير آيات الأحكام: أحكام القرآن للطحاوي موصولًا بآياته، بجانب الجصاص وابن العربي والكيا الهراسي"
+      "إصلاح: تم إصلاح خطأ كان يظهر عند تدوير الشاشة أو تغيير حجمها أثناء بدء التشغيل."
     ]
   }
 }
