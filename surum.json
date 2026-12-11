@@ -1,14 +1,32 @@
 {
-  "version": "5.92",
-  "date": "2026-12-08",
+  "version": "5.93",
+  "date": "2026-12-11",
   "notes": [
-    "Android: Kur'an okuma arka planda ve ekran kilitliyken sürüyor",
-    "Kilit ekranı ve bildirim: sûre, âyet ve kâri ile önceki, durdur, sonraki düğmeleri"
+    "Hadis: İmam Tahâvî'nin Şerhu Müşkili'l-Âsâr ve Şerhu Meâni'l-Âsâr'ı, Arapça aslıyla; hadisler 17 kitaptaki nazîrlerine, râviler tercemelerine bağlı",
+    "Ahkâm tefsirleri: Tahâvî'nin Ahkâmü'l-Kur'ân'ı âyetlere bağlı olarak Cessâs, İbnü'l-Arabî ve Kiyâ el-Herrâsî'nin yanında"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Kurulum.exe",
-  "sha256": "16ea4dc1c54714f4030cf654a59e0a71b100106d2bd03ae77a0b5cc7ff757c69",
-  "size": 41917440,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Kurulum.exe",
+  "sha256": "4b2f19e3d769eb5c35333c479ba84b06c9bf7a748a606e1d4f20cecd38f0a79f",
+  "size": 41944064,
   "history": [
+    {
+      "version": "5.92",
+      "date": "2026-12-08",
+      "notes": [
+        "Android: Kur'an okuma arka planda ve ekran kilitliyken sürüyor",
+        "Kilit ekranı ve bildirim: sûre, âyet ve kâri ile önceki, durdur, sonraki düğmeleri"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Android: Qur'an recitation keeps playing in the background and with the screen locked",
+          "Lock screen and notification: surah, verse and reciter with previous, pause and next buttons"
+        ],
+        "ar": [
+          "أندرويد: تستمر تلاوة القرآن في الخلفية ومع قفل الشاشة",
+          "شاشة القفل والإشعار: السورة والآية والقارئ مع أزرار السابق والإيقاف والتالي"
+        ]
+      }
+    },
     {
       "version": "5.91",
       "date": "2026-12-08",
@@ -2778,25 +2796,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.92/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "c446ee8ea29e1d438d710b42a98506a29f82773a877522b3460d2a67387c5342",
-    "size": 15455495
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.93/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "9a858a02a470204884f7d2f3af7067195e389a0ce41cc7e45728b56662c53137",
+    "size": 15471879
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Android: Qur'an recitation keeps playing in the background and with the screen locked",
-      "Lock screen and notification: surah, verse and reciter with previous, pause and next buttons"
+      "Hadith: Imam al-Tahawi's Sharh Mushkil al-Athar and Sharh Ma'ani al-Athar in Arabic, each hadith linked to its parallels in the 17 books and its narrators to their biographies",
+      "Commentaries on the verses of law: al-Tahawi's Ahkam al-Qur'an, linked to its verses, beside al-Jassas, Ibn al-Arabi and al-Kiya al-Harrasi"
     ],
     "ar": [
-      "أندرويد: تستمر تلاوة القرآن في الخلفية ومع قفل الشاشة",
-      "شاشة القفل والإشعار: السورة والآية والقارئ مع أزرار السابق والإيقاف والتالي"
+      "الحديث: شرح مشكل الآثار وشرح معاني الآثار للإمام الطحاوي بنصهما العربي، وكل حديث موصول بنظائره في الكتب السبعة عشر والرواة بتراجمهم",
+      "تفسير آيات الأحكام: أحكام القرآن للطحاوي موصولًا بآياته، بجانب الجصاص وابن العربي والكيا الهراسي"
     ]
   }
 }
