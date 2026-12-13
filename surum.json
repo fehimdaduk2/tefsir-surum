@@ -1,14 +1,33 @@
 {
-  "version": "5.97",
+  "version": "5.98",
   "date": "2026-12-13",
   "notes": [
-    "Yeni simge: mushafın sayfalarında Hz. İbrâhim (a.s.) duası",
-    "Siyer: yeni kapak, Mescid-i Nebevî ve Kâbe fotoğraflarıyla"
+    "Hadis–tefsir bağları: kalıp ifadelerden doğan yanlış eşleşmeler ayıklandı",
+    "Okuma: her tefsirde «Bu tefsirde ara» düğmesi ve Ctrl+F",
+    "Yeni simge programın içinde de"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Kurulum.exe",
-  "sha256": "c1f4f287ddd6c8b20116a7fbfbcf36449b7ed5347c5581781e9756613b025727",
-  "size": 42156544,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Kurulum.exe",
+  "sha256": "42aa62871fe73764fe4117c40d339286f39a320aac81327266b8c1732ec4ed09",
+  "size": 42107392,
   "history": [
+    {
+      "version": "5.97",
+      "date": "2026-12-13",
+      "notes": [
+        "Yeni simge: mushafın sayfalarında Hz. İbrâhim (a.s.) duası",
+        "Siyer: yeni kapak, Mescid-i Nebevî ve Kâbe fotoğraflarıyla"
+      ],
+      "notes_i18n": {
+        "en": [
+          "New icon: the prayer of Abraham (peace be upon him) on the pages of the Mushaf",
+          "Seerah: a new cover with photographs of the Prophet’s Mosque and the Kaaba"
+        ],
+        "ar": [
+          "أيقونة جديدة: دعاء إبراهيم عليه السلام على صفحات المصحف",
+          "السيرة: غلاف جديد بصور المسجد النبوي والكعبة"
+        ]
+      }
+    },
     {
       "version": "5.96",
       "date": "2026-12-12",
@@ -2874,25 +2893,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "cc1384e6dea2022ae54b83dceb12fcc2a169e5486a89e56cc0542dceaae01fd6",
-    "size": 15668487
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "af0ef8406ab433a4c2eab96382aaff0a1abfe01fa672bb1cebd0e95217996d79",
+    "size": 15619335
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "New icon: the prayer of Abraham (peace be upon him) on the pages of the Mushaf",
-      "Seerah: a new cover with photographs of the Prophet’s Mosque and the Kaaba"
+      "Hadith–tafsir links: false matches from set phrases removed",
+      "Reading: a “Search in this tafsir” button on every tafsir, and Ctrl+F",
+      "The new icon inside the program too"
     ],
     "ar": [
-      "أيقونة جديدة: دعاء إبراهيم عليه السلام على صفحات المصحف",
-      "السيرة: غلاف جديد بصور المسجد النبوي والكعبة"
+      "روابط الحديث بالتفسير: حُذفت المطابقات الخاطئة الناتجة عن العبارات المتكررة",
+      "القراءة: زر «ابحث في هذا التفسير» في كل تفسير، و Ctrl+F",
+      "الأيقونة الجديدة داخل البرنامج أيضًا"
     ]
   }
 }
