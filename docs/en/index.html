@@ -199,6 +199,13 @@ dialog.bagis::backdrop { background: rgba(10, 20, 18, .55); backdrop-filter: blu
 .bg-foot { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
 @media (max-width: 520px) { .bg-row { flex-wrap: wrap; } .bg-row > span:first-child { width: 100%; } .bagis-btn { padding: 7px 12px; font-size: 13.5px; gap: 5px; margin-inline-start: 6px; } }
 kbd{display:inline-block;font:600 .82em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:0 .45em;border:1px solid var(--line,#d9d4c7);border-bottom-width:2px;border-radius:6px;background:var(--surface);color:inherit;white-space:nowrap}
+/* the verse in the middle of the top bar: Abraham's prayer (a.s.), Bakara 2:127; its meaning under it, in the page's language */
+.ayet-top { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 2px 12px; }
+.ayet-top .ay-ar { font-family: "Amiri", serif; font-size: 20px; line-height: 1.75; color: var(--brand); white-space: nowrap; }
+.ayet-top .ay-tr { font-size: 12px; line-height: 1.3; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.ayet-top .ay-tr cite { font-style: normal; opacity: .75; white-space: nowrap; }
+@media (max-width: 1180px) { .ayet-top .ay-tr { white-space: normal; font-size: 11px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } }
+@media (max-width: 860px) { .ayet-top { display: none; } header.top .wrap.row1 > .grow-alt { display: block; flex: 1; } }
 </style>
 <script>/* kullanım sayacı: sayfa, süre ve indirme düğmesi; kimlik ve çerez yok (gizlilik.html) */(()=>{const U='https://tefsir-sayac.tefsirkutuphanesi.workers.dev/c';let r='';try{r=sessionStorage.getItem('tsr')||''}catch(e){}if(!/^[a-z0-9]{16}$/.test(r)){r=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');try{sessionStorage.setItem('tsr',r)}catch(e){}}
 const pg=(location.pathname.replace(/^\/tefsir-surum/,'').replace(/index\.html$/,'')||'/').toLowerCase().replace(/[^a-z0-9_\-\/.]/g,'').slice(0,40),w=innerWidth<600?'s':innerWidth<1024?'m':innerWidth<1600?'l':'xl',ua=navigator.userAgent;
@@ -209,7 +216,7 @@ document.addEventListener('click',ev=>{if(ev.target.closest&&ev.target.closest('
 </head>
 <body>
 <header class="top"><div class="wrap row1">
-  <a class="brand" href="#"><img src="../img/icon256.png" alt="">Tafsir &amp; Hadith Library</a><span class="grow"></span><span class="langsw"><a href="../" hreflang="tr">TR</a><a href="./" aria-current="page">EN</a><a href="../ar/" lang="ar" hreflang="ar">عربي</a></span><button class="bagis-btn" id="bagisBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.6h2c.7-1.5 2.2-2.6 4.3-2.6 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Support</span></button>
+  <a class="brand" href="#"><img src="../img/icon256.png" alt="">Tafsir &amp; Hadith Library</a><span class="ayet-top"><span class="ay-ar" lang="ar" dir="rtl">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ</span><span class="ay-tr">Our Lord, accept this from us. You alone are the All-Hearing, the All-Knowing. <cite>(al-Baqarah 2:127)</cite></span></span><span class="grow-alt" hidden></span><span class="langsw"><a href="../" hreflang="tr">TR</a><a href="./" aria-current="page">EN</a><a href="../ar/" lang="ar" hreflang="ar">عربي</a></span><button class="bagis-btn" id="bagisBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.6h2c.7-1.5 2.2-2.6 4.3-2.6 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Support</span></button>
 </div><div class="wrap row2">
   <nav><a href="#video">Video</a><a href="#kuran">Qur'an</a><a href="#ezber">Memorize</a><a href="#takip">Follow</a><a href="#hadis">Hadith</a><a href="#fikih">Fiqh</a><a href="#biyografi">Biographies</a><a href="#siyer">Sīra</a><a href="#notlar">Notes</a><a href="#diller">Languages</a><a href="#telefon">Devices</a><a href="#kutuphane">Library</a><a href="#kurulum">Download</a><a href="#sss">FAQ</a></nav>
 </div></header>
