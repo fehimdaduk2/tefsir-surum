@@ -1,16 +1,38 @@
 {
-  "version": "5.96",
-  "date": "2026-12-12",
+  "version": "5.97",
+  "date": "2026-12-13",
   "notes": [
-    "İlk açılış: indirme yarıda kalırsa uygulama yeniden açılınca kaldığı yerden kendiliğinden sürer",
-    "İlk açılış: indirme sırasında ekran açık kalır",
-    "Telefonda daha küçük ilk indirme; Fıkıh ve Siyer sonradan indirilebilir",
-    "Düzeltmeler: kullanım sayımı"
+    "Yeni simge: mushafın sayfalarında Hz. İbrâhim (a.s.) duası",
+    "Siyer: yeni kapak, Mescid-i Nebevî ve Kâbe fotoğraflarıyla"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Kurulum.exe",
-  "sha256": "731c703a4f43915675d8c4b81e79e0a2ecd8a6c2dacd069eb7068d2c856a1af0",
-  "size": 41951232,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Kurulum.exe",
+  "sha256": "c1f4f287ddd6c8b20116a7fbfbcf36449b7ed5347c5581781e9756613b025727",
+  "size": 42156544,
   "history": [
+    {
+      "version": "5.96",
+      "date": "2026-12-12",
+      "notes": [
+        "İlk açılış: indirme yarıda kalırsa uygulama yeniden açılınca kaldığı yerden kendiliğinden sürer",
+        "İlk açılış: indirme sırasında ekran açık kalır",
+        "Telefonda daha küçük ilk indirme; Fıkıh ve Siyer sonradan indirilebilir",
+        "Düzeltmeler: kullanım sayımı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "First run: an interrupted download resumes by itself when the app is opened again",
+          "First run: the screen stays on while downloading",
+          "Smaller first download on phones; Fiqh and Seerah can be added later",
+          "Fixes: usage counting"
+        ],
+        "ar": [
+          "التشغيل الأول: يستأنف التنزيل المتوقف تلقائيًا عند فتح التطبيق مجددًا",
+          "التشغيل الأول: تبقى الشاشة مضاءة أثناء التنزيل",
+          "تنزيل أول أصغر على الهاتف؛ يمكن إضافة الفقه والسيرة لاحقًا",
+          "إصلاحات: إحصاء الاستخدام"
+        ]
+      }
+    },
     {
       "version": "5.95",
       "date": "2026-12-11",
@@ -2852,29 +2874,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.96/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "09dc2ab548d111c5bcd328af909a82597becdcb1f658e818d4e3fefc3248df15",
-    "size": 15475975
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.97/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "cc1384e6dea2022ae54b83dceb12fcc2a169e5486a89e56cc0542dceaae01fd6",
+    "size": 15668487
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "First run: an interrupted download resumes by itself when the app is opened again",
-      "First run: the screen stays on while downloading",
-      "Smaller first download on phones; Fiqh and Seerah can be added later",
-      "Fixes: usage counting"
+      "New icon: the prayer of Abraham (peace be upon him) on the pages of the Mushaf",
+      "Seerah: a new cover with photographs of the Prophet’s Mosque and the Kaaba"
     ],
     "ar": [
-      "التشغيل الأول: يستأنف التنزيل المتوقف تلقائيًا عند فتح التطبيق مجددًا",
-      "التشغيل الأول: تبقى الشاشة مضاءة أثناء التنزيل",
-      "تنزيل أول أصغر على الهاتف؛ يمكن إضافة الفقه والسيرة لاحقًا",
-      "إصلاحات: إحصاء الاستخدام"
+      "أيقونة جديدة: دعاء إبراهيم عليه السلام على صفحات المصحف",
+      "السيرة: غلاف جديد بصور المسجد النبوي والكعبة"
     ]
   }
 }
