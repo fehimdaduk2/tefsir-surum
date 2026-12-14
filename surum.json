@@ -1,15 +1,36 @@
 {
-  "version": "5.98",
-  "date": "2026-12-13",
+  "version": "5.99",
+  "date": "2026-12-14",
   "notes": [
-    "Hadis–tefsir bağları: kalıp ifadelerden doğan yanlış eşleşmeler ayıklandı",
-    "Okuma: her tefsirde «Bu tefsirde ara» düğmesi ve Ctrl+F",
-    "Yeni simge programın içinde de"
+    "Geri düğmesi: bölümler arasında gelinen yere dönüş (Alt+←, farenin ve telefonun geri tuşu da)",
+    "Hadis düğmesi okunan kitap sayfasına döner",
+    "Hadis kaynağı penceresinde Hadis Kütüphanesi bağlantısı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Kurulum.exe",
-  "sha256": "42aa62871fe73764fe4117c40d339286f39a320aac81327266b8c1732ec4ed09",
-  "size": 42107392,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Kurulum.exe",
+  "sha256": "ecae06d7c442175a58f912940eb580c0ecccecac01fcdc7ecc932a262d33274f",
+  "size": 42108416,
   "history": [
+    {
+      "version": "5.98",
+      "date": "2026-12-13",
+      "notes": [
+        "Hadis–tefsir bağları: kalıp ifadelerden doğan yanlış eşleşmeler ayıklandı",
+        "Okuma: her tefsirde «Bu tefsirde ara» düğmesi ve Ctrl+F",
+        "Yeni simge programın içinde de"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Hadith–tafsir links: false matches from set phrases removed",
+          "Reading: a “Search in this tafsir” button on every tafsir, and Ctrl+F",
+          "The new icon inside the program too"
+        ],
+        "ar": [
+          "روابط الحديث بالتفسير: حُذفت المطابقات الخاطئة الناتجة عن العبارات المتكررة",
+          "القراءة: زر «ابحث في هذا التفسير» في كل تفسير، و Ctrl+F",
+          "الأيقونة الجديدة داخل البرنامج أيضًا"
+        ]
+      }
+    },
     {
       "version": "5.97",
       "date": "2026-12-13",
@@ -2893,27 +2914,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.98/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "af0ef8406ab433a4c2eab96382aaff0a1abfe01fa672bb1cebd0e95217996d79",
-    "size": 15619335
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "d21c047eb5165d716027721e3fa285fd23c08dd28533d6417609b5958398475f",
+    "size": 15623431
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Hadith–tafsir links: false matches from set phrases removed",
-      "Reading: a “Search in this tafsir” button on every tafsir, and Ctrl+F",
-      "The new icon inside the program too"
+      "Back button: return to where you came from across sections (also Alt+←, the mouse and phone back buttons)",
+      "The Hadith button returns to the book page you were reading",
+      "A Hadith Library link in the hadith source window"
     ],
     "ar": [
-      "روابط الحديث بالتفسير: حُذفت المطابقات الخاطئة الناتجة عن العبارات المتكررة",
-      "القراءة: زر «ابحث في هذا التفسير» في كل تفسير، و Ctrl+F",
-      "الأيقونة الجديدة داخل البرنامج أيضًا"
+      "زر الرجوع: العودة إلى المكان السابق بين الأقسام (وكذلك Alt+← وزر الرجوع في الفأرة والهاتف)",
+      "زر الحديث يعيدك إلى صفحة الكتاب التي كنت تقرؤها",
+      "رابط مكتبة الحديث في نافذة مصدر الحديث"
     ]
   }
 }
