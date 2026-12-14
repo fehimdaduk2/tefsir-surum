@@ -1,0 +1,42 @@
+# App Store ekran görüntüleri (elle): «appstore-ekran» dalındaki <dil>/<iphone|ipad>/*.jpg görüntüleri sürümün bütün dillerine
+# yüklenir (fehim1/ios/magaza/cek-ios.js ve cerceve-ios.js üretir). İncelemedeki sürüm önce geri çekilir, sonra yeniden gönderilir.
+name: App Store ekran görüntüleri
+run-name: "App Store ekran görüntüleri ${{ inputs.surum }}"
+on:
+  workflow_dispatch:
+    inputs:
+      surum:
+        description: "Sürüm (ör. 5.99)"
+        required: true
+      gonder:
+        description: "Yükledikten sonra incelemeye gönder"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: appstore
+  cancel-in-progress: false
+jobs:
+  ekran:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: appstore-ekran
+          path: ekran
+      - name: Yükle ve gönder
+        env:
+          KID: ${{ secrets.APPLE_API_KEY_ID }}
+          ISS: ${{ secrets.APPLE_API_ISSUER_ID }}
+          P8K: ${{ secrets.APPLE_API_KEY_P8 }}
+          V: ${{ inputs.surum }}
+          GONDER: ${{ inputs.gonder }}
+        run: |
+          printf '%s\n' "$P8K" > "$RUNNER_TEMP/AuthKey.p8" && chmod 600 "$RUNNER_TEMP/AuthKey.p8"
+          pip3 install -q cryptography
+          export P8="$RUNNER_TEMP/AuthKey.p8"
+          python3 .github/appstore_ekran.py "$V" ekran
+          [ "$GONDER" = true ] && python3 .github/appstore.py "$V" "" || echo "incelemeye gönderilmedi (istenmedi)"
