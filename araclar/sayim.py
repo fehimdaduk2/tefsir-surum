@@ -3,7 +3,7 @@
 yazılmaz: GitHub'ın bu iş için imzaladığı kısa ömürlü kimlik belgesiyle (OIDC) projenin sayacına gönderilir; sayaç
 belgeyi GitHub'ın anahtarlarıyla doğrular (yalnız bu depo, main dalı). Yöntem: güncelleme dosyaları (Guncelleme-*)
 ayrı sayılır; tarayıcıların ve denetleyicilerin her dosyadan indirmesi, her sürümün en az indirilen dosyası kadar düşülür."""
-import sys, base64, datetime, gzip, json, os, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
+import sys, base64, csv, datetime, gzip, json, os, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 API = "https://api.github.com/repos/fehimdaduk2/tefsir-surum/releases?per_page=100&page=%d"
 SAYAC = "https://tefsir-sayac.tefsirkutuphanesi.workers.dev/indirme"
@@ -311,9 +311,17 @@ def durum(rels):
             def ag(u):
                 with urllib.request.urlopen(urllib.request.Request("https://api.appstoreconnect.apple.com" + u, headers={"Authorization": "Bearer " + tok}), timeout=60) as r:
                     return json.load(r)
-            vs = ag("/v1/apps/%s/appStoreVersions?filter[platform]=IOS&limit=5&fields[appStoreVersions]=versionString,appStoreState,appVersionState,createdDate" % APP_ID).get("data", [])
+            vr = ag("/v1/apps/%s/appStoreVersions?filter[platform]=IOS&limit=5&fields[appStoreVersions]=versionString,appStoreState,appVersionState,createdDate,appStoreVersionPhasedRelease"
+                    "&include=appStoreVersionPhasedRelease&fields[appStoreVersionPhasedReleases]=phasedReleaseState,currentDayNumber,startDate" % APP_ID)
+            vs = vr.get("data", [])
             vs.sort(key=lambda v: v["attributes"].get("createdDate") or "", reverse=True)
-            a = {"surumler": [{"surum": v["attributes"].get("versionString"), "durum": v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")} for v in vs[:3]]}
+            ph = {x["id"]: x.get("attributes") or {} for x in vr.get("included") or [] if x.get("type") == "appStoreVersionPhasedReleases"}
+            def sv(v):
+                o = {"surum": v["attributes"].get("versionString"), "durum": v["attributes"].get("appStoreState") or v["attributes"].get("appVersionState")}
+                pid = (((v.get("relationships") or {}).get("appStoreVersionPhasedRelease") or {}).get("data") or {}).get("id")
+                if pid and pid in ph: o["kademe"] = ph[pid].get("phasedReleaseState"); o["gun"] = ph[pid].get("currentDayNumber")
+                return o
+            a = {"surumler": [sv(v) for v in vs[:3]]}
             bs = ag("/v1/builds?filter[app]=%s&sort=-uploadedDate&limit=1&fields[builds]=version,processingState,uploadedDate&include=preReleaseVersion&fields[preReleaseVersions]=version" % APP_ID)
             if bs.get("data"):
                 b0 = bs["data"][0]["attributes"]; pv = (bs.get("included") or [{}])[0].get("attributes", {}).get("version", "")
@@ -507,6 +515,112 @@ def play_islem():
         print("Play komutu olmadı:", str(e)[:150]); return {"ok": False, "hata": str(e)[:300]}
 
 
+# ---- the App Store: the phased release command from the panel (pause, resume, open to all), like Google Play's ----
+def app_islem():
+    try:
+        req = urllib.request.Request(SAYAC.replace("/indirme", "/appislem"), headers={"Authorization": "Bearer " + oidc(), "User-Agent": "tefsir-sayim"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            o = json.load(r)
+    except Exception as e:
+        print("App Store komutu okunamadı:", str(e)[:150]); return None
+    if not o: return None
+    try:
+        tok = apple_jwt(*(os.environ[k].strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8")))
+        def ac(method, u, body=None):
+            req = urllib.request.Request("https://api.appstoreconnect.apple.com" + u, method=method, data=None if body is None else json.dumps(body).encode(),
+                                         headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                t = r.read(); return json.loads(t) if t else {}
+        st = {"duraklat": "PAUSED", "devam": "ACTIVE", "tamam": "COMPLETE"}.get(o.get("islem"))
+        if not st: raise RuntimeError("bilinmeyen komut")
+        vs = ac("GET", "/v1/apps/%s/appStoreVersions?filter[platform]=IOS&filter[versionString]=%s" % (APP_ID, urllib.parse.quote(str(o.get("surum") or "")))).get("data", [])
+        if not vs: raise RuntimeError("sürüm bulunamadı")
+        pr = ac("GET", "/v1/appStoreVersions/%s/appStoreVersionPhasedRelease" % vs[0]["id"]).get("data")
+        if not pr: raise RuntimeError("bu sürümde kademeli yayın yok")
+        ac("PATCH", "/v1/appStoreVersionPhasedReleases/%s" % pr["id"], {"data": {"type": "appStoreVersionPhasedReleases", "id": pr["id"], "attributes": {"phasedReleaseState": st}}})
+        print("App Store komutu uygulandı:", o.get("islem")); return {"ok": True}
+    except urllib.error.HTTPError as e:
+        try: why = json.loads(e.read().decode()).get("errors", [{}])[0].get("detail", "")
+        except Exception: why = ""
+        print("App Store komutu olmadı: HTTP", e.code); return {"ok": False, "hata": ("HTTP %d %s" % (e.code, why))[:300]}
+    except Exception as e:
+        print("App Store komutu olmadı:", str(e)[:150]); return {"ok": False, "hata": str(e)[:300]}
+
+
+# ---- the App Store page's numbers (Apple's analytics reports): how often the app was shown and its page opened, the
+# first downloads, by day and by where people came from. Apple makes the reports once a day: read once a day (05 UTC)
+# or when asked (ANALIZ=1). The first time, the report request is made; the numbers come a day or two later ----
+def app_analiz():
+    if not (time.gmtime().tm_hour == 5 or os.environ.get("ANALIZ") == "1"): return None
+    tok = apple_jwt(*(os.environ[k].strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8")))
+    def ac(u, method="GET", body=None):
+        req = urllib.request.Request(u if u.startswith("http") else "https://api.appstoreconnect.apple.com" + u, method=method, data=None if body is None else json.dumps(body).encode(),
+                                     headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            t = r.read(); return json.loads(t) if t else {}
+    reqs = [x for x in ac("/v1/apps/%s/analyticsReportRequests" % APP_ID).get("data", []) if x["attributes"].get("accessType") == "ONGOING" and not x["attributes"].get("stoppedDueToInactivity")]
+    if not reqs:
+        ac("/v1/analyticsReportRequests", "POST", {"data": {"type": "analyticsReportRequests", "attributes": {"accessType": "ONGOING"}, "relationships": {"app": {"data": {"type": "apps", "id": APP_ID}}}}})
+        print("App Store analiz raporu istendi; sayılar bir iki gün sonra gelir"); return None
+    reps = ac("/v1/analyticsReportRequests/%s/reports?limit=200" % reqs[0]["id"]).get("data", [])
+    want = {"App Store Discovery and Engagement Standard": "kesif", "App Downloads Standard": "indirme"}
+    gun, kaynak, ulke = {}, {}, {}
+    for rp in reps:
+        k = want.get(rp["attributes"].get("name"))
+        if not k: continue
+        ins = ac("/v1/analyticsReports/%s/instances?filter[granularity]=DAILY&limit=40" % rp["id"]).get("data", [])
+        ins.sort(key=lambda x: x["attributes"].get("processingDate") or "")
+        for i in ins[-35:]:
+            for sg in ac("/v1/analyticsReportInstances/%s/segments" % i["id"]).get("data", []):
+                raw = urllib.request.urlopen(sg["attributes"]["url"], timeout=90).read()
+                try: raw = gzip.decompress(raw)
+                except Exception: pass
+                lines = raw.decode("utf-8", "replace").splitlines()
+                if not lines: continue
+                d = "\t" if "\t" in lines[0] else ","
+                rows = list(csv.reader(lines, delimiter=d)); head = [h.strip() for h in rows[0]]
+                ix = {h: n for n, h in enumerate(head)}
+                for c in rows[1:]:
+                    if len(c) != len(head): continue
+                    g = c[ix["Date"]][:10] if "Date" in ix else ""
+                    try: n = int(float(c[ix["Counts"]])) if "Counts" in ix else 0
+                    except ValueError: n = 0
+                    src = c[ix["Source Type"]] if "Source Type" in ix else ""
+                    G = gun.setdefault(g, [0, 0, 0]); S = kaynak.setdefault(src or "?", [0, 0, 0])
+                    if k == "kesif":
+                        ev = c[ix["Event"]] if "Event" in ix else ""
+                        j = 0 if ev == "Impression" else 1 if ev == "Page view" else -1
+                        if j >= 0: G[j] += n; S[j] += n
+                    else:
+                        dt = c[ix["Download Type"]] if "Download Type" in ix else ""
+                        if dt in ("First-time download", "Redownload"):
+                            G[2] += n; S[2] += n
+                            if "Territory" in ix: ulke[c[ix["Territory"]]] = ulke.get(c[ix["Territory"]], 0) + n
+    if not gun: print("App Store analiz: henüz sayı yok"); return None
+    gun = dict(sorted(gun.items())[-35:])
+    print("App Store analiz:", len(gun), "gün,", len(kaynak), "kaynak")
+    return {"gun": gun, "kaynak": kaynak, "ulke": dict(sorted(ulke.items(), key=lambda x: -x[1])[:15])}
+
+
+# ---- TestFlight: what the testers sent from the app (a note with a screenshot, or a crash with their words): to the
+# panel's inbox ----
+def testflight():
+    tok = apple_jwt(*(os.environ[k].strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8")))
+    out = []
+    for tur, path in (("ekran", "betaFeedbackScreenshotSubmissions"), ("cokme", "betaFeedbackCrashSubmissions")):
+        try:
+            req = urllib.request.Request("https://api.appstoreconnect.apple.com/v1/apps/%s/%s?limit=20&sort=-createdDate" % (APP_ID, path), headers={"Authorization": "Bearer " + tok})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                d = json.load(r).get("data", [])
+        except urllib.error.HTTPError as e:
+            print("TestFlight", tur, "okunamadı: HTTP", e.code); continue
+        for x in d:
+            a = x.get("attributes") or {}
+            out.append({"id": x["id"][:64], "tur": tur, "ts": a.get("createdDate") or "", "m": (a.get("comment") or "")[:1500], "cihaz": a.get("deviceModel") or "",
+                        "os": a.get("osVersion") or "", "eposta": a.get("email") or "", "foto": [s.get("url") for s in (a.get("screenshots") or []) if s.get("url")][:3]})
+    return out
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -546,6 +660,17 @@ def main():
     if gp: print("Google Play:", len(gp["gun"]), "gün,", len(gp["ulke"]), "ülke satırı,", len(gp["vital"]), "vitals günü")
     if gp and not (gp["gun"] or gp["ulke"] or gp["vital"]): gp = None
     pi = play_islem()   # before the stores' states are read, so the card shows the outcome
+    ai = app_islem() if os.environ.get("APPLE_API_KEY_P8") else None
+    try:
+        aan = app_analiz() if os.environ.get("APPLE_API_KEY_P8") else None
+    except urllib.error.HTTPError as e:
+        print("App Store analiz atlandı: HTTP", e.code); aan = None
+    except Exception as e:
+        print("App Store analiz atlandı:", str(e)[:200]); aan = None
+    try:
+        tfg = testflight() if os.environ.get("APPLE_API_KEY_P8") else []
+    except Exception as e:
+        print("TestFlight atlandı:", str(e)[:200]); tfg = []
     try:
         dr = durum(rels)
         print("Mağaza durumu:", ", ".join(k for k in dr if k != "ts"))
@@ -559,6 +684,9 @@ def main():
     payload = {"github": data, "appstore": app}
     if cs: payload["cevapSonuc"] = cs
     if pi: payload["playSonuc"] = pi
+    if ai: payload["appSonuc"] = ai
+    if aan: payload["appAnaliz"] = aan
+    if tfg: payload["tfGeri"] = tfg
     if dr: payload["durum"] = dr
     if spn: payload["sponsor"] = spn
     if gp: payload["play"] = gp
