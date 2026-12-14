@@ -1,0 +1,41 @@
+# App Store'a gönderim (yayın akışı, yayin-al.yml, iOS işi bitince başlatır; elle de çalışır): TestFlight'taki yapıyı App
+# Store sürümüne bağlar, «Neler yeni»yi her dilde yazar ve sürümü Apple incelemesine gönderir (.github/appstore.py).
+name: App Store
+run-name: "App Store ${{ inputs.surum }}"
+on:
+  workflow_dispatch:
+    inputs:
+      surum:
+        description: "Sürüm (ör. 5.99)"
+        required: true
+      yapi:
+        description: "Yapı no (boşsa o sürümün son yapısı)"
+        required: false
+        default: ""
+      notlar:
+        description: "Neler yeni: base64 JSON {tr, en, ar} listeleri"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: appstore
+  cancel-in-progress: false
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - name: İncelemeye gönder
+        env:
+          KID: ${{ secrets.APPLE_API_KEY_ID }}
+          ISS: ${{ secrets.APPLE_API_ISSUER_ID }}
+          P8K: ${{ secrets.APPLE_API_KEY_P8 }}
+          NOTLAR: ${{ inputs.notlar }}
+          V: ${{ inputs.surum }}
+          Y: ${{ inputs.yapi }}
+        run: |
+          printf '%s\n' "$P8K" > "$RUNNER_TEMP/AuthKey.p8" && chmod 600 "$RUNNER_TEMP/AuthKey.p8"
+          pip3 install -q cryptography
+          P8="$RUNNER_TEMP/AuthKey.p8" python3 .github/appstore.py "$V" "$Y"

@@ -88,7 +88,11 @@ jobs:
             [ $t = 4 ] && { echo "iOS: Mac bulunamadı (dört deneme)"; exit 1; }
             sleep 600; gh run rerun "$R"; sleep 20
           done
-          gh run view "$R" --log 2>/dev/null | grep -ao 'YUKLENDI surum=[0-9.]* yapi=[0-9]*' | tail -1 || true
+          Y=$(gh run view "$R" --log 2>/dev/null | grep -ao 'YUKLENDI surum=[0-9.]* yapi=[0-9]*' | tail -1 || true); echo "$Y"
+          # then to the App Store: the build tied to the version, «what's new» written, sent to Apple's review
+          N=$(python3 -c 'import json,sys,base64;n=json.load(open(sys.argv[1],encoding="utf-8"));print(base64.b64encode(json.dumps({"tr":n.get("surum"),"en":n.get("surum_en"),"ar":n.get("surum_ar")},ensure_ascii=False).encode()).decode())' "$RUNNER_TEMP/surum/notlar.json" 2>/dev/null || true)
+          gh workflow run appstore.yml -f surum="$V" -f yapi="${Y##*yapi=}" -f notlar="$N" && echo "App Store gönderimi başladı" || echo "App Store gönderimi başlatılamadı"
+
       - name: Microsoft Store
         if: contains(inputs.kanallar, 'msstore')
         run: |
