@@ -50,7 +50,9 @@ def notes():
         if isinstance(v, str):
             v = [x for x in v.splitlines() if x.strip()]
         if v:
-            out[k] = "\n".join("• " + x.strip().lstrip("•-– ").strip() for x in v)[:3900]
+            t = "\n".join("• " + x.strip().lstrip("•-– ").strip() for x in v)
+            # Apple refuses some transliteration marks in «What's new» (ʿ ʾ): plain apostrophes
+            out[k] = t.translate({0x2BF: "'", 0x2BE: "'", 0x2BB: "'", 0x2BC: "'"})[:3900]
     return out
 
 
