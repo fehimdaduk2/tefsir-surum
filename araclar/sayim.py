@@ -74,7 +74,10 @@ def appstore():
                 er = (json.loads(e.read().decode(errors="replace")).get("errors") or [{}])[0]
                 why = "".join(ch if not ch.isdigit() else "#" for ch in "%s: %s" % (er.get("code", ""), er.get("detail", "")))[:300]
             except Exception: why = ""
-            print("App Store raporu alınamadı:", d, e.code, why); continue
+            print("App Store raporu alınamadı:", d, e.code, why)
+            if "vendor" in str(why).lower():   # the secret itself is masked: only its shape, to tell a typo from a wrong number
+                print(f"  (APPLE_VENDOR_NUMBER {len(vendor)} karakter, {'yalnız rakam' if vendor.isdigit() else 'rakam dışı karakter var'})")
+            continue
         head = rows[0].split("\t"); ix = {h: n for n, h in enumerate(head)}
         n = 0
         for line in rows[1:]:
