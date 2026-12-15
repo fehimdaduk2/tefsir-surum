@@ -21,7 +21,9 @@ def sayac(method, body=None):
     req = urllib.request.Request(SAYAC, method=method, data=None if body is None else json.dumps(body).encode(),
                                  headers={"Authorization": "Bearer " + sayim.oidc(), "Content-Type": "application/json", "User-Agent": "tefsir-magaza"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        t = r.read(); return json.loads(t) if t else {}
+        t = r.read()
+    try: return json.loads(t) if t else {}
+    except ValueError: return {"cevap": t.decode(errors="replace")[:100]}   # «ok» after a POST
 
 
 # ---- Google Play: the listing of each language (title 30, short 80, full description 4000) ----
