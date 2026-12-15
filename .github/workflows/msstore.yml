@@ -35,6 +35,11 @@ jobs:
           $kit = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin" -Directory | Where-Object { $_.Name -match '^10\.' } | Sort-Object Name -Descending | Select-Object -First 1
           $bin = Join-Path $kit.FullName "x64"; Write-Host "SDK: $bin"
           $v = (Get-Content ayar.json | ConvertFrom-Json).surum
+          # the Store's version is four numbers without leading zeros: 6.00 → 6.0.0.0 (the 6.00 package came as 6.00.0.0)
+          $mf = "paket\AppxManifest.xml"; $m = Get-Content $mf -Raw
+          $m = [regex]::Replace($m, '(<Identity[^>]*?\sVersion=")([0-9.]+)"', { param($x) $x.Groups[1].Value + (($x.Groups[2].Value.Split('.') | ForEach-Object { [int]$_ }) -join '.') + '"' })
+          [IO.File]::WriteAllText((Resolve-Path $mf), $m)
+          Select-String -Path $mf -Pattern '\sVersion="[0-9.]+"' | Select-Object -First 1 | ForEach-Object { Write-Host $_.Line.Trim() }
           Push-Location paket
           & "$bin\makepri.exe" createconfig /cf ..\priconfig.xml /dq tr-TR_en-US_ar /pv 10.0.0 /o
           & "$bin\makepri.exe" new /pr . /cf ..\priconfig.xml /of resources.pri /o
