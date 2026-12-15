@@ -1,15 +1,36 @@
 {
-  "version": "5.99",
-  "date": "2026-12-14",
+  "version": "6.00",
+  "date": "2026-12-15",
   "notes": [
-    "Geri düğmesi: bölümler arasında gelinen yere dönüş (Alt+←, farenin ve telefonun geri tuşu da)",
-    "Hadis düğmesi okunan kitap sayfasına döner",
-    "Hadis kaynağı penceresinde Hadis Kütüphanesi bağlantısı"
+    "Hadis penceresi: üstte Geri düğmesi (son 3 sayfa, kalınan yerle)",
+    "Hadis penceresi: tek tıkla Hadis ana sayfası",
+    "Alttaki geri düğmesi kaldırıldı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Kurulum.exe",
-  "sha256": "ecae06d7c442175a58f912940eb580c0ecccecac01fcdc7ecc932a262d33274f",
-  "size": 42108416,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Kurulum.exe",
+  "sha256": "8c6f519e5d512d36a7250089bdc476f8dca0aa789b9947b2950669d4b4e7cff1",
+  "size": 42109440,
   "history": [
+    {
+      "version": "5.99",
+      "date": "2026-12-14",
+      "notes": [
+        "Geri düğmesi: bölümler arasında gelinen yere dönüş (Alt+←, farenin ve telefonun geri tuşu da)",
+        "Hadis düğmesi okunan kitap sayfasına döner",
+        "Hadis kaynağı penceresinde Hadis Kütüphanesi bağlantısı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Back button: return to where you came from across sections (also Alt+←, the mouse and phone back buttons)",
+          "The Hadith button returns to the book page you were reading",
+          "A Hadith Library link in the hadith source window"
+        ],
+        "ar": [
+          "زر الرجوع: العودة إلى المكان السابق بين الأقسام (وكذلك Alt+← وزر الرجوع في الفأرة والهاتف)",
+          "زر الحديث يعيدك إلى صفحة الكتاب التي كنت تقرؤها",
+          "رابط مكتبة الحديث في نافذة مصدر الحديث"
+        ]
+      }
+    },
     {
       "version": "5.98",
       "date": "2026-12-13",
@@ -2914,27 +2935,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v5.99/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "d21c047eb5165d716027721e3fa285fd23c08dd28533d6417609b5958398475f",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "305cf15031b6771c3eb2d93ae13a98aa5ff4741a724447d1eb9f9d4c06690ea7",
     "size": 15623431
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Back button: return to where you came from across sections (also Alt+←, the mouse and phone back buttons)",
-      "The Hadith button returns to the book page you were reading",
-      "A Hadith Library link in the hadith source window"
+      "Hadith window: Back button at the top (last 3 pages, where you left off)",
+      "Hadith window: the Hadith home page in one click",
+      "The back button at the bottom was removed"
     ],
     "ar": [
-      "زر الرجوع: العودة إلى المكان السابق بين الأقسام (وكذلك Alt+← وزر الرجوع في الفأرة والهاتف)",
-      "زر الحديث يعيدك إلى صفحة الكتاب التي كنت تقرؤها",
-      "رابط مكتبة الحديث في نافذة مصدر الحديث"
+      "نافذة الحديث: زر الرجوع في الأعلى (آخر ثلاث صفحات، من حيث توقفت)",
+      "نافذة الحديث: الصفحة الرئيسية للحديث بنقرة واحدة",
+      "أُزيل زر الرجوع في أسفل الشاشة"
     ]
   }
 }
