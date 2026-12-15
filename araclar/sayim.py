@@ -243,6 +243,7 @@ def finish(tok, today, days, ulke):
                         v = mv.get("decimalValue", {}).get("value")
                         if v is not None: vit.setdefault(d, {})[mv["metric"]] = float(v)
         out["vital"] = [{"gun": d, "cokme": v.get("crashRate"), "pcokme": v.get("userPerceivedCrashRate"), "anr": v.get("anrRate"), "panr": v.get("userPerceivedAnrRate"), "kisi": int(v.get("distinctUsers") or 0)} for d, v in sorted(vit.items())]
+        out["bellek"] = bellek(tok, body["timelineSpec"])
     except urllib.error.HTTPError as e:
         try: why = json.loads(e.read().decode()).get("error", {}).get("message", "")
         except Exception: why = ""
@@ -250,6 +251,46 @@ def finish(tok, today, days, ulke):
     except Exception as e:
         print("Android vitals alınamadı:", e)
     return out
+
+
+def bellek(tok, spec):
+    """Google Play's memory requirement (from 15 February 2027): the daily P90 of anonymous RSS + swap and of bitmap
+    memory, by the app's state (foreground, background …), and the low-memory-kill rate. Reported on Android 16+ only,
+    and only where Google has enough users; days without data are simply missing."""
+    res = {"gun": {}, "lmk": {}}
+    def q(metric_set, metrics, dims):
+        body = {"timelineSpec": spec, "metrics": metrics, "dimensions": dims}
+        req = urllib.request.Request("https://playdeveloperreporting.googleapis.com/v1beta1/apps/%s/%s:query" % (PKG, metric_set), data=json.dumps(body).encode(),
+                                     headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r: return json.load(r).get("rows", [])
+    def gun(row): st = row["startTime"]; return "%04d-%02d-%02d" % (st["year"], st["month"], st["day"])
+    def val(row):
+        return {mv["metric"]: float(mv.get("decimalValue", {}).get("value")) for mv in row.get("metrics", []) if mv.get("decimalValue", {}).get("value") is not None}
+    def dim(row, k):
+        for dv in row.get("dimensions", []):
+            if dv.get("dimension") == k: return dv.get("stringValue") or str(dv.get("int64Value") or "")
+        return ""
+    for metric_set, metric, i in (("anonRssAndSwapMemoryUsageMetricSet", "anonRssAndSwapMemoryUsageP90", 0), ("bitmapMemoryUsageMetricSet", "bitmapMemoryUsageP90", 1)):
+        try:
+            rows = q(metric_set, [metric, "distinctUsers"], ["appState"])
+            if rows and i == 0: print("Bellek örneği:", json.dumps(rows[-1])[:400])
+            for row in rows:
+                v, st = val(row), (dim(row, "appState") or "?")[:24]
+                if metric not in v: continue
+                slot = res["gun"].setdefault(gun(row), {}).setdefault(st, [None, None, 0])
+                slot[i] = v[metric]; slot[2] = max(slot[2], int(v.get("distinctUsers") or 0))
+        except urllib.error.HTTPError as e:
+            print("Play bellek ölçümü alınamadı (%s): HTTP %d %s" % (metric_set, e.code, e.read().decode()[:300]))
+        except Exception as e:
+            print("Play bellek ölçümü alınamadı (%s): %s" % (metric_set, e))
+    try:
+        for row in q("lmkRateMetricSet", ["userPerceivedLmkRate", "distinctUsers"], []):
+            v = val(row)
+            if "userPerceivedLmkRate" in v: res["lmk"][gun(row)] = v["userPerceivedLmkRate"]
+    except Exception as e:
+        print("Play LMK oranı alınamadı:", e)
+    print("Play bellek:", len(res["gun"]), "gün,", len(res["lmk"]), "LMK günü")
+    return res
 
 
 def msstore():
