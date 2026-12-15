@@ -1,0 +1,37 @@
+# Mağaza metinleri (panel › İndirmeler › Mağaza metinleri): «oku» üç mağazanın şu anki metinlerini panele getirir;
+# «yaz» panelde onaylanan metinleri Google Play'e ve App Store'a uygular (.github/magaza_metin.py). Panel başlatır.
+name: Mağaza metinleri
+run-name: "Mağaza metinleri: ${{ inputs.islem }}"
+on:
+  workflow_dispatch:
+    inputs:
+      islem:
+        description: "oku ya da yaz"
+        default: "oku"
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: magaza-metin
+  cancel-in-progress: false
+jobs:
+  metin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Metinler
+        env:
+          ISLEM: ${{ inputs.islem }}
+          KID: ${{ secrets.APPLE_API_KEY_ID }}
+          ISS: ${{ secrets.APPLE_API_ISSUER_ID }}
+          P8K: ${{ secrets.APPLE_API_KEY_P8 }}
+          GOOGLE_PLAY_ANAHTAR: ${{ secrets.GOOGLE_PLAY_ANAHTAR }}
+          MSSTORE_TENANT: ${{ secrets.MSSTORE_TENANT }}
+          MSSTORE_CLIENT: ${{ secrets.MSSTORE_CLIENT }}
+          MSSTORE_SECRET: ${{ secrets.MSSTORE_SECRET }}
+        run: |
+          case "$ISLEM" in oku|yaz) ;; *) echo "islem: oku ya da yaz"; exit 1;; esac
+          printf '%s\n' "$P8K" > "$RUNNER_TEMP/AuthKey.p8" && chmod 600 "$RUNNER_TEMP/AuthKey.p8"
+          pip3 install -q cryptography
+          P8="$RUNNER_TEMP/AuthKey.p8" python3 .github/magaza_metin.py "$ISLEM"

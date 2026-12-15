@@ -118,6 +118,22 @@ if not ph:
     except SystemExit as e:
         print("kademeli yayın açılamadı:", str(e)[:300])
 
+# the store texts approved in the admin panel (İndirmeler › Mağaza metinleri): the name, subtitle, description,
+# keywords and promotional text of this new version (Apple lets them change only with a version)
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import magaza_metin as MM
+    T = ((MM.sayac("GET") or {}).get("onay") or {}).get("app")
+    if T:
+        infos = call("GET", f"/v1/apps/{app}/appInfos")["data"]
+        iduz = next((i for i in infos if (i["attributes"].get("appStoreState") or i["attributes"].get("state")) not in ("READY_FOR_SALE", "READY_FOR_DISTRIBUTION")), None)
+        class _A: call = staticmethod(call)
+        print(MM.app_uygula(T, A=_A, surum_id=vid, info_id=iduz["id"] if iduz else None))
+except SystemExit as e:
+    print("mağaza metinleri uygulanamadı:", str(e)[:200])
+except Exception as e:
+    print("mağaza metinleri uygulanamadı:", str(e)[:200])
+
 # 3. «What's new» in each language of the listing
 N = notes()
 for loc in call("GET", f"/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50")["data"]:

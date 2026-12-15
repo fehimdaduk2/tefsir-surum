@@ -18,6 +18,7 @@ on:
         default: ""
 permissions:
   contents: read
+  id-token: write
 concurrency:
   group: appstore
   cancel-in-progress: false
