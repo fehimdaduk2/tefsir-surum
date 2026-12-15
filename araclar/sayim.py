@@ -12,7 +12,7 @@ API = "https://api.github.com/repos/fehimdaduk2/tefsir-surum/releases?per_page=1
 SAG_HATA = [("App Store raporu alınamadı", "apple_satis"), ("App Store atlandı", "apple_satis"), ("App Store yorumları", "apple_yorum"),
             ("App Store durumu", "apple_durum"), ("App Store analiz atlandı", "apple_analiz"), ("TestFlight", "testflight"), ("App Store komutu ol", "apple_durum"),
             ("Apple tarihleri alınamadı", "apple_tarih"),
-            ("Google Play raporları", "play_rapor"), ("Google Play atlandı", "play_rapor"), ("Android vitals", "play_vitals"), ("Play bellek", "play_vitals"),
+            ("Google Play raporları", "play_rapor"), ("Google Play atlandı", "play_rapor"), ("Android vitals", "play_vitals"), ("Play bellek ölçümü alınamadı", "play_vitals"),
             ("Play LMK", "play_vitals"), ("Google Play yorumları", "play_yorum"), ("Google Play durumu", "play_durum"), ("Play komutu ol", "play_durum"),
             ("Microsoft Store (", "ms_analiz"), ("Microsoft Store analizi alınamadı", "ms_analiz"), ("Microsoft Store atlandı", "ms_analiz"), ("Microsoft Store durumu", "ms_durum"),
             ("Sponsors okunamadı", "sponsor"), ("Sponsors atlandı", "sponsor"), ("Cevap kuyruğu", "sayac"), ("Play komutu okunamadı", "sayac"), ("App Store komutu okunamadı", "sayac")]
