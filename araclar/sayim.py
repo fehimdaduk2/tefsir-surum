@@ -6,6 +6,23 @@ ayrı sayılır; tarayıcıların ve denetleyicilerin her dosyadan indirmesi, he
 import sys, base64, csv, datetime, gzip, json, os, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 API = "https://api.github.com/repos/fehimdaduk2/tefsir-surum/releases?per_page=100&page=%d"
+
+# ---- the connections' health (panel › Genel › Bağlantılar): each store and service this job reads, whether it
+# answered this hour; a failure is known by the message printed for it, so no reading needs to say it twice ----
+SAG_HATA = [("App Store raporu alınamadı", "apple_satis"), ("App Store atlandı", "apple_satis"), ("App Store yorumları", "apple_yorum"),
+            ("App Store durumu", "apple_durum"), ("App Store analiz atlandı", "apple_analiz"), ("TestFlight", "testflight"), ("App Store komutu ol", "apple_durum"),
+            ("Apple tarihleri alınamadı", "apple_tarih"),
+            ("Google Play raporları", "play_rapor"), ("Google Play atlandı", "play_rapor"), ("Android vitals", "play_vitals"), ("Play bellek", "play_vitals"),
+            ("Play LMK", "play_vitals"), ("Google Play yorumları", "play_yorum"), ("Google Play durumu", "play_durum"), ("Play komutu ol", "play_durum"),
+            ("Microsoft Store (", "ms_analiz"), ("Microsoft Store analizi alınamadı", "ms_analiz"), ("Microsoft Store atlandı", "ms_analiz"), ("Microsoft Store durumu", "ms_durum"),
+            ("Sponsors okunamadı", "sponsor"), ("Sponsors atlandı", "sponsor"), ("Cevap kuyruğu", "sayac"), ("Play komutu okunamadı", "sayac"), ("App Store komutu okunamadı", "sayac")]
+SAG = {}
+_print = print
+def print(*a, **k):
+    m = " ".join(str(x) for x in a)
+    for pre, ad in SAG_HATA:
+        if m.startswith(pre) and ad not in SAG: SAG[ad] = m[:200]
+    _print(*a, **k)
 SAYAC = "https://tefsir-sayac.tefsirkutuphanesi.workers.dev/indirme"
 
 
@@ -338,7 +355,7 @@ def msstore():
         out = {"gun": [dict(gun=d, **v) for d, v in sorted(gun.items())], "ulke": [{"gun": d, "cc": cc, "edinme": n} for (d, cc), n in sorted(ulke.items())]}
         return (out if out["gun"] or out["ulke"] else None), yor
     except SystemExit as e:     # msstore.py stops with a message (the analytics not open yet, a key gone): the rest goes on
-        print("Microsoft Store:", e); return None, []
+        print("Microsoft Store analizi alınamadı:", e); return None, []
 
 
 # ---- each store's newest version and its state, for the panel's «Mağazalar» card: a store that does not answer is
@@ -665,6 +682,26 @@ def testflight():
     return out
 
 
+# ---- Apple's dates (panel › Son tarihler): the signing certificates and provisioning profiles run out each year; an
+# iOS build cannot be signed once they have ----
+def apple_tarih():
+    kid, iss, p8 = (os.environ.get(k, "").strip() for k in ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8"))
+    if not (kid and iss and p8): return None
+    tok, out = apple_jwt(kid, iss, p8), []
+    try:
+        for path, tur in (("/v1/certificates?limit=50&fields[certificates]=displayName,name,certificateType,expirationDate", "sertifika"),
+                          ("/v1/profiles?limit=50&fields[profiles]=name,profileType,profileState,expirationDate", "profil")):
+            with urllib.request.urlopen(urllib.request.Request("https://api.appstoreconnect.apple.com" + path, headers={"Authorization": "Bearer " + tok}), timeout=60) as r:
+                for x in json.load(r).get("data", []):
+                    a = x.get("attributes") or {}
+                    if not a.get("expirationDate"): continue
+                    if tur == "profil" and a.get("profileState") not in (None, "ACTIVE"): continue
+                    out.append({"tur": tur, "ad": (a.get("displayName") or a.get("name") or "")[:60], "cesit": (a.get("certificateType") or a.get("profileType") or "")[:30], "bitis": a["expirationDate"][:10]})
+    except Exception as e:
+        print("Apple tarihleri alınamadı:", str(e)[:200]); return None
+    return out
+
+
 def main():
     rels, page = [], 1
     while True:
@@ -682,6 +719,12 @@ def main():
                 k = kind(a["name"][len("Guncelleme-"):])
                 if k: rows[("g-" + k, r["tag_name"])] = rows.get(("g-" + k, r["tag_name"]), 0) + a["download_count"]
     data = [{"tur": k, "surum": v, "sayi": n} for (k, v), n in rows.items()]
+    E = lambda *k: all(os.environ.get(x, "").strip() for x in k)
+    AP = ("APPLE_API_KEY_ID", "APPLE_API_ISSUER_ID", "APPLE_API_KEY_P8")
+    denenen = ["github", "sayac"] + (["apple_durum", "apple_yorum", "testflight", "apple_tarih"] if E(*AP) else []) + (["apple_satis"] if E(*AP, "APPLE_VENDOR_NUMBER") else []) \
+        + (["apple_analiz"] if E(*AP) and (time.gmtime().tm_hour == 5 or os.environ.get("ANALIZ") == "1") else []) \
+        + (["play_durum", "play_yorum"] if E("GOOGLE_PLAY_ANAHTAR") else []) + (["play_rapor", "play_vitals"] if E("GOOGLE_PLAY_ANAHTAR", "GOOGLE_PLAY_KOVA") else []) \
+        + (["ms_durum"] if E("MSSTORE_SECRET") else []) + (["ms_analiz"] if E("MSSTORE_SECRET") else []) + (["sponsor"] if E("SPONSORS_TOKEN") else [])
     try:
         app = appstore()
     except Exception as e:      # the GitHub counts go on even if Apple does not answer
@@ -725,7 +768,14 @@ def main():
     except Exception as e:
         print("Sponsors atlandı:", str(e)[:200]); spn = None
     cs = cevap_gonder()
+    try:
+        atr = apple_tarih() if time.gmtime().tm_hour % 6 == 5 or os.environ.get("ANALIZ") == "1" else None
+    except Exception as e:
+        print("Apple tarihleri alınamadı:", str(e)[:200]); atr = None
+    if "apple_tarih" in denenen and atr is None and "apple_tarih" not in SAG: denenen.remove("apple_tarih")   # read every six hours only
     payload = {"github": data, "appstore": app}
+    payload["baglanti"] = {ad: SAG.get(ad, "") for ad in denenen}
+    if atr is not None: payload["appleTarih"] = atr
     if cs: payload["cevapSonuc"] = cs
     if pi: payload["playSonuc"] = pi
     if ai: payload["appSonuc"] = ai
