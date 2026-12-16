@@ -1,15 +1,34 @@
 {
-  "version": "6.00",
-  "date": "2026-12-15",
+  "version": "6.01",
+  "date": "2026-12-16",
   "notes": [
-    "Hadis penceresi: üstte Geri düğmesi (son 3 sayfa, kalınan yerle)",
-    "Hadis penceresi: tek tıkla Hadis ana sayfası",
-    "Alttaki geri düğmesi kaldırıldı"
+    "Windows: bağlantıların üstünde çıkan adres balonu kaldırıldı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Kurulum.exe",
-  "sha256": "8c6f519e5d512d36a7250089bdc476f8dca0aa789b9947b2950669d4b4e7cff1",
-  "size": 42109440,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Kurulum.exe",
+  "sha256": "bbb70b965369e8509892b6cf1ac3a7abcb184e1d457b3c84d86195c8d31ab843",
+  "size": 42123264,
   "history": [
+    {
+      "version": "6.00",
+      "date": "2026-12-15",
+      "notes": [
+        "Hadis penceresi: üstte Geri düğmesi (son 3 sayfa, kalınan yerle)",
+        "Hadis penceresi: tek tıkla Hadis ana sayfası",
+        "Alttaki geri düğmesi kaldırıldı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Hadith window: Back button at the top (last 3 pages, where you left off)",
+          "Hadith window: the Hadith home page in one click",
+          "The back button at the bottom was removed"
+        ],
+        "ar": [
+          "نافذة الحديث: زر الرجوع في الأعلى (آخر ثلاث صفحات، من حيث توقفت)",
+          "نافذة الحديث: الصفحة الرئيسية للحديث بنقرة واحدة",
+          "أُزيل زر الرجوع في أسفل الشاشة"
+        ]
+      }
+    },
     {
       "version": "5.99",
       "date": "2026-12-14",
@@ -2935,27 +2954,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.00/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "305cf15031b6771c3eb2d93ae13a98aa5ff4741a724447d1eb9f9d4c06690ea7",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "5eb2cbdd3bb8a87d374364dcd36f352e1cddd36d916206e5f39f563dec61e9fb",
     "size": 15623431
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Hadith window: Back button at the top (last 3 pages, where you left off)",
-      "Hadith window: the Hadith home page in one click",
-      "The back button at the bottom was removed"
+      "Windows: the address bubble shown over links is gone"
     ],
     "ar": [
-      "نافذة الحديث: زر الرجوع في الأعلى (آخر ثلاث صفحات، من حيث توقفت)",
-      "نافذة الحديث: الصفحة الرئيسية للحديث بنقرة واحدة",
-      "أُزيل زر الرجوع في أسفل الشاشة"
+      "ويندوز: أُزيلت فقاعة العنوان التي كانت تظهر فوق الروابط"
     ]
   }
 }
