@@ -1,13 +1,28 @@
 {
-  "version": "6.01",
-  "date": "2026-12-16",
+  "version": "6.02",
+  "date": "2026-12-17",
   "notes": [
-    "Windows: bağlantıların üstünde çıkan adres balonu kaldırıldı"
+    "Siyer: anlatımlarda geçen hadislere tıklayınca hadis bölümündeki kaynağı açılır"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Kurulum.exe",
-  "sha256": "bbb70b965369e8509892b6cf1ac3a7abcb184e1d457b3c84d86195c8d31ab843",
-  "size": 42123264,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Kurulum.exe",
+  "sha256": "d695ab34dfda7fd56d2200e068cf078da5d9819b34bc4e414e91538460bb8e35",
+  "size": 42124800,
   "history": [
+    {
+      "version": "6.01",
+      "date": "2026-12-16",
+      "notes": [
+        "Windows: bağlantıların üstünde çıkan adres balonu kaldırıldı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Windows: the address bubble shown over links is gone"
+        ],
+        "ar": [
+          "ويندوز: أُزيلت فقاعة العنوان التي كانت تظهر فوق الروابط"
+        ]
+      }
+    },
     {
       "version": "6.00",
       "date": "2026-12-15",
@@ -2954,23 +2969,23 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.01/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "5eb2cbdd3bb8a87d374364dcd36f352e1cddd36d916206e5f39f563dec61e9fb",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "f974dd9c55fbf9d866dd0fbebbcfb3981e46d5196e2b1c9384750761e27a186d",
     "size": 15623431
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Windows: the address bubble shown over links is gone"
+      "Seerah: hadiths quoted in the accounts open their sources in the Hadith section"
     ],
     "ar": [
-      "ويندوز: أُزيلت فقاعة العنوان التي كانت تظهر فوق الروابط"
+      "السيرة: الأحاديث الواردة في الروايات تفتح مصادرها في قسم الحديث"
     ]
   }
 }
