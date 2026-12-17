@@ -1,13 +1,30 @@
 {
-  "version": "6.02",
+  "version": "6.03",
   "date": "2026-12-17",
   "notes": [
-    "Siyer: anlatımlarda geçen hadislere tıklayınca hadis bölümündeki kaynağı açılır"
+    "Namaz vakitleri: Ayarlar’dan şehir, bildirimler ve gelişmiş ayarlar (Ctrl+N ile de açılır)",
+    "Android: ana ekranda namaz vakti widget’ı ve uygulama kapalıyken vakit bildirimleri",
+    "Bilgisayar: program açıkken vakit girince uyarı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Kurulum.exe",
-  "sha256": "d695ab34dfda7fd56d2200e068cf078da5d9819b34bc4e414e91538460bb8e35",
-  "size": 42124800,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Kurulum.exe",
+  "sha256": "ebde9e2b17b53242ba310ef959e1e5b1a6d0decafb5a1a8cbc0f4d6ee2e20dfd",
+  "size": 42135040,
   "history": [
+    {
+      "version": "6.02",
+      "date": "2026-12-17",
+      "notes": [
+        "Siyer: anlatımlarda geçen hadislere tıklayınca hadis bölümündeki kaynağı açılır"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Seerah: hadiths quoted in the accounts open their sources in the Hadith section"
+        ],
+        "ar": [
+          "السيرة: الأحاديث الواردة في الروايات تفتح مصادرها في قسم الحديث"
+        ]
+      }
+    },
     {
       "version": "6.01",
       "date": "2026-12-16",
@@ -2969,23 +2986,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.02/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "f974dd9c55fbf9d866dd0fbebbcfb3981e46d5196e2b1c9384750761e27a186d",
-    "size": 15623431
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "d2473eab649335fcff0b376696d0b0236b9c861f91ecc5f94da94b4a5d2f8c67",
+    "size": 15648386
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Seerah: hadiths quoted in the accounts open their sources in the Hadith section"
+      "Prayer times: city, notifications and advanced options in Settings (also opens with Ctrl+N)",
+      "Android: a prayer times home-screen widget and notifications even while the app is closed",
+      "Computer: an alert when a prayer time begins while the program is open"
     ],
     "ar": [
-      "السيرة: الأحاديث الواردة في الروايات تفتح مصادرها في قسم الحديث"
+      "مواقيت الصلاة: المدينة والإشعارات والإعدادات المتقدمة من الإعدادات (وتُفتح أيضًا بـ Ctrl+N)",
+      "أندرويد: أداة مواقيت الصلاة على الشاشة الرئيسية وإشعارات المواقيت والتطبيق مغلق",
+      "الحاسوب: تنبيه عند دخول وقت الصلاة والبرنامج مفتوح"
     ]
   }
 }
