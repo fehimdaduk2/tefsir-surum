@@ -75,7 +75,7 @@ def appstore():
     vendor = "".join(ch for ch in vendor if ch.isdigit())   # «Vendor # 9…» pasted whole works too
     if not (kid and iss and p8 and vendor):
         return []
-    tok, out = apple_jwt(kid, iss, p8), []
+    tok, out, hatalar = apple_jwt(kid, iss, p8), [], []
     for back in range(1, 6):
         d = (datetime.date.today() - datetime.timedelta(days=back)).isoformat()
         url = ("https://api.appstoreconnect.apple.com/v1/salesReports?filter[frequency]=DAILY&filter[reportDate]=%s"
@@ -91,9 +91,7 @@ def appstore():
                 er = (json.loads(e.read().decode(errors="replace")).get("errors") or [{}])[0]
                 why = "".join(ch if not ch.isdigit() else "#" for ch in "%s: %s" % (er.get("code", ""), er.get("detail", "")))[:300]
             except Exception: why = ""
-            print("App Store raporu alınamadı:", d, e.code, why)
-            if "vendor" in str(why).lower():   # the secret itself is masked: only its shape, to tell a typo from a wrong number
-                print(f"  (APPLE_VENDOR_NUMBER {len(vendor)} karakter, {'yalnız rakam' if vendor.isdigit() else 'rakam dışı karakter var'})")
+            hatalar.append((d, e.code, why))
             continue
         head = rows[0].split("\t"); ix = {h: n for n, h in enumerate(head)}
         n = 0
@@ -102,6 +100,14 @@ def appstore():
             if len(c) == len(head) and c[ix["Apple Identifier"]] == APP_ID and c[ix["Product Type Identifier"]].startswith("1"):
                 n += int(float(c[ix["Units"]] or 0))
         out.append({"gun": d, "sayi": n})
+    # Apple answers «invalid vendor number» for a day before the account's first report: when a later day came, those
+    # days are only too early (not a broken connection); otherwise the number itself is wrong
+    for d, code, why in hatalar:
+        if out and "vendor" in str(why).lower() and d < min(x["gun"] for x in out):
+            print("App Store: %s için rapor yok (hesabın ilk raporundan önceki gün)" % d); continue
+        print("App Store raporu alınamadı:", d, code, why)
+        if "vendor" in str(why).lower():   # the secret itself is masked: only its shape, to tell a typo from a wrong number
+            print(f"  (APPLE_VENDOR_NUMBER {len(vendor)} karakter, {'yalnız rakam' if vendor.isdigit() else 'rakam dışı karakter var'})")
     return out
 
 
