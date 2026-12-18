@@ -224,30 +224,21 @@ def reports(tok, bucket, months, days, ulke):
             days.setdefault(d, {}).update({"yukle": int(num(r.get("Daily User Installs"))), "kaldir": int(num(r.get("Daily User Uninstalls"))),
                 "cyukle": int(num(r.get("Daily Device Installs"))), "ckaldir": int(num(r.get("Daily Device Uninstalls"))),
                 "toplam": int(num(r.get("Total User Installs"))), "aktif": int(num(r.get("Active Device Installs")))})
-        # the store listing: visitors and acquisitions (what Play Console shows as «Cihaz edinme»)
-        try:
-            ac = gcs_csv(tok, bucket, "acquisition/retained_installers/retained_installers_%s_%s_overview.csv" % (PKG, m))
-        except RuntimeError as e:
-            print("Edinme raporu:", e); ac = []
-        if not ac and m == months[0]:
-            # 6.03: the file was never there under this name (the acquisitions stayed empty): what the bucket holds instead
-            try:
-                names = []
-                for pre in ("acquisition/", "stats/"):
-                    u = "https://storage.googleapis.com/storage/v1/b/%s/o?prefix=%s&maxResults=1000&fields=items(name)" % (bucket, pre)
-                    with urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": "Bearer " + tok}), timeout=30) as rr:
-                        names += [x["name"] for x in json.load(rr).get("items", []) if m in x["name"] and "installs_" not in x["name"]]
-                print("Edinme raporu bulunamadı; kovada bu ayın öbür raporları:", ", ".join(names[:40]) or "(yok)")
-            except Exception as e:
-                print("Edinme klasörü listelenemedi:", str(e)[:200])
-        if ac:
-            print("Edinme raporu sütunları:", ", ".join(list(ac[0].keys())[:20]))
-        # the column names Google has used for the visitors and the acquisitions, older and newer
-        pick = lambda r, *ks: next((r[k] for k in r if k and any(k.strip().lower() == x.lower() for x in ks)), None)
-        for r in ac:
+        # the store listing: visitors and acquisitions (what Play Console shows as «Cihaz edinme»). Google writes them in
+        # its store performance report, country by country (the older «retained installers» report was never made for
+        # this app): summed by day
+        sp = gcs_csv(tok, bucket, "stats/store_performance/store_performance_%s_%s_country.csv" % (PKG, m))
+        if sp and m == months[0]:
+            print("Mağaza performansı sütunları:", ", ".join(list(sp[0].keys())[:12]))
+        col = lambda r, w: next((r[k] for k in r if k and w in k.strip().lower()), None)
+        gz = {}
+        for r in sp:
             d = r.get("Date")
-            if d: days.setdefault(d, {}).update({"ziyaret": int(num(pick(r, "Store Listing Visitors", "Store listing visitors"))),
-                                                 "edinme": int(num(pick(r, "Store Listing Acquisitions", "Store listing acquisitions", "Installers", "Store listing installers")))})
+            if not d: continue
+            z = gz.setdefault(d, [0, 0])
+            z[0] += int(num(col(r, "visitors"))); z[1] += int(num(col(r, "acquisitions")))
+        for d, (zi, ed) in gz.items():
+            days.setdefault(d, {}).update({"ziyaret": zi, "edinme": ed})
         for r in gcs_csv(tok, bucket, "stats/ratings/ratings_%s_%s_overview.csv" % (PKG, m)):
             d = r.get("Date")
             if d: days.setdefault(d, {}).update({"puan": round(num(r.get("Daily Average Rating")), 2), "puant": round(num(r.get("Total Average Rating")), 2)})
