@@ -229,9 +229,23 @@ def reports(tok, bucket, months, days, ulke):
             ac = gcs_csv(tok, bucket, "acquisition/retained_installers/retained_installers_%s_%s_overview.csv" % (PKG, m))
         except RuntimeError as e:
             print("Edinme raporu:", e); ac = []
+        if not ac and m == months[0]:
+            # 6.03: the file was never there under this name (the acquisitions stayed empty): what the bucket holds instead
+            try:
+                u = "https://storage.googleapis.com/storage/v1/b/%s/o?prefix=acquisition/&maxResults=60&fields=items(name)" % bucket
+                with urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": "Bearer " + tok}), timeout=30) as rr:
+                    names = [x["name"] for x in json.load(rr).get("items", [])]
+                print("Edinme raporu bulunamadı; kovada acquisition/ altında:", ", ".join(names[-30:]) or "(boş)")
+            except Exception as e:
+                print("Edinme klasörü listelenemedi:", str(e)[:200])
+        if ac:
+            print("Edinme raporu sütunları:", ", ".join(list(ac[0].keys())[:20]))
+        # the column names Google has used for the visitors and the acquisitions, older and newer
+        pick = lambda r, *ks: next((r[k] for k in r if k and any(k.strip().lower() == x.lower() for x in ks)), None)
         for r in ac:
             d = r.get("Date")
-            if d: days.setdefault(d, {}).update({"ziyaret": int(num(r.get("Store Listing Visitors"))), "edinme": int(num(r.get("Store Listing Acquisitions")))})
+            if d: days.setdefault(d, {}).update({"ziyaret": int(num(pick(r, "Store Listing Visitors", "Store listing visitors"))),
+                                                 "edinme": int(num(pick(r, "Store Listing Acquisitions", "Store listing acquisitions", "Installers", "Store listing installers")))})
         for r in gcs_csv(tok, bucket, "stats/ratings/ratings_%s_%s_overview.csv" % (PKG, m)):
             d = r.get("Date")
             if d: days.setdefault(d, {}).update({"puan": round(num(r.get("Daily Average Rating")), 2), "puant": round(num(r.get("Total Average Rating")), 2)})
