@@ -232,10 +232,12 @@ def reports(tok, bucket, months, days, ulke):
         if not ac and m == months[0]:
             # 6.03: the file was never there under this name (the acquisitions stayed empty): what the bucket holds instead
             try:
-                u = "https://storage.googleapis.com/storage/v1/b/%s/o?prefix=acquisition/&maxResults=60&fields=items(name)" % bucket
-                with urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": "Bearer " + tok}), timeout=30) as rr:
-                    names = [x["name"] for x in json.load(rr).get("items", [])]
-                print("Edinme raporu bulunamadı; kovada acquisition/ altında:", ", ".join(names[-30:]) or "(boş)")
+                names = []
+                for pre in ("acquisition/", "stats/"):
+                    u = "https://storage.googleapis.com/storage/v1/b/%s/o?prefix=%s&maxResults=1000&fields=items(name)" % (bucket, pre)
+                    with urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": "Bearer " + tok}), timeout=30) as rr:
+                        names += [x["name"] for x in json.load(rr).get("items", []) if m in x["name"] and "installs_" not in x["name"]]
+                print("Edinme raporu bulunamadı; kovada bu ayın öbür raporları:", ", ".join(names[:40]) or "(yok)")
             except Exception as e:
                 print("Edinme klasörü listelenemedi:", str(e)[:200])
         if ac:
