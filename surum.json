@@ -1,15 +1,36 @@
 {
-  "version": "6.05",
+  "version": "6.06",
   "date": "2026-12-20",
   "notes": [
-    "Notlar: Şemâil, biyografi, râvi, siyerdeki yerler, lügat ve sûre bilgisi sayfalarına yer imi ve not",
-    "Kur'an oku: üst çubuktaki «✎ Not» ile ekrandaki âyete not",
-    "Meal: Almanca meal eklendi (Frank Bubenheim – Nadeem Elyas)"
+    "Sözlük: paket inmemişse «Şimdi indir» ile indirilir ve yeniden başlatmadan açılır",
+    "Arama: hadis paketi eksik olan cihazda Hadis sekmesi gizlenmez; paketin nasıl indirileceğini gösterir",
+    "Şerh paketi: sonradan indirilince yeniden başlatmadan kullanılır"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Kurulum.exe",
-  "sha256": "52580205cba13dab815e2f44181590694f561b29992804c539d4809f2611e9c1",
-  "size": 44590080,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Kurulum.exe",
+  "sha256": "547cc1b33bb6a40e0285caa05c28ff6822e4b7a183908c0e87a3c4ab9083b5a9",
+  "size": 44594688,
   "history": [
+    {
+      "version": "6.05",
+      "date": "2026-12-20",
+      "notes": [
+        "Notlar: Şemâil, biyografi, râvi, siyerdeki yerler, lügat ve sûre bilgisi sayfalarına yer imi ve not",
+        "Kur'an oku: üst çubuktaki «✎ Not» ile ekrandaki âyete not",
+        "Meal: Almanca meal eklendi (Frank Bubenheim – Nadeem Elyas)"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Notes: bookmarks and notes on the Shama'il, biography, narrator, Sira place, dictionary and surah info pages",
+          "Quran reading screen: «✎ Note» on the top bar adds a note to the verse on screen",
+          "Translations: German translation added (Frank Bubenheim – Nadeem Elyas)"
+        ],
+        "ar": [
+          "الملاحظات: علامات مرجعية وملاحظات في صفحات الشمائل والتراجم والرواة وأماكن السيرة والمعجم ومعلومات السور",
+          "شاشة قراءة القرآن: زر «✎ ملاحظة» في الشريط العلوي يضيف ملاحظة على الآية الظاهرة",
+          "الترجمات: أُضيفت الترجمة الألمانية (فرانك بوبنهايم – نديم إلياس)"
+        ]
+      }
+    },
     {
       "version": "6.04",
       "date": "2026-12-20",
@@ -3028,27 +3049,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "3eb174a93e886b1d8805cf3ff7ea994c78ab349b6be98f6241f76eafa834376a",
-    "size": 20424451
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.06/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "5a75596e5bd0105afa8e76cecf91599bfda87ad0f614dced155b3080ec9f2954",
+    "size": 20428547
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Notes: bookmarks and notes on the Shama'il, biography, narrator, Sira place, dictionary and surah info pages",
-      "Quran reading screen: «✎ Note» on the top bar adds a note to the verse on screen",
-      "Translations: German translation added (Frank Bubenheim – Nadeem Elyas)"
+      "Dictionary: if its pack is missing, «Download now» fetches it and it opens without a restart",
+      "Search: on a device without the hadith pack the Hadith tab no longer disappears; it shows how to download the pack",
+      "Commentary pack: used without a restart once downloaded"
     ],
     "ar": [
-      "الملاحظات: علامات مرجعية وملاحظات في صفحات الشمائل والتراجم والرواة وأماكن السيرة والمعجم ومعلومات السور",
-      "شاشة قراءة القرآن: زر «✎ ملاحظة» في الشريط العلوي يضيف ملاحظة على الآية الظاهرة",
-      "الترجمات: أُضيفت الترجمة الألمانية (فرانك بوبنهايم – نديم إلياس)"
+      "المعجم: إن لم تُنزَّل حزمته يُنزِّلها زر «نزِّل الآن» ويُفتح دون إعادة تشغيل",
+      "البحث: في الجهاز الذي ينقصه حزمة الحديث لا يختفي تبويب الحديث، بل يبيّن كيف تُنزَّل الحزمة",
+      "حزمة الشروح: تُستعمل بعد تنزيلها دون إعادة تشغيل"
     ]
   }
 }
