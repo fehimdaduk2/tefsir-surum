@@ -611,7 +611,11 @@ def app_islem():
         if not vs: raise RuntimeError("sürüm bulunamadı")
         pr = ac("GET", "/v1/appStoreVersions/%s/appStoreVersionPhasedRelease" % vs[0]["id"]).get("data")
         if not pr: raise RuntimeError("bu sürümde kademeli yayın yok")
-        ac("PATCH", "/v1/appStoreVersionPhasedReleases/%s" % pr["id"], {"data": {"type": "appStoreVersionPhasedReleases", "id": pr["id"], "attributes": {"phasedReleaseState": st}}})
+        if st == "COMPLETE" and (pr.get("attributes") or {}).get("phasedReleaseState") == "INACTIVE":
+            # not begun yet (the version still in review): taken away, so that it goes to everyone once approved
+            ac("DELETE", "/v1/appStoreVersionPhasedReleases/%s" % pr["id"])
+        else:
+            ac("PATCH", "/v1/appStoreVersionPhasedReleases/%s" % pr["id"], {"data": {"type": "appStoreVersionPhasedReleases", "id": pr["id"], "attributes": {"phasedReleaseState": st}}})
         print("App Store komutu uygulandı:", o.get("islem")); return {"ok": True}
     except urllib.error.HTTPError as e:
         try: why = json.loads(e.read().decode()).get("errors", [{}])[0].get("detail", "")

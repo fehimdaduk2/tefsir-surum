@@ -104,19 +104,18 @@ vid = ver["id"]
 print("App Store sürümü", V, vid)
 call("PATCH", f"/v1/appStoreVersions/{vid}/relationships/build", {"data": {"type": "builds", "id": build["id"]}})
 
-# the phased release (as on Google Play): Apple gives the update to automatic updates over seven days once approved;
-# the panel (Mağazalar › App Store) can pause it or open it to all
+# no phased release: an approved version goes to everyone at once. The owner sets a phased release by hand (App Store
+# Connect) when wanted; one left from an earlier try of this version is taken away
 try:
     ph = (call("GET", f"/v1/appStoreVersions/{vid}/appStoreVersionPhasedRelease", ok409=True) or {}).get("data")
-except SystemExit as e:   # none yet may also come back as «not found»
-    print("kademeli yayın okunamadı:", str(e)[:200]); ph = None
-if not ph:
-    try:   # a release without it still goes to review
-        r = call("POST", "/v1/appStoreVersionPhasedReleases", {"data": {"type": "appStoreVersionPhasedReleases", "attributes": {"phasedReleaseState": "INACTIVE"},
-                                                                         "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": vid}}}}}, ok409=True)
-        print("kademeli yayın:", "zaten var" if "_conflict" in r else "açıldı")
+except SystemExit as e:   # none may also come back as «not found»
+    ph = None
+if ph:
+    try:
+        call("DELETE", f"/v1/appStoreVersionPhasedReleases/{ph['id']}", ok409=True)
+        print("kademeli yayın kaldırıldı: onaylanınca herkese açılır")
     except SystemExit as e:
-        print("kademeli yayın açılamadı:", str(e)[:300])
+        print("kademeli yayın kaldırılamadı:", str(e)[:300])
 
 # the store texts approved in the admin panel (İndirmeler › Mağaza metinleri): the name, subtitle, description,
 # keywords and promotional text of this new version (Apple lets them change only with a version)
