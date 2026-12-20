@@ -1,15 +1,36 @@
 {
-  "version": "6.04",
+  "version": "6.05",
   "date": "2026-12-20",
   "notes": [
-    "Namaz: vakit girince ezan (tamamı ya da ilk tekbir) çalabilir",
-    "Namaz: vakitten önceki hatırlatma sesli söylenir («Öğle namazına 10 dakika kaldı»)",
-    "Ayarlar › Namaz: seçilen sesi «Dinle» ile önceden dinleme"
+    "Notlar: Şemâil, biyografi, râvi, siyerdeki yerler, lügat ve sûre bilgisi sayfalarına yer imi ve not",
+    "Kur'an oku: üst çubuktaki «✎ Not» ile ekrandaki âyete not",
+    "Meal: Almanca meal eklendi (Frank Bubenheim – Nadeem Elyas)"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Kurulum.exe",
-  "sha256": "efc08e43e91d9b208814779d0896ca645468d8ff607ac8717de7fb80640bd4e5",
-  "size": 44372480,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Kurulum.exe",
+  "sha256": "52580205cba13dab815e2f44181590694f561b29992804c539d4809f2611e9c1",
+  "size": 44590080,
   "history": [
+    {
+      "version": "6.04",
+      "date": "2026-12-20",
+      "notes": [
+        "Namaz: vakit girince ezan (tamamı ya da ilk tekbir) çalabilir",
+        "Namaz: vakitten önceki hatırlatma sesli söylenir («Öğle namazına 10 dakika kaldı»)",
+        "Ayarlar › Namaz: seçilen sesi «Dinle» ile önceden dinleme"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Prayer times: the adhan (whole or first takbir) can play when a time comes in",
+          "Prayer times: reminders before a time can be spoken aloud («10 minutes left until Dhuhr prayer»)",
+          "Settings › Prayer times: preview the chosen sound with «Listen»"
+        ],
+        "ar": [
+          "مواقيت الصلاة: يمكن تشغيل الأذان (كاملًا أو التكبير الأول) عند دخول الوقت",
+          "مواقيت الصلاة: نطق التذكير قبل الوقت بالصوت («بقي 10 دقائق على صلاة الظهر»)",
+          "الإعدادات › مواقيت الصلاة: الاستماع إلى الصوت المختار مسبقًا بزر «استمع»"
+        ]
+      }
+    },
     {
       "version": "6.03",
       "date": "2026-12-17",
@@ -3007,27 +3028,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "f6cd28c17165c2acefa664c9fb98328a75c45dc2833c86ebb21e06ce82223132",
-    "size": 20207363
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.05/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "3eb174a93e886b1d8805cf3ff7ea994c78ab349b6be98f6241f76eafa834376a",
+    "size": 20424451
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Prayer times: the adhan (whole or first takbir) can play when a time comes in",
-      "Prayer times: reminders before a time can be spoken aloud («10 minutes left until Dhuhr prayer»)",
-      "Settings › Prayer times: preview the chosen sound with «Listen»"
+      "Notes: bookmarks and notes on the Shama'il, biography, narrator, Sira place, dictionary and surah info pages",
+      "Quran reading screen: «✎ Note» on the top bar adds a note to the verse on screen",
+      "Translations: German translation added (Frank Bubenheim – Nadeem Elyas)"
     ],
     "ar": [
-      "مواقيت الصلاة: يمكن تشغيل الأذان (كاملًا أو التكبير الأول) عند دخول الوقت",
-      "مواقيت الصلاة: نطق التذكير قبل الوقت بالصوت («بقي 10 دقائق على صلاة الظهر»)",
-      "الإعدادات › مواقيت الصلاة: الاستماع إلى الصوت المختار مسبقًا بزر «استمع»"
+      "الملاحظات: علامات مرجعية وملاحظات في صفحات الشمائل والتراجم والرواة وأماكن السيرة والمعجم ومعلومات السور",
+      "شاشة قراءة القرآن: زر «✎ ملاحظة» في الشريط العلوي يضيف ملاحظة على الآية الظاهرة",
+      "الترجمات: أُضيفت الترجمة الألمانية (فرانك بوبنهايم – نديم إلياس)"
     ]
   }
 }
