@@ -1,15 +1,36 @@
 {
-  "version": "6.03",
-  "date": "2026-12-17",
+  "version": "6.04",
+  "date": "2026-12-20",
   "notes": [
-    "Namaz vakitleri: Ayarlar’dan şehir, bildirimler ve gelişmiş ayarlar (Ctrl+N ile de açılır)",
-    "Android: ana ekranda namaz vakti widget’ı ve uygulama kapalıyken vakit bildirimleri",
-    "Bilgisayar: program açıkken vakit girince uyarı"
+    "Namaz: vakit girince ezan (tamamı ya da ilk tekbir) çalabilir",
+    "Namaz: vakitten önceki hatırlatma sesli söylenir («Öğle namazına 10 dakika kaldı»)",
+    "Ayarlar › Namaz: seçilen sesi «Dinle» ile önceden dinleme"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Kurulum.exe",
-  "sha256": "ebde9e2b17b53242ba310ef959e1e5b1a6d0decafb5a1a8cbc0f4d6ee2e20dfd",
-  "size": 42135040,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Kurulum.exe",
+  "sha256": "efc08e43e91d9b208814779d0896ca645468d8ff607ac8717de7fb80640bd4e5",
+  "size": 44372480,
   "history": [
+    {
+      "version": "6.03",
+      "date": "2026-12-17",
+      "notes": [
+        "Namaz vakitleri: Ayarlar’dan şehir, bildirimler ve gelişmiş ayarlar (Ctrl+N ile de açılır)",
+        "Android: ana ekranda namaz vakti widget’ı ve uygulama kapalıyken vakit bildirimleri",
+        "Bilgisayar: program açıkken vakit girince uyarı"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Prayer times: city, notifications and advanced options in Settings (also opens with Ctrl+N)",
+          "Android: a prayer times home-screen widget and notifications even while the app is closed",
+          "Computer: an alert when a prayer time begins while the program is open"
+        ],
+        "ar": [
+          "مواقيت الصلاة: المدينة والإشعارات والإعدادات المتقدمة من الإعدادات (وتُفتح أيضًا بـ Ctrl+N)",
+          "أندرويد: أداة مواقيت الصلاة على الشاشة الرئيسية وإشعارات المواقيت والتطبيق مغلق",
+          "الحاسوب: تنبيه عند دخول وقت الصلاة والبرنامج مفتوح"
+        ]
+      }
+    },
     {
       "version": "6.02",
       "date": "2026-12-17",
@@ -2986,27 +3007,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.03/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "d2473eab649335fcff0b376696d0b0236b9c861f91ecc5f94da94b4a5d2f8c67",
-    "size": 15648386
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.04/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "f6cd28c17165c2acefa664c9fb98328a75c45dc2833c86ebb21e06ce82223132",
+    "size": 20207363
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Prayer times: city, notifications and advanced options in Settings (also opens with Ctrl+N)",
-      "Android: a prayer times home-screen widget and notifications even while the app is closed",
-      "Computer: an alert when a prayer time begins while the program is open"
+      "Prayer times: the adhan (whole or first takbir) can play when a time comes in",
+      "Prayer times: reminders before a time can be spoken aloud («10 minutes left until Dhuhr prayer»)",
+      "Settings › Prayer times: preview the chosen sound with «Listen»"
     ],
     "ar": [
-      "مواقيت الصلاة: المدينة والإشعارات والإعدادات المتقدمة من الإعدادات (وتُفتح أيضًا بـ Ctrl+N)",
-      "أندرويد: أداة مواقيت الصلاة على الشاشة الرئيسية وإشعارات المواقيت والتطبيق مغلق",
-      "الحاسوب: تنبيه عند دخول وقت الصلاة والبرنامج مفتوح"
+      "مواقيت الصلاة: يمكن تشغيل الأذان (كاملًا أو التكبير الأول) عند دخول الوقت",
+      "مواقيت الصلاة: نطق التذكير قبل الوقت بالصوت («بقي 10 دقائق على صلاة الظهر»)",
+      "الإعدادات › مواقيت الصلاة: الاستماع إلى الصوت المختار مسبقًا بزر «استمع»"
     ]
   }
 }
