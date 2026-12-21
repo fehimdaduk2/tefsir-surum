@@ -197,6 +197,18 @@ dialog.bagis::backdrop { background: rgba(10, 20, 18, .55); backdrop-filter: blu
 .bg-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
 .bg-links a { padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); text-decoration: none; font-weight: 600; }
 .bg-foot { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.bg-gider { margin: 4px 0 14px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--gold) 6%, var(--bg)); }
+.bg-gider h3 { margin: 0 0 6px; font-size: 16px; }
+.bg-gider > p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.65; }
+.bg-gt { width: 100%; border-collapse: collapse; font-size: 14px; }
+.bg-gt td { padding: 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.bg-gt td:first-child { color: var(--muted); white-space: nowrap; padding-inline-end: 12px; font-size: 13px; }
+.bg-gt td:last-child { text-align: end; white-space: nowrap; padding-inline-start: 12px; font-weight: 600; }
+.bg-top { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 6px; }
+.bg-top span { flex: 1 1 120px; padding: 8px 10px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.bg-top b { display: block; font-size: 17px; color: var(--text); }
+.bg-gider small { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.bg-dua { margin: 12px 0 0 !important; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 14px !important; line-height: 1.7 !important; }
 @media (max-width: 520px) { .bg-row { flex-wrap: wrap; } .bg-row > span:first-child { width: 100%; } .bagis-btn { padding: 7px 12px; font-size: 13.5px; gap: 5px; margin-inline-start: 6px; } }
 kbd{display:inline-block;font:600 .82em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:0 .45em;border:1px solid var(--line,#d9d4c7);border-bottom-width:2px;border-radius:6px;background:var(--surface);color:inherit;white-space:nowrap}
 /* the verse in the middle of the top bar: Abraham's prayer (a.s.), Bakara 2:127; its meaning under it, in the page's language */
@@ -520,6 +532,8 @@ fetch("https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/surum.jso
 <script id="bagisJs">/* Destek Ol: the accounts set in the project's admin panel (tefsir-sayac › /bagis), in this page's language */
 (() => {
   const L = {"gs": "GitHub Sponsors ile destek ol", "gsNot": "Yurt dışından da hesap kartıyla, aylık veya tek seferlik destek olabilirsiniz. GitHub aracılık eder, kesinti yapmaz.", "btn": "Destek Ol", "intro": "Tefsir & Hadis Kütüphanesi ücretsizdir ve öyle kalacak: reklam yok, hesap yok, ücretli özellik yok. Programın geliştirilmesine, yeni kitapların hazırlanmasına ve sunucu gibi giderlere katkıda bulunmak isterseniz aşağıdaki hesaplardan gönüllü olarak destek olabilirsiniz. Karşılığında bir şey verilmez; programın hiçbir özelliği buna bağlı değildir.", "empty": "Destek hesap bilgileri çok yakında burada yayımlanacak.", "sahip": "Hesap sahibi", "banka": "Banka", "hesapNo": "Hesap no", "not_": "Açıklama", "copy": "Kopyala", "copied": "Kopyalandı ✓", "load": "Yükleniyor…", "err": "Bilgiler şu an alınamadı; biraz sonra yeniden deneyin.", "links": "Diğer yollar", "other": "Programı tavsiye etmek, hataları bildirmek ve dua etmek de büyük bir destektir."}, LG = "tr", URL_ = "https://tefsir-sayac.tefsirkutuphanesi.workers.dev/bagis";
+  // the costs (the admin panel's Giderler, written here by hand; no brand of the tools named)
+  const GD = {"t": "Giderlerimiz", "lead": "Bu kütüphaneyi Allah rızası için hazırlıyoruz; herkese ücretsiz kalacak, kimseden bir karşılık beklemiyoruz. Ne var ki programın mağazalarda durması, güncel kalması ve yeni eserlerin hazırlanması için bazı masraflar çıkıyor. Bugüne kadar bunları kendi imkânımızla karşıladık. Bilerek ve gönül hoşnutluğuyla destek olunsun diye hepsini açıkça yazıyoruz:", "rows": [["Aylık", "Sunucu: yönetim paneli ve kullanım istatistikleri", "5 $ / ay"], ["Aylık", "Kod deposu, derleme ve dağıtım", "4 $ / ay"], ["Aylık", "Yapay zekâ destekli geliştirme aracı", "25 $ / ay"], ["Yıllık", "App Store geliştirici üyeliği (iPhone ve iPad)", "100 € / yıl"], ["Bir kerelik", "Google Play geliştirici hesabı", "25 $ · ödendi"], ["Bir kerelik", "Hadislerin Türkçe ve İngilizce çevirisi (yapay zekâ ile; kitap kitap sürüyor)", "≈ 2.000 $"]], "top": [["Aylık", "≈ 34 $"], ["Yıllık", "≈ 515 $"], ["Bir kerelik", "≈ 2.025 $"]], "topNot": "Yıllık toplam, aylık giderlerle App Store üyeliğinin toplamıdır. Rakamlar yaklaşıktır ve döviz kuruna göre değişir (Aralık 2026).", "son": "Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: «İnsan ölünce ameli kesilir; ancak üç şey müstesnâ: sadaka-i câriye, kendisinden faydalanılan ilim ve kendisine dua eden sâlih evlat» (Müslim, Vasiyyet, 14). Bu kütüphaneye yapılan her katkının, okunan her âyet, hadis ve tefsirle birlikte sadaka-i câriye olmasını Rabbimizden niyaz ediyoruz. Destek olsanız da olmasanız da program sizin için aynen açık kalacak. Allah verenden de okuyandan da razı olsun."};
   const btn = document.getElementById("bagisBtn"), dlg = document.getElementById("bagisDlg"), body = document.getElementById("bagisBody");
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const pick = o => (o && (o[LG] || o.tr)) || "";
@@ -531,6 +545,7 @@ fetch("https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/surum.jso
   function draw() {
     const d = D || {}, H = Array.isArray(d.hesap) ? d.hesap : [], B = (Array.isArray(d.bag) ? d.bag : []).filter(x => /^https:\/\//.test(x.url || "")).filter(x => !/github\.com\/sponsors/.test(x.url)), GS = "https://github.com/sponsors/fehimdaduk2";
     let h = `<p>${esc(pick(d.metin) || L.intro)}</p>`;
+    h += `<section class="bg-gider"><h3>${esc(GD.t)}</h3><p>${esc(GD.lead)}</p><table class="bg-gt">${GD.rows.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</table><div class="bg-top">${GD.top.map(t => `<span>${esc(t[0])}<b>${esc(t[1])}</b></span>`).join("")}</div><small>${esc(GD.topNot)}</small><p class="bg-dua">${esc(GD.son)}</p></section>`;
     // GitHub Sponsors: monthly or once, by card from anywhere
     h += `<a class="bg-gs" href="${GS}" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.25.345 6.6a4.25 4.25 0 0 1 6.01-6.01L8 2.24l1.645-1.65a4.25 4.25 0 0 1 6.01 6.01Z"/></svg><span><b>${esc(L.gs)}</b><small>${esc(L.gsNot)}</small></span><i>↗</i></a>`;
     h += H.map(x => `<div class="bg-acc"><h3>${esc(x.banka || L.banka)}${x.para ? `<span class="cur">${esc(x.para)}</span>` : ""}</h3>${row(L.sahip, x.sahip, false, x.sahip)}${row("IBAN", iban(x.iban), true, x.iban)}${row(L.hesapNo, x.hesapNo, true, x.hesapNo)}${row("SWIFT / BIC", x.swift, true, x.swift)}${row(L.not_, pick(x.not), false, pick(x.not))}</div>`).join("");
