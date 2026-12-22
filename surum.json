@@ -1,16 +1,40 @@
 {
-  "version": "6.08",
+  "version": "6.09",
   "date": "2026-12-22",
   "notes": [
-    "Telefon: Android'de dosya seçme (yedekten geri yükleme, not içe aktarma, kitap ekleme); dışa aktarılan dosyalar ve yedek paylaşma menüsüyle verilir; telefonda yazdırma ve PDF",
-    "Namaz: Android'de okuyan sesi telefondaki seslerden dinleyip seçme; erkek sesi yerine kadın sesi gelmesi düzeltildi",
-    "Biyografi: âlimler kitaplığı telefonlarda da açık",
-    "Hadis: çeviri düzeltmeleri; düzeltmeler artık güncelleme beklemeden gelir"
+    "Eşitleme: her bölümde kalınan yer (Kur'an, hadis, fıkıh, siyer, biyografi) telefonla bilgisayar arasında eşitlenir",
+    "Hadis: «Çeviri öner» ile çeviriyi düzeltme ya da çevirisi olmayan hadisi çevirme; onaylanan çeviriler güncelleme beklemeden gelir",
+    "Sözlük: her bölümde Arapça bir kelimeyi seçip «Sözlükte ara»; telefonda çift dokunma",
+    "Şemâil: senetteki râvi adlarına dokununca râvinin sayfası açılır"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Kurulum.exe",
-  "sha256": "77cba1472015d81b9baa6658be33eaa6156b5e14d5a7e0e29abdbbc11d9f2353",
-  "size": 46066688,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Kurulum.exe",
+  "sha256": "de43e56aeec2eeec52dd083a37f6bef7ac8cadbce9ecc17cb612bc7101c97fb8",
+  "size": 46091776,
   "history": [
+    {
+      "version": "6.08",
+      "date": "2026-12-22",
+      "notes": [
+        "Telefon: Android'de dosya seçme (yedekten geri yükleme, not içe aktarma, kitap ekleme); dışa aktarılan dosyalar ve yedek paylaşma menüsüyle verilir; telefonda yazdırma ve PDF",
+        "Namaz: Android'de okuyan sesi telefondaki seslerden dinleyip seçme; erkek sesi yerine kadın sesi gelmesi düzeltildi",
+        "Biyografi: âlimler kitaplığı telefonlarda da açık",
+        "Hadis: çeviri düzeltmeleri; düzeltmeler artık güncelleme beklemeden gelir"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Phone: file picking on Android (restore a backup, import notes, add a book); exported files and backups through the share menu; printing and PDF on the phone",
+          "Prayer times: on Android, hear and choose the reading voice among the phone's voices; a female voice coming for the male one is fixed",
+          "Biography: the scholars' library on phones too",
+          "Hadith: translation fixes; corrections now arrive without waiting for an update"
+        ],
+        "ar": [
+          "الهاتف: اختيار الملفات في أندرويد (الاستعادة من نسخة احتياطية، استيراد الملاحظات، إضافة كتاب)؛ الملفات المصدَّرة والنسخ الاحتياطية عبر قائمة المشاركة؛ الطباعة وPDF على الهاتف",
+          "مواقيت الصلاة: في أندرويد اسمع أصوات الهاتف واختر الصوت القارئ؛ أُصلح مجيء صوت امرأة بدل صوت الرجل",
+          "التراجم: مكتبة العلماء على الهواتف أيضًا",
+          "الحديث: تصحيحات في الترجمة؛ والتصحيحات تصل الآن دون انتظار تحديث"
+        ]
+      }
+    },
     {
       "version": "6.07",
       "date": "2026-12-22",
@@ -3092,29 +3116,29 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.08/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "734184366f643c7de99ae00b87b7641a53d6cad5b3c077c59c2dc627286cf4d2",
-    "size": 21919491
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "aa8d87b17b8f942755c9c88975b8c3417a158e3d0ecd3652054c7303443cf8fb",
+    "size": 21939971
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Phone: file picking on Android (restore a backup, import notes, add a book); exported files and backups through the share menu; printing and PDF on the phone",
-      "Prayer times: on Android, hear and choose the reading voice among the phone's voices; a female voice coming for the male one is fixed",
-      "Biography: the scholars' library on phones too",
-      "Hadith: translation fixes; corrections now arrive without waiting for an update"
+      "Sync: where you left off in every section (Qur'an, hadith, fiqh, sīra, biographies) syncs between phone and computer",
+      "Hadith: «Suggest a translation» to correct a translation or translate one that has none; approved translations arrive without an update",
+      "Dictionary: select an Arabic word in any section and press «Look up in the dictionary»; double-tap on the phone",
+      "Shamāʾil: tap a narrator's name in the chain to open their page"
     ],
     "ar": [
-      "الهاتف: اختيار الملفات في أندرويد (الاستعادة من نسخة احتياطية، استيراد الملاحظات، إضافة كتاب)؛ الملفات المصدَّرة والنسخ الاحتياطية عبر قائمة المشاركة؛ الطباعة وPDF على الهاتف",
-      "مواقيت الصلاة: في أندرويد اسمع أصوات الهاتف واختر الصوت القارئ؛ أُصلح مجيء صوت امرأة بدل صوت الرجل",
-      "التراجم: مكتبة العلماء على الهواتف أيضًا",
-      "الحديث: تصحيحات في الترجمة؛ والتصحيحات تصل الآن دون انتظار تحديث"
+      "المزامنة: موضعك في كل قسم (القرآن والحديث والفقه والسيرة والتراجم) يُزامَن بين الهاتف والحاسوب",
+      "الحديث: «اقترح ترجمة» لتصحيح الترجمة أو ترجمة حديث لا ترجمة له؛ والترجمات المقبولة تصل دون تحديث",
+      "المعجم: حدّد كلمة عربية في أي قسم واضغط «ابحث في المعجم»؛ أو انقر مرتين على الهاتف",
+      "الشمائل: انقر على اسم الراوي في الإسناد لتفتح صفحته"
     ]
   }
 }
