@@ -1,16 +1,38 @@
 {
-  "version": "6.09",
+  "version": "6.10",
   "date": "2026-12-22",
   "notes": [
-    "Eşitleme: her bölümde kalınan yer (Kur'an, hadis, fıkıh, siyer, biyografi) telefonla bilgisayar arasında eşitlenir",
-    "Hadis: «Çeviri öner» ile çeviriyi düzeltme ya da çevirisi olmayan hadisi çevirme; onaylanan çeviriler güncelleme beklemeden gelir",
-    "Sözlük: her bölümde Arapça bir kelimeyi seçip «Sözlükte ara»; telefonda çift dokunma",
-    "Şemâil: senetteki râvi adlarına dokununca râvinin sayfası açılır"
+    "Siyer: olaylardaki Sahîh-i Buhârî bâblarının hadisleri olayın içinde, Türkçe ve İngilizce çevirisiyle okunur",
+    "Hadis: Arapça arayüzde çeviri kapalı gelir, istenince açılır; «Çeviri öner» yalnız çevirisi olmayan hadislerde"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Kurulum.exe",
-  "sha256": "de43e56aeec2eeec52dd083a37f6bef7ac8cadbce9ecc17cb612bc7101c97fb8",
-  "size": 46091776,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Kurulum.exe",
+  "sha256": "a98ec28ebed08f1f05618442106c99e840f97f96cc61ef89dbce90e6809182c8",
+  "size": 46092800,
   "history": [
+    {
+      "version": "6.09",
+      "date": "2026-12-22",
+      "notes": [
+        "Eşitleme: her bölümde kalınan yer (Kur'an, hadis, fıkıh, siyer, biyografi) telefonla bilgisayar arasında eşitlenir",
+        "Hadis: «Çeviri öner» ile çeviriyi düzeltme ya da çevirisi olmayan hadisi çevirme; onaylanan çeviriler güncelleme beklemeden gelir",
+        "Sözlük: her bölümde Arapça bir kelimeyi seçip «Sözlükte ara»; telefonda çift dokunma",
+        "Şemâil: senetteki râvi adlarına dokununca râvinin sayfası açılır"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sync: where you left off in every section (Qur'an, hadith, fiqh, sīra, biographies) syncs between phone and computer",
+          "Hadith: «Suggest a translation» to correct a translation or translate one that has none; approved translations arrive without an update",
+          "Dictionary: select an Arabic word in any section and press «Look up in the dictionary»; double-tap on the phone",
+          "Shamāʾil: tap a narrator's name in the chain to open their page"
+        ],
+        "ar": [
+          "المزامنة: موضعك في كل قسم (القرآن والحديث والفقه والسيرة والتراجم) يُزامَن بين الهاتف والحاسوب",
+          "الحديث: «اقترح ترجمة» لتصحيح الترجمة أو ترجمة حديث لا ترجمة له؛ والترجمات المقبولة تصل دون تحديث",
+          "المعجم: حدّد كلمة عربية في أي قسم واضغط «ابحث في المعجم»؛ أو انقر مرتين على الهاتف",
+          "الشمائل: انقر على اسم الراوي في الإسناد لتفتح صفحته"
+        ]
+      }
+    },
     {
       "version": "6.08",
       "date": "2026-12-22",
@@ -3116,29 +3138,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.09/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "aa8d87b17b8f942755c9c88975b8c3417a158e3d0ecd3652054c7303443cf8fb",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "3e0905acd8d47db7b8c62acf098f2e476e275d605b8d8d7600af59fd8c542349",
     "size": 21939971
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sync: where you left off in every section (Qur'an, hadith, fiqh, sīra, biographies) syncs between phone and computer",
-      "Hadith: «Suggest a translation» to correct a translation or translate one that has none; approved translations arrive without an update",
-      "Dictionary: select an Arabic word in any section and press «Look up in the dictionary»; double-tap on the phone",
-      "Shamāʾil: tap a narrator's name in the chain to open their page"
+      "Sīra: the hadiths of the Sahih al-Bukhari chapters linked to an event are read inside the event, with Turkish and English translation",
+      "Hadith: in the Arabic interface the translation starts closed and opens on request; «Suggest a translation» only where there is none"
     ],
     "ar": [
-      "المزامنة: موضعك في كل قسم (القرآن والحديث والفقه والسيرة والتراجم) يُزامَن بين الهاتف والحاسوب",
-      "الحديث: «اقترح ترجمة» لتصحيح الترجمة أو ترجمة حديث لا ترجمة له؛ والترجمات المقبولة تصل دون تحديث",
-      "المعجم: حدّد كلمة عربية في أي قسم واضغط «ابحث في المعجم»؛ أو انقر مرتين على الهاتف",
-      "الشمائل: انقر على اسم الراوي في الإسناد لتفتح صفحته"
+      "السيرة: أحاديث أبواب صحيح البخاري المتصلة بالحدث تُقرأ داخل الحدث مع الترجمة التركية والإنجليزية",
+      "الحديث: في الواجهة العربية تأتي الترجمة مغلقة وتُفتح عند الطلب؛ و«اقترح ترجمة» في الأحاديث التي لا ترجمة لها فقط"
     ]
   }
 }
