@@ -1,14 +1,33 @@
 {
-  "version": "6.10",
-  "date": "2026-12-22",
+  "version": "6.11",
+  "date": "2026-12-23",
   "notes": [
-    "Siyer: olaylardaki Sahîh-i Buhârî bâblarının hadisleri olayın içinde, Türkçe ve İngilizce çevirisiyle okunur",
-    "Hadis: Arapça arayüzde çeviri kapalı gelir, istenince açılır; «Çeviri öner» yalnız çevirisi olmayan hadislerde"
+    "Namaz: Android'de erkek / kadın sesi telefondaki seslerin perdesi ölçülerek seçilir; ayarlarda hangi sesin erkek, hangisinin kadın olduğu yazar",
+    "Eşitleme: Google girişinden sonra telefonda uygulamaya dönülür, eşitleme sayfası açılır",
+    "Düzeltme: açılış sırasında nadiren görülen bir hata giderildi"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Kurulum.exe",
-  "sha256": "a98ec28ebed08f1f05618442106c99e840f97f96cc61ef89dbce90e6809182c8",
-  "size": 46092800,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Kurulum.exe",
+  "sha256": "e8f3ef924e3789d8e1aae4d5b1299e0cfd2f2eb896cb564d8c597a9fde6da339",
+  "size": 46094848,
   "history": [
+    {
+      "version": "6.10",
+      "date": "2026-12-22",
+      "notes": [
+        "Siyer: olaylardaki Sahîh-i Buhârî bâblarının hadisleri olayın içinde, Türkçe ve İngilizce çevirisiyle okunur",
+        "Hadis: Arapça arayüzde çeviri kapalı gelir, istenince açılır; «Çeviri öner» yalnız çevirisi olmayan hadislerde"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sīra: the hadiths of the Sahih al-Bukhari chapters linked to an event are read inside the event, with Turkish and English translation",
+          "Hadith: in the Arabic interface the translation starts closed and opens on request; «Suggest a translation» only where there is none"
+        ],
+        "ar": [
+          "السيرة: أحاديث أبواب صحيح البخاري المتصلة بالحدث تُقرأ داخل الحدث مع الترجمة التركية والإنجليزية",
+          "الحديث: في الواجهة العربية تأتي الترجمة مغلقة وتُفتح عند الطلب؛ و«اقترح ترجمة» في الأحاديث التي لا ترجمة لها فقط"
+        ]
+      }
+    },
     {
       "version": "6.09",
       "date": "2026-12-22",
@@ -3138,25 +3157,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.10/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "3e0905acd8d47db7b8c62acf098f2e476e275d605b8d8d7600af59fd8c542349",
-    "size": 21939971
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "e4a489fbeaa9bd9c16e866ad217bbbc908376a0a3c306c96ca9309699738f1e7",
+    "size": 21944067
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sīra: the hadiths of the Sahih al-Bukhari chapters linked to an event are read inside the event, with Turkish and English translation",
-      "Hadith: in the Arabic interface the translation starts closed and opens on request; «Suggest a translation» only where there is none"
+      "Prayer times: on Android the male / female voice is chosen by measuring the pitch of the phone's voices; the settings show which voice is male and which female",
+      "Sync: after the Google sign-in the phone returns to the app and opens the sync page",
+      "Fix: a rare error during start-up is fixed"
     ],
     "ar": [
-      "السيرة: أحاديث أبواب صحيح البخاري المتصلة بالحدث تُقرأ داخل الحدث مع الترجمة التركية والإنجليزية",
-      "الحديث: في الواجهة العربية تأتي الترجمة مغلقة وتُفتح عند الطلب؛ و«اقترح ترجمة» في الأحاديث التي لا ترجمة لها فقط"
+      "الصلاة: في أندرويد يُختار صوت الرجل أو المرأة بقياس طبقة أصوات الهاتف؛ وتُبيّن الإعدادات أيّ الأصوات للرجل وأيّها للمرأة",
+      "المزامنة: بعد تسجيل الدخول بحساب Google يعود الهاتف إلى التطبيق وتُفتح صفحة المزامنة",
+      "إصلاح: أُصلح خطأ نادر عند بدء التشغيل"
     ]
   }
 }
