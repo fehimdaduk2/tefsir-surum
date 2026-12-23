@@ -1,15 +1,37 @@
 {
-  "version": "6.11",
+  "version": "6.12",
   "date": "2026-12-23",
   "notes": [
-    "Namaz: Android'de erkek / kadın sesi telefondaki seslerin perdesi ölçülerek seçilir; ayarlarda hangi sesin erkek, hangisinin kadın olduğu yazar",
-    "Eşitleme: Google girişinden sonra telefonda uygulamaya dönülür, eşitleme sayfası açılır",
-    "Düzeltme: açılış sırasında nadiren görülen bir hata giderildi"
+    "Şemâil ve Siyer için Türkçe ve İngilizce çeviri desteği: çeviriler Şemâil hadislerinin altında, Siyer olaylarının başında ve kaynak anlatımlarında görünür; yeni çeviriler güncelleme beklemeden gelir.",
+    "Lügatte ifade araması: birden çok kelimeyi bütün sözlüklerde ya da hadislerde arayın.",
+    "Programı geliştirmek için hangi pencerelerin kullanıldığı adsız olarak sayılır (Ayarlar'dan kapatılabilir).",
+    "Küçük düzeltmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Kurulum.exe",
-  "sha256": "e8f3ef924e3789d8e1aae4d5b1299e0cfd2f2eb896cb564d8c597a9fde6da339",
-  "size": 46094848,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Kurulum.exe",
+  "sha256": "8cb760c4d73892d332cc19d350c48c64922ef77e114bd85656d1ac6ceb820bfb",
+  "size": 46119936,
   "history": [
+    {
+      "version": "6.11",
+      "date": "2026-12-23",
+      "notes": [
+        "Namaz: Android'de erkek / kadın sesi telefondaki seslerin perdesi ölçülerek seçilir; ayarlarda hangi sesin erkek, hangisinin kadın olduğu yazar",
+        "Eşitleme: Google girişinden sonra telefonda uygulamaya dönülür, eşitleme sayfası açılır",
+        "Düzeltme: açılış sırasında nadiren görülen bir hata giderildi"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Prayer times: on Android the male / female voice is chosen by measuring the pitch of the phone's voices; the settings show which voice is male and which female",
+          "Sync: after the Google sign-in the phone returns to the app and opens the sync page",
+          "Fix: a rare error during start-up is fixed"
+        ],
+        "ar": [
+          "الصلاة: في أندرويد يُختار صوت الرجل أو المرأة بقياس طبقة أصوات الهاتف؛ وتُبيّن الإعدادات أيّ الأصوات للرجل وأيّها للمرأة",
+          "المزامنة: بعد تسجيل الدخول بحساب Google يعود الهاتف إلى التطبيق وتُفتح صفحة المزامنة",
+          "إصلاح: أُصلح خطأ نادر عند بدء التشغيل"
+        ]
+      }
+    },
     {
       "version": "6.10",
       "date": "2026-12-22",
@@ -3157,27 +3179,29 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.11/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "e4a489fbeaa9bd9c16e866ad217bbbc908376a0a3c306c96ca9309699738f1e7",
-    "size": 21944067
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "138f5d15475f78b6bc58fa4a911ad7fa0f13ec8eba058ec4b3c8b1e462703bff",
+    "size": 21960451
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Prayer times: on Android the male / female voice is chosen by measuring the pitch of the phone's voices; the settings show which voice is male and which female",
-      "Sync: after the Google sign-in the phone returns to the app and opens the sync page",
-      "Fix: a rare error during start-up is fixed"
+      "Turkish and English translation support for the Shamāʾil and the Sīra: translations appear under the Shamāʾil hadiths, at the start of Sīra events and in source accounts; new ones arrive without an update.",
+      "Phrase search in the dictionary: search several words across all dictionaries or the hadiths.",
+      "Which windows are used is counted anonymously to improve the app (can be turned off in Settings).",
+      "Small fixes."
     ],
     "ar": [
-      "الصلاة: في أندرويد يُختار صوت الرجل أو المرأة بقياس طبقة أصوات الهاتف؛ وتُبيّن الإعدادات أيّ الأصوات للرجل وأيّها للمرأة",
-      "المزامنة: بعد تسجيل الدخول بحساب Google يعود الهاتف إلى التطبيق وتُفتح صفحة المزامنة",
-      "إصلاح: أُصلح خطأ نادر عند بدء التشغيل"
+      "دعم الترجمة التركية والإنجليزية للشمائل والسيرة: تظهر الترجمات تحت أحاديث الشمائل وفي أول أحداث السيرة وفي روايات المصادر، وتصل الجديدة دون تحديث.",
+      "البحث بالعبارة في المعجم: ابحث عن عدة كلمات في كل المعاجم أو في الأحاديث.",
+      "يُحصى استخدام النوافذ دون هوية لتحسين البرنامج (يمكن إيقافه من الإعدادات).",
+      "إصلاحات صغيرة."
     ]
   }
 }
