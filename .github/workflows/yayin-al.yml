@@ -80,6 +80,8 @@ jobs:
           echo "iOS işi: https://github.com/$GH_REPO/actions/runs/$R"
           for t in 1 2 3 4; do
             gh run watch "$R" -i 30 >/dev/null 2>&1 || true
+            # «watch» may stop before the job ends (6.11: a build still running was taken for a failed one): the end is awaited
+            until [ "$(gh run view "$R" --json status -q .status)" = completed ]; do sleep 30; done
             X=$(gh run view "$R" --json conclusion -q .conclusion); echo "iOS deneme $t: $X"
             [ "$X" = success ] && break
             # no Mac given: the job is cancelled with no step run; anything else is a real failure
@@ -99,7 +101,9 @@ jobs:
           B=$(cat "$RUNNER_TEMP/basla")
           until R=$(gh run list -w msstore.yml -L 10 --json databaseId,displayTitle,createdAt -q "[.[] | select(.displayTitle==\"Microsoft Store paketi $V\" and .createdAt >= \"$B\")][0].databaseId") && [ -n "$R" ] && [ "$R" != null ]; do sleep 10; done
           echo "Store işi: https://github.com/$GH_REPO/actions/runs/$R"
-          gh run watch "$R" -i 30 --exit-status >/dev/null 2>&1 && echo "MICROSOFT STORE TAMAM" || { echo "Microsoft Store işi başarısız"; exit 1; }
+          gh run watch "$R" -i 30 >/dev/null 2>&1 || true
+          until [ "$(gh run view "$R" --json status -q .status)" = completed ]; do sleep 30; done
+          [ "$(gh run view "$R" --json conclusion -q .conclusion)" = success ] && echo "MICROSOFT STORE TAMAM" || { echo "Microsoft Store işi başarısız"; exit 1; }
   # a trial from the panel: the fehim1 build's output reaches here through the counter; nothing is published
   deneme:
     if: inputs.islem == 'deneme'
