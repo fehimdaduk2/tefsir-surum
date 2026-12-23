@@ -1,16 +1,38 @@
 {
-  "version": "6.12",
+  "version": "6.13",
   "date": "2026-12-23",
   "notes": [
-    "Şemâil ve Siyer için Türkçe ve İngilizce çeviri desteği: çeviriler Şemâil hadislerinin altında, Siyer olaylarının başında ve kaynak anlatımlarında görünür; yeni çeviriler güncelleme beklemeden gelir.",
-    "Lügatte ifade araması: birden çok kelimeyi bütün sözlüklerde ya da hadislerde arayın.",
-    "Programı geliştirmek için hangi pencerelerin kullanıldığı adsız olarak sayılır (Ayarlar'dan kapatılabilir).",
+    "Telefonlarda üst menüdeki Notlar sayısının kesilmesi düzeltildi; bölüm düğmeleri biraz aşağı alındı.",
     "Küçük düzeltmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Kurulum.exe",
-  "sha256": "8cb760c4d73892d332cc19d350c48c64922ef77e114bd85656d1ac6ceb820bfb",
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Kurulum.exe",
+  "sha256": "1dc35c80174499369d8c922d60006e859c862df1dfbf77e6010e25b8079acf74",
   "size": 46119936,
   "history": [
+    {
+      "version": "6.12",
+      "date": "2026-12-23",
+      "notes": [
+        "Şemâil ve Siyer için Türkçe ve İngilizce çeviri desteği: çeviriler Şemâil hadislerinin altında, Siyer olaylarının başında ve kaynak anlatımlarında görünür; yeni çeviriler güncelleme beklemeden gelir.",
+        "Lügatte ifade araması: birden çok kelimeyi bütün sözlüklerde ya da hadislerde arayın.",
+        "Programı geliştirmek için hangi pencerelerin kullanıldığı adsız olarak sayılır (Ayarlar'dan kapatılabilir).",
+        "Küçük düzeltmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Turkish and English translation support for the Shamāʾil and the Sīra: translations appear under the Shamāʾil hadiths, at the start of Sīra events and in source accounts; new ones arrive without an update.",
+          "Phrase search in the dictionary: search several words across all dictionaries or the hadiths.",
+          "Which windows are used is counted anonymously to improve the app (can be turned off in Settings).",
+          "Small fixes."
+        ],
+        "ar": [
+          "دعم الترجمة التركية والإنجليزية للشمائل والسيرة: تظهر الترجمات تحت أحاديث الشمائل وفي أول أحداث السيرة وفي روايات المصادر، وتصل الجديدة دون تحديث.",
+          "البحث بالعبارة في المعجم: ابحث عن عدة كلمات في كل المعاجم أو في الأحاديث.",
+          "يُحصى استخدام النوافذ دون هوية لتحسين البرنامج (يمكن إيقافه من الإعدادات).",
+          "إصلاحات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.11",
       "date": "2026-12-23",
@@ -3179,28 +3201,24 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.12/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "138f5d15475f78b6bc58fa4a911ad7fa0f13ec8eba058ec4b3c8b1e462703bff",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "685e1b33fa42daac270f970a139ef9224c6f7f9b2992d18d5c3080f641ddb3b0",
     "size": 21960451
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Turkish and English translation support for the Shamāʾil and the Sīra: translations appear under the Shamāʾil hadiths, at the start of Sīra events and in source accounts; new ones arrive without an update.",
-      "Phrase search in the dictionary: search several words across all dictionaries or the hadiths.",
-      "Which windows are used is counted anonymously to improve the app (can be turned off in Settings).",
+      "On phones, the Notes count in the top menu is no longer cut off; the section buttons sit a little lower.",
       "Small fixes."
     ],
     "ar": [
-      "دعم الترجمة التركية والإنجليزية للشمائل والسيرة: تظهر الترجمات تحت أحاديث الشمائل وفي أول أحداث السيرة وفي روايات المصادر، وتصل الجديدة دون تحديث.",
-      "البحث بالعبارة في المعجم: ابحث عن عدة كلمات في كل المعاجم أو في الأحاديث.",
-      "يُحصى استخدام النوافذ دون هوية لتحسين البرنامج (يمكن إيقافه من الإعدادات).",
+      "على الهواتف لم يعد عدد الملاحظات في القائمة العليا مقطوعًا، وأُنزلت أزرار الأقسام قليلًا.",
       "إصلاحات صغيرة."
     ]
   }
