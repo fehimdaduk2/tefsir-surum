@@ -1,14 +1,34 @@
 {
-  "version": "6.13",
-  "date": "2026-12-23",
+  "version": "6.14",
+  "date": "2026-12-24",
   "notes": [
-    "Telefonlarda üst menüdeki Notlar sayısının kesilmesi düzeltildi; bölüm düğmeleri biraz aşağı alındı.",
+    "Android: namaz vakitleri kilit ekranında; sıradaki vakit, kalan süre ve günün vakitleri (Ayarlar › Namaz'dan kapatılabilir).",
+    "Hadis bölümü kapanınca geldiğiniz bölüme (Fıkıh, Siyer, Şemâil, Biyografi) kaldığınız yerden dönülür.",
+    "Biyografi penceresi telefonlarda yana kaymıyor.",
     "Küçük düzeltmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Kurulum.exe",
-  "sha256": "1dc35c80174499369d8c922d60006e859c862df1dfbf77e6010e25b8079acf74",
-  "size": 46119936,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Kurulum.exe",
+  "sha256": "3f3279704bcf0c826bfa819371ca18fe1975b0c69b34351050aaa96532226a65",
+  "size": 46120960,
   "history": [
+    {
+      "version": "6.13",
+      "date": "2026-12-23",
+      "notes": [
+        "Telefonlarda üst menüdeki Notlar sayısının kesilmesi düzeltildi; bölüm düğmeleri biraz aşağı alındı.",
+        "Küçük düzeltmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "On phones, the Notes count in the top menu is no longer cut off; the section buttons sit a little lower.",
+          "Small fixes."
+        ],
+        "ar": [
+          "على الهواتف لم يعد عدد الملاحظات في القائمة العليا مقطوعًا، وأُنزلت أزرار الأقسام قليلًا.",
+          "إصلاحات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.12",
       "date": "2026-12-23",
@@ -3201,24 +3221,28 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.13/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "685e1b33fa42daac270f970a139ef9224c6f7f9b2992d18d5c3080f641ddb3b0",
-    "size": 21960451
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "d59a2cd3fcb6437e4f3ce133ccbd086b0d817dd1281dfd8d130cc3a635d1c726",
+    "size": 21964547
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "On phones, the Notes count in the top menu is no longer cut off; the section buttons sit a little lower.",
+      "Android: prayer times on the lock screen; the next prayer, the time left and the day's times (can be turned off in Settings › Prayer).",
+      "Closing the Hadith section takes you back where you came from (Fiqh, Sīra, Shamāʾil, Biographies), at the same place.",
+      "The Biographies window no longer slides sideways on phones.",
       "Small fixes."
     ],
     "ar": [
-      "على الهواتف لم يعد عدد الملاحظات في القائمة العليا مقطوعًا، وأُنزلت أزرار الأقسام قليلًا.",
+      "أندرويد: أوقات الصلاة على شاشة القفل؛ الصلاة التالية والوقت المتبقي وأوقات اليوم (يمكن إيقافها من الإعدادات › الصلاة).",
+      "عند إغلاق قسم الحديث تعود إلى القسم الذي جئت منه (الفقه، السيرة، الشمائل، التراجم) في الموضع نفسه.",
+      "نافذة التراجم لم تعد تنزاح جانبًا على الهواتف.",
       "إصلاحات صغيرة."
     ]
   }
