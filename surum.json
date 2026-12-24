@@ -1,16 +1,39 @@
 {
-  "version": "6.15",
+  "version": "6.16",
   "date": "2026-12-24",
   "notes": [
-    "Sunum modunda tilâvet çubuğu basılı tutulup istenen yere taşınabilir; yan çevrilmiş telefonda âyetin üstünü kapatmaz.",
-    "Tefsir, sözlük ve fıkıh metinleri için Türkçe ve İngilizce çeviri desteği; yeni çeviriler güncelleme beklemeden gelir.",
-    "Android: namaz vakitleri kilit ekranında canlı bildirim olarak; widget eklerken önizleme görünür.",
+    "Namaz: güneş doğmadan önce hatırlatma; sabah namazının son vakti için 10–60 dakika önce haber verir, istenirse sesli.",
+    "Telefonda Ayarlar › Namaz'daki seçim kutuları artık ekrandan taşmıyor.",
     "Küçük düzeltmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Kurulum.exe",
-  "sha256": "a494da7519e9770354b487b6697bdcc03f92189550a688c3da976404cad679b2",
-  "size": 46123520,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Kurulum.exe",
+  "sha256": "fdcb8ff89aa507d30300b24c41e0ab5859e973782a219526826705bd3d8b7731",
+  "size": 46124544,
   "history": [
+    {
+      "version": "6.15",
+      "date": "2026-12-24",
+      "notes": [
+        "Sunum modunda tilâvet çubuğu basılı tutulup istenen yere taşınabilir; yan çevrilmiş telefonda âyetin üstünü kapatmaz.",
+        "Tefsir, sözlük ve fıkıh metinleri için Türkçe ve İngilizce çeviri desteği; yeni çeviriler güncelleme beklemeden gelir.",
+        "Android: namaz vakitleri kilit ekranında canlı bildirim olarak; widget eklerken önizleme görünür.",
+        "Küçük düzeltmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "The recitation bar can be held and moved anywhere in presentation mode; on a phone turned sideways it no longer covers the verse.",
+          "Turkish and English translation support for the tafsirs, dictionaries and fiqh books; new translations arrive without an update.",
+          "Android: prayer times on the lock screen as a live notification; widgets show a preview when added.",
+          "Small fixes."
+        ],
+        "ar": [
+          "يمكن الضغط على شريط التلاوة ونقله إلى أي مكان في وضع العرض؛ ولم يعد يغطي الآية على الهاتف المائل.",
+          "دعم الترجمة التركية والإنجليزية لكتب التفسير والمعاجم والفقه؛ وتصل الترجمات الجديدة دون تحديث.",
+          "أندرويد: أوقات الصلاة على شاشة القفل كإشعار مباشر؛ وتظهر معاينة للأدوات عند إضافتها.",
+          "إصلاحات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.14",
       "date": "2026-12-24",
@@ -3245,28 +3268,26 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "6afac0838edb53b5cf56edd6c184ce11b7214461851321708e240f6c2bd49e79",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "102fab1593a27ac17c6b5609533d8639b84c3069ad98b177bfa3af2582106521",
     "size": 22091871
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "The recitation bar can be held and moved anywhere in presentation mode; on a phone turned sideways it no longer covers the verse.",
-      "Turkish and English translation support for the tafsirs, dictionaries and fiqh books; new translations arrive without an update.",
-      "Android: prayer times on the lock screen as a live notification; widgets show a preview when added.",
+      "Prayer: a reminder before sunrise; it tells you 10–60 minutes before the dawn prayer's time ends, spoken if you wish.",
+      "On phones the choices in Settings › Prayer no longer run off the screen.",
       "Small fixes."
     ],
     "ar": [
-      "يمكن الضغط على شريط التلاوة ونقله إلى أي مكان في وضع العرض؛ ولم يعد يغطي الآية على الهاتف المائل.",
-      "دعم الترجمة التركية والإنجليزية لكتب التفسير والمعاجم والفقه؛ وتصل الترجمات الجديدة دون تحديث.",
-      "أندرويد: أوقات الصلاة على شاشة القفل كإشعار مباشر؛ وتظهر معاينة للأدوات عند إضافتها.",
+      "الصلاة: تذكير قبل الشروق؛ ينبّه قبل خروج وقت صلاة الفجر بعشر دقائق إلى ستين، وبالصوت إن شئت.",
+      "على الهاتف لم تعد خيارات الإعدادات › الصلاة تتجاوز الشاشة.",
       "إصلاحات صغيرة."
     ]
   }
