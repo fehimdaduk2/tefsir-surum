@@ -1,16 +1,40 @@
 {
-  "version": "6.14",
+  "version": "6.15",
   "date": "2026-12-24",
   "notes": [
-    "Android: namaz vakitleri kilit ekranında; sıradaki vakit, kalan süre ve günün vakitleri (Ayarlar › Namaz'dan kapatılabilir).",
-    "Hadis bölümü kapanınca geldiğiniz bölüme (Fıkıh, Siyer, Şemâil, Biyografi) kaldığınız yerden dönülür.",
-    "Biyografi penceresi telefonlarda yana kaymıyor.",
+    "Sunum modunda tilâvet çubuğu basılı tutulup istenen yere taşınabilir; yan çevrilmiş telefonda âyetin üstünü kapatmaz.",
+    "Tefsir, sözlük ve fıkıh metinleri için Türkçe ve İngilizce çeviri desteği; yeni çeviriler güncelleme beklemeden gelir.",
+    "Android: namaz vakitleri kilit ekranında canlı bildirim olarak; widget eklerken önizleme görünür.",
     "Küçük düzeltmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Kurulum.exe",
-  "sha256": "3f3279704bcf0c826bfa819371ca18fe1975b0c69b34351050aaa96532226a65",
-  "size": 46120960,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Kurulum.exe",
+  "sha256": "a494da7519e9770354b487b6697bdcc03f92189550a688c3da976404cad679b2",
+  "size": 46123520,
   "history": [
+    {
+      "version": "6.14",
+      "date": "2026-12-24",
+      "notes": [
+        "Android: namaz vakitleri kilit ekranında; sıradaki vakit, kalan süre ve günün vakitleri (Ayarlar › Namaz'dan kapatılabilir).",
+        "Hadis bölümü kapanınca geldiğiniz bölüme (Fıkıh, Siyer, Şemâil, Biyografi) kaldığınız yerden dönülür.",
+        "Biyografi penceresi telefonlarda yana kaymıyor.",
+        "Küçük düzeltmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Android: prayer times on the lock screen; the next prayer, the time left and the day's times (can be turned off in Settings › Prayer).",
+          "Closing the Hadith section takes you back where you came from (Fiqh, Sīra, Shamāʾil, Biographies), at the same place.",
+          "The Biographies window no longer slides sideways on phones.",
+          "Small fixes."
+        ],
+        "ar": [
+          "أندرويد: أوقات الصلاة على شاشة القفل؛ الصلاة التالية والوقت المتبقي وأوقات اليوم (يمكن إيقافها من الإعدادات › الصلاة).",
+          "عند إغلاق قسم الحديث تعود إلى القسم الذي جئت منه (الفقه، السيرة، الشمائل، التراجم) في الموضع نفسه.",
+          "نافذة التراجم لم تعد تنزاح جانبًا على الهواتف.",
+          "إصلاحات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.13",
       "date": "2026-12-23",
@@ -3221,28 +3245,28 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.14/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "d59a2cd3fcb6437e4f3ce133ccbd086b0d817dd1281dfd8d130cc3a635d1c726",
-    "size": 21964547
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.15/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "6afac0838edb53b5cf56edd6c184ce11b7214461851321708e240f6c2bd49e79",
+    "size": 22091871
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Android: prayer times on the lock screen; the next prayer, the time left and the day's times (can be turned off in Settings › Prayer).",
-      "Closing the Hadith section takes you back where you came from (Fiqh, Sīra, Shamāʾil, Biographies), at the same place.",
-      "The Biographies window no longer slides sideways on phones.",
+      "The recitation bar can be held and moved anywhere in presentation mode; on a phone turned sideways it no longer covers the verse.",
+      "Turkish and English translation support for the tafsirs, dictionaries and fiqh books; new translations arrive without an update.",
+      "Android: prayer times on the lock screen as a live notification; widgets show a preview when added.",
       "Small fixes."
     ],
     "ar": [
-      "أندرويد: أوقات الصلاة على شاشة القفل؛ الصلاة التالية والوقت المتبقي وأوقات اليوم (يمكن إيقافها من الإعدادات › الصلاة).",
-      "عند إغلاق قسم الحديث تعود إلى القسم الذي جئت منه (الفقه، السيرة، الشمائل، التراجم) في الموضع نفسه.",
-      "نافذة التراجم لم تعد تنزاح جانبًا على الهواتف.",
+      "يمكن الضغط على شريط التلاوة ونقله إلى أي مكان في وضع العرض؛ ولم يعد يغطي الآية على الهاتف المائل.",
+      "دعم الترجمة التركية والإنجليزية لكتب التفسير والمعاجم والفقه؛ وتصل الترجمات الجديدة دون تحديث.",
+      "أندرويد: أوقات الصلاة على شاشة القفل كإشعار مباشر؛ وتظهر معاينة للأدوات عند إضافتها.",
       "إصلاحات صغيرة."
     ]
   }
