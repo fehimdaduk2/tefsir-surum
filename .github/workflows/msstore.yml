@@ -29,6 +29,18 @@ jobs:
           $tok = (Invoke-RestMethod -Headers @{ Authorization = "bearer $env:ACTIONS_ID_TOKEN_REQUEST_TOKEN" } -Uri "$env:ACTIONS_ID_TOKEN_REQUEST_URL&audience=tefsir-sayac").value
           $u = Invoke-RestMethod -Method Post -Headers @{ Authorization = "Bearer $tok" } -ContentType 'application/json' -Body (@{ run = '${{ inputs.run }}'; ad = 'msstore' } | ConvertTo-Json) -Uri https://tefsir-sayac.tefsirkutuphanesi.workers.dev/yayin/artifakt
           Invoke-WebRequest -Uri $u.Trim() -OutFile "$env:RUNNER_TEMP\a.zip"; Expand-Archive "$env:RUNNER_TEMP\a.zip" -DestinationPath . -Force; Get-ChildItem
+      # the Windows 11 widgets' provider (widget/main.cpp): built here with Visual Studio's compiler, checked on a sample
+      # of what the program writes (what the three widgets would show at 12:30 on that day), put into the package
+      - name: Pencere öğeleri (widget)
+        shell: pwsh
+        run: |
+          pwsh widget/derle.ps1 paket\Widget
+          & paket\Widget\TefsirWidget.exe --deneme widget\ornek.json 202612261230 widget-deneme.txt | Out-Null
+          $kod = $LASTEXITCODE; Get-Content widget-deneme.txt -Encoding utf8
+          if ($kod -ne 0) { throw "widget denemesi: $kod" }
+          $t = Get-Content widget-deneme.txt -Raw -Encoding utf8
+          foreach ($b in @('"sonrakiSaat":"13:05"', '35 dk kaldı', '"url":"tefsirhadis://git/2:255"', '"url":"tefsirhadis://git/h0"')) { if (-not $t.Contains($b)) { throw "widget denemesinde yok: $b" } }
+          if (-not (Test-Path paket\Public)) { New-Item -ItemType Directory paket\Public | Out-Null; Set-Content paket\Public\oku.txt "Tefsir & Hadis" }
       - name: MSIX
         shell: pwsh
         run: |
@@ -50,7 +62,7 @@ jobs:
           Get-Item "Tefsir-Hadis-$v.msix" | Format-List Name, Length
           # a check of the package as the Store will read it: the manifest and the files in place
           & "$bin\makeappx.exe" unpack /p "Tefsir-Hadis-$v.msix" /d acik /o | Out-Null
-          if (-not (Test-Path acik\Tefsir.exe) -or -not (Test-Path acik\resources.pri)) { throw "paket eksik" }
+          if (-not (Test-Path acik\Tefsir.exe) -or -not (Test-Path acik\resources.pri) -or -not (Test-Path acik\Widget\TefsirWidget.exe)) { throw "paket eksik" }
           Write-Host "MSIX HAZIR $v"
       # a trial on this machine: signed with a passing certificate of the same publisher, installed, started; the
       # packaged program must know it is in the Store package (its first page offers to fetch the data, no updater)
@@ -67,6 +79,12 @@ jobs:
           Import-Certificate -FilePath deneme.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
           & "$bin\signtool.exe" sign /fd SHA256 /f deneme.pfx /p deneme deneme.msix
           if ($LASTEXITCODE -ne 0) { throw "signtool" }
+          # the Windows App SDK runtime the package depends on (the Store installs it with the program on users' computers)
+          $rv = ([xml](Get-Content paket\AppxManifest.xml)).Package.Dependencies.PackageDependency | Where-Object Name -like 'Microsoft.WindowsAppRuntime.*' | Select-Object -First 1
+          $nv = ($rv.MinVersion.Split('.')[0..2]) -join '.'
+          Invoke-WebRequest -Uri "https://api.nuget.org/v3-flatcontainer/microsoft.windowsappsdk.runtime/$nv/microsoft.windowsappsdk.runtime.$nv.nupkg" -OutFile "$env:RUNNER_TEMP\rt.zip"
+          Expand-Archive "$env:RUNNER_TEMP\rt.zip" -DestinationPath "$env:RUNNER_TEMP\rt" -Force
+          Add-AppxPackage -Path "$env:RUNNER_TEMP\rt\tools\MSIX\win10-x64\$($rv.Name).msix"
           Add-AppxPackage -Path deneme.msix
           $pkg = Get-AppxPackage -Name "FehimDadkKeremUzuner.TefsirHadisKtphanesi"; Write-Host "KURULDU $($pkg.PackageFullName)"
           Start-Process "shell:AppsFolder\$($pkg.PackageFamilyName)!Tefsir"
@@ -84,6 +102,16 @@ jobs:
           if (-not $veri) { $veri = Get-Item "$env:LOCALAPPDATA\CamiutTefasir\veri" -ErrorAction SilentlyContinue }
           if (-not $veri) { throw "Store kipi tanınmadı: veri klasörü yok" }
           Write-Host "VERI $($veri.FullName)"
+          # the widget provider: Windows starts it through the package's COM registration (as the widget host does)
+          $wo = [Activator]::CreateInstance([Type]::GetTypeFromCLSID([Guid]'4D608886-BC39-43FE-B960-39BF263917C5'))
+          if (-not $wo -or -not (Get-Process TefsirWidget -ErrorAction SilentlyContinue)) { throw "widget sağlayıcısı başlamadı" }
+          Write-Host "WIDGET SAGLAYICI CALISIYOR"
+          [System.Runtime.InteropServices.Marshal]::ReleaseComObject($wo) | Out-Null
+          # a widget's link while the program is open: the open copy takes it, the second one ends at once
+          Start-Process "tefsirhadis://git/namaz"; Start-Sleep 6
+          $n = @(Get-Process Tefsir -ErrorAction SilentlyContinue).Count
+          if ($n -ne 1) { throw "widget bağlantısı: $n program açık" }
+          Write-Host "BAGLANTI TAMAM"
           Add-Type -AssemblyName System.Windows.Forms, System.Drawing
           $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
           [System.Drawing.Graphics]::FromImage($bmp).CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size); $bmp.Save("$PWD\deneme-ekran.png")
