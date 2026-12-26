@@ -1,15 +1,37 @@
 {
-  "version": "6.16",
-  "date": "2026-12-24",
+  "version": "6.17",
+  "date": "2026-12-26",
   "notes": [
-    "Namaz: güneş doğmadan önce hatırlatma; sabah namazının son vakti için 10–60 dakika önce haber verir, istenirse sesli.",
-    "Telefonda Ayarlar › Namaz'daki seçim kutuları artık ekrandan taşmıyor.",
-    "Küçük düzeltmeler."
+    "Windows 11 pencere öğeleri: Günün ayeti, Günün hadisi ve Namaz vakitleri (Microsoft Store sürümü). Küçük boyutuyla kilit ekranına da eklenebilir.",
+    "Pencere öğesine tıklayınca program o ayette, hadiste ya da namaz vakitlerinde açılır.",
+    "Tefsir, sözlük ve fıkıh metinlerinde de çeviri önerebilirsiniz.",
+    "Çeviri kutuları daha hızlı açılıyor."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Kurulum.exe",
-  "sha256": "fdcb8ff89aa507d30300b24c41e0ab5859e973782a219526826705bd3d8b7731",
-  "size": 46124544,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Kurulum.exe",
+  "sha256": "7d0d6990be7c1bcab6342fdb839cfa5ec3ac8a859221324ed2170767b6041358",
+  "size": 46141952,
   "history": [
+    {
+      "version": "6.16",
+      "date": "2026-12-24",
+      "notes": [
+        "Namaz: güneş doğmadan önce hatırlatma; sabah namazının son vakti için 10–60 dakika önce haber verir, istenirse sesli.",
+        "Telefonda Ayarlar › Namaz'daki seçim kutuları artık ekrandan taşmıyor.",
+        "Küçük düzeltmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Prayer: a reminder before sunrise; it tells you 10–60 minutes before the dawn prayer's time ends, spoken if you wish.",
+          "On phones the choices in Settings › Prayer no longer run off the screen.",
+          "Small fixes."
+        ],
+        "ar": [
+          "الصلاة: تذكير قبل الشروق؛ ينبّه قبل خروج وقت صلاة الفجر بعشر دقائق إلى ستين، وبالصوت إن شئت.",
+          "على الهاتف لم تعد خيارات الإعدادات › الصلاة تتجاوز الشاشة.",
+          "إصلاحات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.15",
       "date": "2026-12-24",
@@ -3268,27 +3290,29 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.16/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "102fab1593a27ac17c6b5609533d8639b84c3069ad98b177bfa3af2582106521",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "2cee09278b84f12af2a4e04c3df740b1c31fcbc87788ae6316c856a0c5697f83",
     "size": 22091871
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Prayer: a reminder before sunrise; it tells you 10–60 minutes before the dawn prayer's time ends, spoken if you wish.",
-      "On phones the choices in Settings › Prayer no longer run off the screen.",
-      "Small fixes."
+      "Windows 11 widgets: Verse of the day, Hadith of the day and Prayer times (Microsoft Store version). Their small size can also be added to the lock screen.",
+      "Clicking a widget opens the program at that verse, hadith or the prayer times.",
+      "You can now suggest translations in the tafsir, dictionary and fiqh texts too.",
+      "Translation boxes open faster."
     ],
     "ar": [
-      "الصلاة: تذكير قبل الشروق؛ ينبّه قبل خروج وقت صلاة الفجر بعشر دقائق إلى ستين، وبالصوت إن شئت.",
-      "على الهاتف لم تعد خيارات الإعدادات › الصلاة تتجاوز الشاشة.",
-      "إصلاحات صغيرة."
+      "أدوات ويندوز 11: آية اليوم وحديث اليوم ومواقيت الصلاة (نسخة متجر مايكروسوفت). ويمكن إضافة حجمها الصغير إلى شاشة القفل أيضًا.",
+      "عند النقر على الأداة يفتح البرنامج على تلك الآية أو الحديث أو مواقيت الصلاة.",
+      "يمكنك الآن اقتراح الترجمة في نصوص التفسير والمعجم والفقه أيضًا.",
+      "صناديق الترجمة تفتح أسرع."
     ]
   }
 }
