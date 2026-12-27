@@ -1,15 +1,36 @@
 {
-  "version": "6.18",
+  "version": "6.19",
   "date": "2026-12-27",
   "notes": [
-    "Kitap ekle: EPUB dosyalarının bütün bölümleri okunuyor; bölüm adlarında Türkçe harf ya da boşluk olan kitapların yalnız bir kısmının alınması düzeltildi.",
-    "Telefonda adı uzantısız gelen EPUB ve Word dosyaları doğru tanınıyor.",
-    "Âyet altındaki «1- 2- 3-» mesele numaraları artık âyet numarası sanılmıyor."
+    "Kitap ekle: bir eserin birkaç cildini birlikte seçebilirsiniz; ciltler numaralarına göre sıralanır, sırası değiştirilebilir.",
+    "Her cildin başındaki kapak ve önsöz önceki cilde karışmıyor.",
+    "Seçili tek kitap silinince çıkan hata giderildi."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Kurulum.exe",
-  "sha256": "5473b032bc86101e805ee2ce7c0dcd1667e03fe24c4459215a4a76ee2b397c92",
-  "size": 46147072,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Kurulum.exe",
+  "sha256": "e03f920d5a07010289e6c90178e2e55a193ca1de6fd8b6f61643cffd09f08fcf",
+  "size": 46148608,
   "history": [
+    {
+      "version": "6.18",
+      "date": "2026-12-27",
+      "notes": [
+        "Kitap ekle: EPUB dosyalarının bütün bölümleri okunuyor; bölüm adlarında Türkçe harf ya da boşluk olan kitapların yalnız bir kısmının alınması düzeltildi.",
+        "Telefonda adı uzantısız gelen EPUB ve Word dosyaları doğru tanınıyor.",
+        "Âyet altındaki «1- 2- 3-» mesele numaraları artık âyet numarası sanılmıyor."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Add book: every chapter of an EPUB file is now read; books whose chapter names contain Turkish letters or spaces are no longer only partly imported.",
+          "EPUB and Word files picked on a phone without a file extension are recognized correctly.",
+          "Numbered issues under a verse («1- 2- 3-») are no longer taken for verse numbers."
+        ],
+        "ar": [
+          "إضافة كتاب: تُقرأ الآن جميع فصول ملف EPUB؛ ولم تعد الكتب التي في أسماء فصولها حروف تركية أو مسافات تُستورد ناقصة.",
+          "يُتعرَّف على ملفات EPUB وWord المختارة على الهاتف بلا امتداد تعرّفًا صحيحًا.",
+          "لم تعد أرقام المسائل تحت الآية («1- 2- 3-») تُحسب أرقامَ آيات."
+        ]
+      }
+    },
     {
       "version": "6.17",
       "date": "2026-12-26",
@@ -3313,27 +3334,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "6c94f6fc89bf72df169d9531598474bd53a18c03ac17e9621d46693660982f1a",
-    "size": 22095967
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.19/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "1278460b73f072a2897f74f3a97a44eb23969398961b3d8ad5014885b9a0ae6d",
+    "size": 22100063
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Add book: every chapter of an EPUB file is now read; books whose chapter names contain Turkish letters or spaces are no longer only partly imported.",
-      "EPUB and Word files picked on a phone without a file extension are recognized correctly.",
-      "Numbered issues under a verse («1- 2- 3-») are no longer taken for verse numbers."
+      "Add book: you can choose several volumes of a work together; they are put in order by their numbers, and the order can be changed.",
+      "The title page and preface of each volume no longer run into the previous one.",
+      "Fixed an error when deleting the only chosen book."
     ],
     "ar": [
-      "إضافة كتاب: تُقرأ الآن جميع فصول ملف EPUB؛ ولم تعد الكتب التي في أسماء فصولها حروف تركية أو مسافات تُستورد ناقصة.",
-      "يُتعرَّف على ملفات EPUB وWord المختارة على الهاتف بلا امتداد تعرّفًا صحيحًا.",
-      "لم تعد أرقام المسائل تحت الآية («1- 2- 3-») تُحسب أرقامَ آيات."
+      "إضافة كتاب: يمكنك اختيار عدة مجلدات من الكتاب معًا؛ تُرتَّب بحسب أرقامها، ويمكن تغيير ترتيبها.",
+      "لم تعد صفحة العنوان والمقدمة في كل مجلد تختلط بالمجلد السابق.",
+      "إصلاح خطأ عند حذف الكتاب الوحيد المختار."
     ]
   }
 }
