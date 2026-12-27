@@ -1,16 +1,39 @@
 {
-  "version": "6.17",
-  "date": "2026-12-26",
+  "version": "6.18",
+  "date": "2026-12-27",
   "notes": [
-    "Windows 11 pencere öğeleri: Günün ayeti, Günün hadisi ve Namaz vakitleri (Microsoft Store sürümü). Küçük boyutuyla kilit ekranına da eklenebilir.",
-    "Pencere öğesine tıklayınca program o ayette, hadiste ya da namaz vakitlerinde açılır.",
-    "Tefsir, sözlük ve fıkıh metinlerinde de çeviri önerebilirsiniz.",
-    "Çeviri kutuları daha hızlı açılıyor."
+    "Kitap ekle: EPUB dosyalarının bütün bölümleri okunuyor; bölüm adlarında Türkçe harf ya da boşluk olan kitapların yalnız bir kısmının alınması düzeltildi.",
+    "Telefonda adı uzantısız gelen EPUB ve Word dosyaları doğru tanınıyor.",
+    "Âyet altındaki «1- 2- 3-» mesele numaraları artık âyet numarası sanılmıyor."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Kurulum.exe",
-  "sha256": "7d0d6990be7c1bcab6342fdb839cfa5ec3ac8a859221324ed2170767b6041358",
-  "size": 46141952,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Kurulum.exe",
+  "sha256": "5473b032bc86101e805ee2ce7c0dcd1667e03fe24c4459215a4a76ee2b397c92",
+  "size": 46147072,
   "history": [
+    {
+      "version": "6.17",
+      "date": "2026-12-26",
+      "notes": [
+        "Windows 11 pencere öğeleri: Günün ayeti, Günün hadisi ve Namaz vakitleri (Microsoft Store sürümü). Küçük boyutuyla kilit ekranına da eklenebilir.",
+        "Pencere öğesine tıklayınca program o ayette, hadiste ya da namaz vakitlerinde açılır.",
+        "Tefsir, sözlük ve fıkıh metinlerinde de çeviri önerebilirsiniz.",
+        "Çeviri kutuları daha hızlı açılıyor."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Windows 11 widgets: Verse of the day, Hadith of the day and Prayer times (Microsoft Store version). Their small size can also be added to the lock screen.",
+          "Clicking a widget opens the program at that verse, hadith or the prayer times.",
+          "You can now suggest translations in the tafsir, dictionary and fiqh texts too.",
+          "Translation boxes open faster."
+        ],
+        "ar": [
+          "أدوات ويندوز 11: آية اليوم وحديث اليوم ومواقيت الصلاة (نسخة متجر مايكروسوفت). ويمكن إضافة حجمها الصغير إلى شاشة القفل أيضًا.",
+          "عند النقر على الأداة يفتح البرنامج على تلك الآية أو الحديث أو مواقيت الصلاة.",
+          "يمكنك الآن اقتراح الترجمة في نصوص التفسير والمعجم والفقه أيضًا.",
+          "صناديق الترجمة تفتح أسرع."
+        ]
+      }
+    },
     {
       "version": "6.16",
       "date": "2026-12-24",
@@ -3290,29 +3313,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.17/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "2cee09278b84f12af2a4e04c3df740b1c31fcbc87788ae6316c856a0c5697f83",
-    "size": 22091871
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.18/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "6c94f6fc89bf72df169d9531598474bd53a18c03ac17e9621d46693660982f1a",
+    "size": 22095967
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Windows 11 widgets: Verse of the day, Hadith of the day and Prayer times (Microsoft Store version). Their small size can also be added to the lock screen.",
-      "Clicking a widget opens the program at that verse, hadith or the prayer times.",
-      "You can now suggest translations in the tafsir, dictionary and fiqh texts too.",
-      "Translation boxes open faster."
+      "Add book: every chapter of an EPUB file is now read; books whose chapter names contain Turkish letters or spaces are no longer only partly imported.",
+      "EPUB and Word files picked on a phone without a file extension are recognized correctly.",
+      "Numbered issues under a verse («1- 2- 3-») are no longer taken for verse numbers."
     ],
     "ar": [
-      "أدوات ويندوز 11: آية اليوم وحديث اليوم ومواقيت الصلاة (نسخة متجر مايكروسوفت). ويمكن إضافة حجمها الصغير إلى شاشة القفل أيضًا.",
-      "عند النقر على الأداة يفتح البرنامج على تلك الآية أو الحديث أو مواقيت الصلاة.",
-      "يمكنك الآن اقتراح الترجمة في نصوص التفسير والمعجم والفقه أيضًا.",
-      "صناديق الترجمة تفتح أسرع."
+      "إضافة كتاب: تُقرأ الآن جميع فصول ملف EPUB؛ ولم تعد الكتب التي في أسماء فصولها حروف تركية أو مسافات تُستورد ناقصة.",
+      "يُتعرَّف على ملفات EPUB وWord المختارة على الهاتف بلا امتداد تعرّفًا صحيحًا.",
+      "لم تعد أرقام المسائل تحت الآية («1- 2- 3-») تُحسب أرقامَ آيات."
     ]
   }
 }
