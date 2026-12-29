@@ -1,14 +1,33 @@
 {
-  "version": "6.21",
+  "version": "6.22",
   "date": "2026-12-29",
   "notes": [
-    "Hadislerin Arapça metinlerinde yapılan yazım düzeltmeleri, yeni sürüm beklemeden programa gelir; senetteki râvi işaretleri korunur.",
-    "Küçük iyileştirmeler."
+    "Şemâil: senetlerde işaretsiz kalan râviler bağlandı; adlara dokununca râvinin sayfası açılır.",
+    "Şemâil'in Arapça metnindeki düzeltmeler de yeni sürüm beklemeden programa gelir.",
+    "Şemâil 3. hadisteki fazladan kelime («الْيُسْرَى») kaldırıldı."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Kurulum.exe",
-  "sha256": "af54790da005ab178be785b3fbe1818d1284c5719a70bca6fa7e69d7a6989009",
-  "size": 46204928,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Kurulum.exe",
+  "sha256": "4f0432095782cfb2f6786ccbc412a4f5b3799ce9770876fe7d91ab1f271e35d4",
+  "size": 46213632,
   "history": [
+    {
+      "version": "6.21",
+      "date": "2026-12-29",
+      "notes": [
+        "Hadislerin Arapça metinlerinde yapılan yazım düzeltmeleri, yeni sürüm beklemeden programa gelir; senetteki râvi işaretleri korunur.",
+        "Küçük iyileştirmeler."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Spelling corrections to the Arabic text of hadiths now reach the program without waiting for a new version; the narrator marks in the chain are kept.",
+          "Small improvements."
+        ],
+        "ar": [
+          "تصل تصحيحات النص العربي للأحاديث إلى البرنامج دون انتظار إصدار جديد، مع بقاء علامات الرواة في السند.",
+          "تحسينات صغيرة."
+        ]
+      }
+    },
     {
       "version": "6.20",
       "date": "2026-12-28",
@@ -3381,25 +3400,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "38fb8a560b1bcc76c5aec210a445da07d6f0d094eb2a4271cdbe5cd9ae64f388",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "8dfc8dd50b777eca5f5383cd544f2cd35babb416d54ef62bd54d6f9725369ea5",
     "size": 22124639
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Spelling corrections to the Arabic text of hadiths now reach the program without waiting for a new version; the narrator marks in the chain are kept.",
-      "Small improvements."
+      "Shamā'il: narrators left unmarked in the chains are now linked; tap a name to open the narrator's page.",
+      "Corrections to the Arabic text of the Shamā'il now reach the program without waiting for a new version.",
+      "Shamā'il hadith 3: an extra word («الْيُسْرَى») was removed."
     ],
     "ar": [
-      "تصل تصحيحات النص العربي للأحاديث إلى البرنامج دون انتظار إصدار جديد، مع بقاء علامات الرواة في السند.",
-      "تحسينات صغيرة."
+      "الشمائل: رُبط الرواة الذين بقوا بلا علامة في الأسانيد؛ المس الاسم لتفتح صفحة الراوي.",
+      "تصل تصحيحات النص العربي للشمائل إلى البرنامج دون انتظار إصدار جديد.",
+      "الشمائل، الحديث 3: حُذفت كلمة زائدة («الْيُسْرَى»)."
     ]
   }
 }
