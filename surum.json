@@ -1,17 +1,41 @@
 {
-  "version": "6.20",
-  "date": "2026-12-28",
+  "version": "6.21",
+  "date": "2026-12-29",
   "notes": [
-    "Eklediğiniz kitaplar Google Drive ile bütün cihazlarda eşitleniyor.",
-    "Kaynak göster: İSNAD, Chicago, APA, MLA, Harvard, IEEE ve Vancouver atıf sistemlerinden birini seçebilirsiniz.",
-    "Hadis kopyala: kaynak, senet, metin ya da tahrîciyle birlikte.",
-    "Namaz: ikindide kerahat vakti girince hatırlatma.",
-    "Gruplar hâlinde açıklayan kitaplarda kapsama doğru hesaplanıyor."
+    "Hadislerin Arapça metinlerinde yapılan yazım düzeltmeleri, yeni sürüm beklemeden programa gelir; senetteki râvi işaretleri korunur.",
+    "Küçük iyileştirmeler."
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Kurulum.exe",
-  "sha256": "d37371b8afdb3a6b1538fe43fb84d1605ac860b31faed26a961f8dcbcee55df9",
-  "size": 46189568,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Kurulum.exe",
+  "sha256": "af54790da005ab178be785b3fbe1818d1284c5719a70bca6fa7e69d7a6989009",
+  "size": 46204928,
   "history": [
+    {
+      "version": "6.20",
+      "date": "2026-12-28",
+      "notes": [
+        "Eklediğiniz kitaplar Google Drive ile bütün cihazlarda eşitleniyor.",
+        "Kaynak göster: İSNAD, Chicago, APA, MLA, Harvard, IEEE ve Vancouver atıf sistemlerinden birini seçebilirsiniz.",
+        "Hadis kopyala: kaynak, senet, metin ya da tahrîciyle birlikte.",
+        "Namaz: ikindide kerahat vakti girince hatırlatma.",
+        "Gruplar hâlinde açıklayan kitaplarda kapsama doğru hesaplanıyor."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Books you add are synced across your devices with Google Drive.",
+          "Cite: choose İSNAD, Chicago, APA, MLA, Harvard, IEEE or Vancouver.",
+          "Copy a hadith: its source, chain, text, or with its takhrij.",
+          "Prayer: a reminder when the afternoon's disliked time begins.",
+          "Coverage is counted correctly for books that explain verses in groups."
+        ],
+        "ar": [
+          "تتزامن الكتب التي تضيفها بين أجهزتك عبر Google Drive.",
+          "التوثيق: اختر أحد أنظمة İSNAD أو Chicago أو APA أو MLA أو Harvard أو IEEE أو Vancouver.",
+          "نسخ الحديث: المصدر أو السند أو المتن أو مع التخريج.",
+          "الصلاة: تذكير عند دخول وقت الكراهة بعد العصر.",
+          "تُحسب نسبة التغطية بدقة في الكتب التي تشرح الآيات مجموعات."
+        ]
+      }
+    },
     {
       "version": "6.19",
       "date": "2026-12-27",
@@ -3357,31 +3381,25 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.20/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "992e3448583077e14cfb19e2914f8f36be726d7e07fcff47ca3019c88ba90c77",
-    "size": 22116447
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.21/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "38fb8a560b1bcc76c5aec210a445da07d6f0d094eb2a4271cdbe5cd9ae64f388",
+    "size": 22124639
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Books you add are synced across your devices with Google Drive.",
-      "Cite: choose İSNAD, Chicago, APA, MLA, Harvard, IEEE or Vancouver.",
-      "Copy a hadith: its source, chain, text, or with its takhrij.",
-      "Prayer: a reminder when the afternoon's disliked time begins.",
-      "Coverage is counted correctly for books that explain verses in groups."
+      "Spelling corrections to the Arabic text of hadiths now reach the program without waiting for a new version; the narrator marks in the chain are kept.",
+      "Small improvements."
     ],
     "ar": [
-      "تتزامن الكتب التي تضيفها بين أجهزتك عبر Google Drive.",
-      "التوثيق: اختر أحد أنظمة İSNAD أو Chicago أو APA أو MLA أو Harvard أو IEEE أو Vancouver.",
-      "نسخ الحديث: المصدر أو السند أو المتن أو مع التخريج.",
-      "الصلاة: تذكير عند دخول وقت الكراهة بعد العصر.",
-      "تُحسب نسبة التغطية بدقة في الكتب التي تشرح الآيات مجموعات."
+      "تصل تصحيحات النص العربي للأحاديث إلى البرنامج دون انتظار إصدار جديد، مع بقاء علامات الرواة في السند.",
+      "تحسينات صغيرة."
     ]
   }
 }
