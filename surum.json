@@ -1,15 +1,38 @@
 {
-  "version": "6.22",
-  "date": "2026-12-29",
+  "version": "6.23",
+  "date": "2026-12-31",
   "notes": [
-    "Şemâil: senetlerde işaretsiz kalan râviler bağlandı; adlara dokununca râvinin sayfası açılır.",
-    "Şemâil'in Arapça metnindeki düzeltmeler de yeni sürüm beklemeden programa gelir.",
-    "Şemâil 3. hadisteki fazladan kelime («الْيُسْرَى») kaldırıldı."
+    "Hadis bölümü 28 kitap, 245.832 hadis: el-Irâkî tahrîciyle İhyâ, Taberânî'nin Mu'cemleri, Ebû Ya'lâ, Bezzâr, Şuabü'l-îmân, Hilye, İbn Ebi'd-Dünyâ, Riyâzü's-Sâlihîn, Bulûğu'l-Merâm",
+    "Mecmaʿu'z-Zevâid, İhyâ, Riyâz ve Bulûğ'da tahrîc, isnad şeceresi ve usul tahlili",
+    "Heysemî, el-Irâkî, Zeylaî ve İbn Hacer'in hükümleri ilgili rivayetlerde",
+    "Tahrîc notlarındaki kitap adları tıklanabilir",
+    "Android: Günün hadisi widget'ı"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Kurulum.exe",
-  "sha256": "4f0432095782cfb2f6786ccbc412a4f5b3799ce9770876fe7d91ab1f271e35d4",
-  "size": 46213632,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Kurulum.exe",
+  "sha256": "737f1186d6f053a746f4b7c11c07d0a5e6df09ed5e25b2b390d9d09a47dfee3f",
+  "size": 46220288,
   "history": [
+    {
+      "version": "6.22",
+      "date": "2026-12-29",
+      "notes": [
+        "Şemâil: senetlerde işaretsiz kalan râviler bağlandı; adlara dokununca râvinin sayfası açılır.",
+        "Şemâil'in Arapça metnindeki düzeltmeler de yeni sürüm beklemeden programa gelir.",
+        "Şemâil 3. hadisteki fazladan kelime («الْيُسْرَى») kaldırıldı."
+      ],
+      "notes_i18n": {
+        "en": [
+          "Shamā'il: narrators left unmarked in the chains are now linked; tap a name to open the narrator's page.",
+          "Corrections to the Arabic text of the Shamā'il now reach the program without waiting for a new version.",
+          "Shamā'il hadith 3: an extra word («الْيُسْرَى») was removed."
+        ],
+        "ar": [
+          "الشمائل: رُبط الرواة الذين بقوا بلا علامة في الأسانيد؛ المس الاسم لتفتح صفحة الراوي.",
+          "تصل تصحيحات النص العربي للشمائل إلى البرنامج دون انتظار إصدار جديد.",
+          "الشمائل، الحديث 3: حُذفت كلمة زائدة («الْيُسْرَى»)."
+        ]
+      }
+    },
     {
       "version": "6.21",
       "date": "2026-12-29",
@@ -3329,8 +3352,8 @@
       {
         "name": "Tefsir-Paket-Hadis.zip",
         "url": "https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/veri/Tefsir-Paket-Hadis.zip",
-        "sha256": "500b77093833c648c855902ad96ef8af0b98016b63a3785b3c50e0af5f68c214",
-        "size": 73001134,
+        "sha256": "cecd620934a8757c28b23ee23ea498e084b1684d3b955ce237dee69d087384ba",
+        "size": 81012274,
         "kind": "hadis"
       },
       {
@@ -3400,27 +3423,31 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.22/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "8dfc8dd50b777eca5f5383cd544f2cd35babb416d54ef62bd54d6f9725369ea5",
-    "size": 22124639
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.23/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "58211434e5ddbc2ec86b4745ab56a36195c8c7beca9500416015bd280c936ae2",
+    "size": 22137158
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Shamā'il: narrators left unmarked in the chains are now linked; tap a name to open the narrator's page.",
-      "Corrections to the Arabic text of the Shamā'il now reach the program without waiting for a new version.",
-      "Shamā'il hadith 3: an extra word («الْيُسْرَى») was removed."
+      "Hadith section: 28 books, 245,832 hadiths: the Ihya with al-Iraqi's takhrij, al-Tabarani's Mu'jams, Abu Ya'la, al-Bazzar, Shu'ab al-Iman, the Hilya, Ibn Abi al-Dunya, Riyad al-Salihin, Bulugh al-Maram",
+      "Takhrij, isnad tree and methodology analysis for Majma' al-Zawa'id, the Ihya, Riyad and Bulugh",
+      "Verdicts of al-Haythami, al-Iraqi, al-Zayla'i and Ibn Hajar on the narrations they name",
+      "Book names in takhrij notes are links",
+      "Android: Hadith of the Day widget"
     ],
     "ar": [
-      "الشمائل: رُبط الرواة الذين بقوا بلا علامة في الأسانيد؛ المس الاسم لتفتح صفحة الراوي.",
-      "تصل تصحيحات النص العربي للشمائل إلى البرنامج دون انتظار إصدار جديد.",
-      "الشمائل، الحديث 3: حُذفت كلمة زائدة («الْيُسْرَى»)."
+      "قسم الحديث: 28 كتابًا و245832 حديثًا: الإحياء بتخريج العراقي، معاجم الطبراني، مسندا أبي يعلى والبزار، شعب الإيمان، الحلية، رسائل ابن أبي الدنيا، رياض الصالحين، بلوغ المرام",
+      "التخريج وشجرة الإسناد والتحليل الحديثي لمجمع الزوائد والإحياء والرياض والبلوغ",
+      "أحكام الهيثمي والعراقي والزيلعي وابن حجر على الروايات التي ذكروها",
+      "أسماء الكتب في التخريج روابط",
+      "أندرويد: أداة حديث اليوم"
     ]
   }
 }
