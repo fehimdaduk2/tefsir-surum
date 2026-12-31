@@ -3380,8 +3380,8 @@
       {
         "name": "Tefsir-Paket-Fikih.zip",
         "url": "https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/veri/Tefsir-Paket-Fikih.zip",
-        "sha256": "982268dc792d888e2824cbb57405cd5f66952aa51fea614c9fe50de659b871c0",
-        "size": 42585295,
+        "sha256": "d84a11f1aa0befb0410dc6f0fd533e547b238b94b91b01edd79c9be9a841a24a",
+        "size": 57406301,
         "kind": "fikih"
       },
       {
@@ -3395,8 +3395,8 @@
         "name": "Tefsir-Paket-Siyer.zip",
         "kind": "siyer",
         "url": "https://raw.githubusercontent.com/fehimdaduk2/tefsir-surum/main/veri/Tefsir-Paket-Siyer.zip",
-        "sha256": "e4e8c954f737d0905b700aa1a2f5d1e9d0396337fda78fe6969315e864060309",
-        "size": 12672473
+        "sha256": "e3e58044e3309a6d9f70e414eb1549fc3c5b7c530484aa1f06519da4798990ee",
+        "size": 15089807
       },
       {
         "name": "Tefsir-Paket-Tahavi.zip",
