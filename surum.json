@@ -1,17 +1,45 @@
 {
-  "version": "6.25",
-  "date": "2026-12-31",
+  "version": "6.26",
+  "date": "2027-01-01",
   "notes": [
-    "Tefsir: matbu cilt/sayfa ve kaynak, kıraatler, benzer âyetler, vücûh, senetlerde râviler",
-    "Okuma planları: birden çok plan, Ramazan mukabelesi, bugünkü ders, Mushaf haritası, hatırlatma, Android widget'ı, grup hatmi",
-    "Biyografi: ilim silsilesi ağı, iki âlim arasındaki yol, ilim merkezleri haritası, eser kataloğu",
-    "Notlarım: aynı yer tek kartta, renk anlamları, açık işler, tekrar listesi",
-    "Seçili metni çevirme; İhyâ'da yeni hadis eşleşmeleri"
+    "Fıkıh: Türkçe soruyla dört mezhepte arama ve 182 konuluk rehber",
+    "Delil karşılaştırması, icmâ ve ittifaklar, Mecelle kaideleri haritası",
+    "Şer'î ölçüler, fıkıh dosyaları, fıkıh kitabı okuma planı, şerh ağacı",
+    "Mezhep içi görüşler renkle; fıkıh araması çok daha hızlı",
+    "Windows: yüksek ölçekli ekranlarda pencere boyutu düzeltildi",
+    "Hadis paketi güncellenince program gerçekten yeniden başlar; bir hata giderildi"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Kurulum.exe",
-  "sha256": "949f6c95cbe5daf1d55a90e2db7a6a83dcfaf45ecc539d2cdd020d06befba32d",
-  "size": 47959040,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Kurulum.exe",
+  "sha256": "1ee4b63711c0a42557bd013a1e706250adfd38bc802025a16aef65df2210249c",
+  "size": 48049152,
   "history": [
+    {
+      "version": "6.25",
+      "date": "2026-12-31",
+      "notes": [
+        "Tefsir: matbu cilt/sayfa ve kaynak, kıraatler, benzer âyetler, vücûh, senetlerde râviler",
+        "Okuma planları: birden çok plan, Ramazan mukabelesi, bugünkü ders, Mushaf haritası, hatırlatma, Android widget'ı, grup hatmi",
+        "Biyografi: ilim silsilesi ağı, iki âlim arasındaki yol, ilim merkezleri haritası, eser kataloğu",
+        "Notlarım: aynı yer tek kartta, renk anlamları, açık işler, tekrar listesi",
+        "Seçili metni çevirme; İhyâ'da yeni hadis eşleşmeleri"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Tafsir: printed volume/page and citations, readings, similar verses, wujuh, narrators in the chains",
+          "Reading plans: several plans, Ramadan muqabala, today's lesson, Mushaf map, reminders, Android widget, group khatm",
+          "Biographies: teacher–student network, the path between two scholars, map of the centres of learning, catalogue of works",
+          "My Notes: one card per place, colour meanings, open tasks, review list",
+          "Translate any selected text; new hadith links in the Ihya"
+        ],
+        "ar": [
+          "التفسير: الجزء والصفحة في المطبوع، القراءات، الآيات المتشابهة، الوجوه والنظائر، رجال الأسانيد",
+          "خطط القراءة: عدة خطط، ختمة رمضان، درس اليوم، خريطة المصحف، التذكير، أداة أندرويد، الختمة الجماعية",
+          "التراجم: شبكة الشيوخ والتلاميذ، الطريق بين عالمين، خريطة مراكز العلم، فهرس المؤلفات",
+          "ملاحظاتي: بطاقة واحدة لكل موضع، معاني الألوان، المهام المفتوحة، قائمة المراجعة",
+          "ترجمة أي نص محدد؛ تخريجات جديدة في الإحياء"
+        ]
+      }
+    },
     {
       "version": "6.24",
       "date": "2026-12-31",
@@ -3477,31 +3505,33 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.25/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "7b35da170708f58187ec8536e71777538493584f6aac163e29a382a476ce811e",
-    "size": 23820763
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "8b87f79d5f1a8c235d4feca5a053b6bfacb4bcd17690b1a1bf6cc14e46a72066",
+    "size": 23874011
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Tafsir: printed volume/page and citations, readings, similar verses, wujuh, narrators in the chains",
-      "Reading plans: several plans, Ramadan muqabala, today's lesson, Mushaf map, reminders, Android widget, group khatm",
-      "Biographies: teacher–student network, the path between two scholars, map of the centres of learning, catalogue of works",
-      "My Notes: one card per place, colour meanings, open tasks, review list",
-      "Translate any selected text; new hadith links in the Ihya"
+      "Fiqh: ask in Turkish across the four schools, plus a 182-topic guide",
+      "Evidence comparison, consensus reports, map of the Mecelle maxims",
+      "Legal measures, fiqh files, fiqh book reading plans, commentary trees",
+      "Opinions within a school highlighted; much faster fiqh search",
+      "Windows: window size fixed on high-scale displays",
+      "The app truly restarts after a hadith pack update; a bug fixed"
     ],
     "ar": [
-      "التفسير: الجزء والصفحة في المطبوع، القراءات، الآيات المتشابهة، الوجوه والنظائر، رجال الأسانيد",
-      "خطط القراءة: عدة خطط، ختمة رمضان، درس اليوم، خريطة المصحف، التذكير، أداة أندرويد، الختمة الجماعية",
-      "التراجم: شبكة الشيوخ والتلاميذ، الطريق بين عالمين، خريطة مراكز العلم، فهرس المؤلفات",
-      "ملاحظاتي: بطاقة واحدة لكل موضع، معاني الألوان، المهام المفتوحة، قائمة المراجعة",
-      "ترجمة أي نص محدد؛ تخريجات جديدة في الإحياء"
+      "الفقه: السؤال بالتركية في المذاهب الأربعة ودليل من 182 موضوعا",
+      "مقارنة الأدلة، الإجماع والاتفاق، خريطة قواعد المجلة",
+      "المقادير الشرعية، ملفات فقهية، خطة قراءة كتاب فقه، شجرة الشروح",
+      "تمييز الأقوال داخل المذهب بالألوان؛ بحث فقهي أسرع بكثير",
+      "ويندوز: إصلاح حجم النافذة على الشاشات عالية الدقة",
+      "إعادة تشغيل البرنامج فعلا بعد تحديث حزمة الحديث؛ وإصلاح خطأ"
     ]
   }
 }
