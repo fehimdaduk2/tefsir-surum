@@ -1,17 +1,44 @@
 {
-  "version": "6.27",
+  "version": "6.28",
   "date": "2027-01-01",
   "notes": [
-    "Sûre özetleri; okuma ekranında vakıf işaretleri, secde uyarısı, meal dinleme, tecvid dersi, âyet penceresi, çift sayfa",
-    "Hadis: şerhi olmayan hadiste eş rivâyetin şerhi; yeni şerhler (Delîlü'l-Fâlihîn, Sübülü's-Selâm, Feyzü'l-Kadîr, Mirkāt, Neylü'l-Evtâr); Müsned'de 7.888 şerhli hadis",
-    "Usul: İlel kitapları, âlî isnad, ziyâde; ıstılah rehberi; el-Cerh ve't-Ta'dîl",
-    "Bir cihazda silinen notlar eşitlemeyle geri gelmiyor",
-    "Hadis paketi güncellemesinde yeniden başlatma yok; telefonda hızlanma"
+    "Hadis şerhleri: Delîlü'l-Fâlihîn, Sübülü's-Selâm, el-Müfhim, Neylü'l-Evtâr, Feyzü'l-Kadîr, Mirkât; şerhi olmayan hadiste başka kitaptaki şerhine köprü",
+    "Usul: ıstılah rehberi, âlî/nâzil, ziyâde adayları, İlel kaynakları, el-Cerh ve't-ta'dîl",
+    "Usul ıstılahları ve Şer'î ölçüler sayfaları yenilendi; ölçü çevirici",
+    "Eşitlemede silinen notlar geri gelmiyor",
+    "iOS'ta hadis bölümünün açılış hatası giderildi"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Kurulum.exe",
-  "sha256": "e46697071fadac65f7f8551f7f360c06394b2bcf9a852d41f824485f4fb34018",
-  "size": 48488960,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Kurulum.exe",
+  "sha256": "bc346eb0a75c6c398953e6e8652d13824ac94100924264e64e158896b72c8842",
+  "size": 48491008,
   "history": [
+    {
+      "version": "6.27",
+      "date": "2027-01-01",
+      "notes": [
+        "Sûre özetleri; okuma ekranında vakıf işaretleri, secde uyarısı, meal dinleme, tecvid dersi, âyet penceresi, çift sayfa",
+        "Hadis: şerhi olmayan hadiste eş rivâyetin şerhi; yeni şerhler (Delîlü'l-Fâlihîn, Sübülü's-Selâm, Feyzü'l-Kadîr, Mirkāt, Neylü'l-Evtâr); Müsned'de 7.888 şerhli hadis",
+        "Usul: İlel kitapları, âlî isnad, ziyâde; ıstılah rehberi; el-Cerh ve't-Ta'dîl",
+        "Bir cihazda silinen notlar eşitlemeyle geri gelmiyor",
+        "Hadis paketi güncellemesinde yeniden başlatma yok; telefonda hızlanma"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Sûra summaries; reading screen: pause marks, sajda notice, translation while listening, tajwid lesson, verse window, two pages",
+          "Hadith: a parallel narration's commentary where none exists; new commentaries (Dalîl al-Fâlihîn, Subul al-Salâm, Fayd al-Qadîr, Mirqât, Nayl al-Awtâr); 7,888 Musnad hadiths explained",
+          "Usul: books of 'ilal, high isnad, additions; terms guide; al-Jarh wa-l-Ta'dîl",
+          "Notes deleted on one device stay deleted",
+          "No restart after a hadith pack update; faster on phones"
+        ],
+        "ar": [
+          "ملخصات السور؛ في شاشة القراءة: علامات الوقف، التنبيه على السجدة، قراءة الترجمة، درس التجويد، نافذة الآية، صفحتان",
+          "الحديث: شرح الرواية الموافقة لما لا شرح له؛ شروح جديدة (دليل الفالحين، سبل السلام، فيض القدير، المرقاة، نيل الأوطار)؛ ٧٨٨٨ حديثا من المسند بشرحها",
+          "المصطلح: كتب العلل، العلو، الزيادة؛ دليل المصطلحات؛ الجرح والتعديل",
+          "الملاحظات المحذوفة لم تعد تعود بالمزامنة",
+          "لا حاجة لإعادة التشغيل بعد تحديث حزمة الحديث؛ أسرع في الهاتف"
+        ]
+      }
+    },
     {
       "version": "6.26",
       "date": "2027-01-01",
@@ -3534,31 +3561,31 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "b09318e04ba891b2e821cc3beb05cee69c0e14110e27f0fb3c17132369ddd1a1",
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "fe15d3649c1b0ab90ac49620e172ca76f184c3c782736808ed09a65e7e2126ba",
     "size": 24111579
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Sûra summaries; reading screen: pause marks, sajda notice, translation while listening, tajwid lesson, verse window, two pages",
-      "Hadith: a parallel narration's commentary where none exists; new commentaries (Dalîl al-Fâlihîn, Subul al-Salâm, Fayd al-Qadîr, Mirqât, Nayl al-Awtâr); 7,888 Musnad hadiths explained",
-      "Usul: books of 'ilal, high isnad, additions; terms guide; al-Jarh wa-l-Ta'dîl",
-      "Notes deleted on one device stay deleted",
-      "No restart after a hadith pack update; faster on phones"
+      "Hadith commentaries: Dalil al-Falihin, Subul al-Salam, al-Mufhim, Nayl al-Awtar, Fayd al-Qadir, Mirqat; a bridge to the same hadith's commentary in another book",
+      "Usul: terms guide, high/low chains, possible additions, 'Ilal sources, al-Jarh wa al-Ta'dil",
+      "Redesigned usul terms and Islamic measures pages; measure converter",
+      "Deleted notes no longer come back after sync",
+      "Fixed the hadith section crash on iOS"
     ],
     "ar": [
-      "ملخصات السور؛ في شاشة القراءة: علامات الوقف، التنبيه على السجدة، قراءة الترجمة، درس التجويد، نافذة الآية، صفحتان",
-      "الحديث: شرح الرواية الموافقة لما لا شرح له؛ شروح جديدة (دليل الفالحين، سبل السلام، فيض القدير، المرقاة، نيل الأوطار)؛ ٧٨٨٨ حديثا من المسند بشرحها",
-      "المصطلح: كتب العلل، العلو، الزيادة؛ دليل المصطلحات؛ الجرح والتعديل",
-      "الملاحظات المحذوفة لم تعد تعود بالمزامنة",
-      "لا حاجة لإعادة التشغيل بعد تحديث حزمة الحديث؛ أسرع في الهاتف"
+      "شروح الحديث: دليل الفالحين، سبل السلام، المفهم، نيل الأوطار، فيض القدير، مرقاة المفاتيح؛ وجسر إلى شرح الحديث نفسه في كتاب آخر",
+      "المصطلح: دليل المصطلحات، العالي والنازل، الزيادات المحتملة، كتب العلل، الجرح والتعديل",
+      "تصميم جديد لصفحتي المصطلح والمقادير الشرعية مع محوّل المقادير",
+      "الملاحظات المحذوفة لا تعود بعد المزامنة",
+      "إصلاح خطأ فتح قسم الحديث على iOS"
     ]
   }
 }
