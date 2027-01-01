@@ -1,18 +1,47 @@
 {
-  "version": "6.26",
+  "version": "6.27",
   "date": "2027-01-01",
   "notes": [
-    "Fıkıh: Türkçe soruyla dört mezhepte arama ve 182 konuluk rehber",
-    "Delil karşılaştırması, icmâ ve ittifaklar, Mecelle kaideleri haritası",
-    "Şer'î ölçüler, fıkıh dosyaları, fıkıh kitabı okuma planı, şerh ağacı",
-    "Mezhep içi görüşler renkle; fıkıh araması çok daha hızlı",
-    "Windows: yüksek ölçekli ekranlarda pencere boyutu düzeltildi",
-    "Hadis paketi güncellenince program gerçekten yeniden başlar; bir hata giderildi"
+    "Sûre özetleri; okuma ekranında vakıf işaretleri, secde uyarısı, meal dinleme, tecvid dersi, âyet penceresi, çift sayfa",
+    "Hadis: şerhi olmayan hadiste eş rivâyetin şerhi; yeni şerhler (Delîlü'l-Fâlihîn, Sübülü's-Selâm, Feyzü'l-Kadîr, Mirkāt, Neylü'l-Evtâr); Müsned'de 7.888 şerhli hadis",
+    "Usul: İlel kitapları, âlî isnad, ziyâde; ıstılah rehberi; el-Cerh ve't-Ta'dîl",
+    "Bir cihazda silinen notlar eşitlemeyle geri gelmiyor",
+    "Hadis paketi güncellemesinde yeniden başlatma yok; telefonda hızlanma"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Kurulum.exe",
-  "sha256": "1ee4b63711c0a42557bd013a1e706250adfd38bc802025a16aef65df2210249c",
-  "size": 48049152,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Kurulum.exe",
+  "sha256": "e46697071fadac65f7f8551f7f360c06394b2bcf9a852d41f824485f4fb34018",
+  "size": 48488960,
   "history": [
+    {
+      "version": "6.26",
+      "date": "2027-01-01",
+      "notes": [
+        "Fıkıh: Türkçe soruyla dört mezhepte arama ve 182 konuluk rehber",
+        "Delil karşılaştırması, icmâ ve ittifaklar, Mecelle kaideleri haritası",
+        "Şer'î ölçüler, fıkıh dosyaları, fıkıh kitabı okuma planı, şerh ağacı",
+        "Mezhep içi görüşler renkle; fıkıh araması çok daha hızlı",
+        "Windows: yüksek ölçekli ekranlarda pencere boyutu düzeltildi",
+        "Hadis paketi güncellenince program gerçekten yeniden başlar; bir hata giderildi"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Fiqh: ask in Turkish across the four schools, plus a 182-topic guide",
+          "Evidence comparison, consensus reports, map of the Mecelle maxims",
+          "Legal measures, fiqh files, fiqh book reading plans, commentary trees",
+          "Opinions within a school highlighted; much faster fiqh search",
+          "Windows: window size fixed on high-scale displays",
+          "The app truly restarts after a hadith pack update; a bug fixed"
+        ],
+        "ar": [
+          "الفقه: السؤال بالتركية في المذاهب الأربعة ودليل من 182 موضوعا",
+          "مقارنة الأدلة، الإجماع والاتفاق، خريطة قواعد المجلة",
+          "المقادير الشرعية، ملفات فقهية، خطة قراءة كتاب فقه، شجرة الشروح",
+          "تمييز الأقوال داخل المذهب بالألوان؛ بحث فقهي أسرع بكثير",
+          "ويندوز: إصلاح حجم النافذة على الشاشات عالية الدقة",
+          "إعادة تشغيل البرنامج فعلا بعد تحديث حزمة الحديث؛ وإصلاح خطأ"
+        ]
+      }
+    },
     {
       "version": "6.25",
       "date": "2026-12-31",
@@ -3505,33 +3534,31 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.26/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "8b87f79d5f1a8c235d4feca5a053b6bfacb4bcd17690b1a1bf6cc14e46a72066",
-    "size": 23874011
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.27/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "b09318e04ba891b2e821cc3beb05cee69c0e14110e27f0fb3c17132369ddd1a1",
+    "size": 24111579
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Fiqh: ask in Turkish across the four schools, plus a 182-topic guide",
-      "Evidence comparison, consensus reports, map of the Mecelle maxims",
-      "Legal measures, fiqh files, fiqh book reading plans, commentary trees",
-      "Opinions within a school highlighted; much faster fiqh search",
-      "Windows: window size fixed on high-scale displays",
-      "The app truly restarts after a hadith pack update; a bug fixed"
+      "Sûra summaries; reading screen: pause marks, sajda notice, translation while listening, tajwid lesson, verse window, two pages",
+      "Hadith: a parallel narration's commentary where none exists; new commentaries (Dalîl al-Fâlihîn, Subul al-Salâm, Fayd al-Qadîr, Mirqât, Nayl al-Awtâr); 7,888 Musnad hadiths explained",
+      "Usul: books of 'ilal, high isnad, additions; terms guide; al-Jarh wa-l-Ta'dîl",
+      "Notes deleted on one device stay deleted",
+      "No restart after a hadith pack update; faster on phones"
     ],
     "ar": [
-      "الفقه: السؤال بالتركية في المذاهب الأربعة ودليل من 182 موضوعا",
-      "مقارنة الأدلة، الإجماع والاتفاق، خريطة قواعد المجلة",
-      "المقادير الشرعية، ملفات فقهية، خطة قراءة كتاب فقه، شجرة الشروح",
-      "تمييز الأقوال داخل المذهب بالألوان؛ بحث فقهي أسرع بكثير",
-      "ويندوز: إصلاح حجم النافذة على الشاشات عالية الدقة",
-      "إعادة تشغيل البرنامج فعلا بعد تحديث حزمة الحديث؛ وإصلاح خطأ"
+      "ملخصات السور؛ في شاشة القراءة: علامات الوقف، التنبيه على السجدة، قراءة الترجمة، درس التجويد، نافذة الآية، صفحتان",
+      "الحديث: شرح الرواية الموافقة لما لا شرح له؛ شروح جديدة (دليل الفالحين، سبل السلام، فيض القدير، المرقاة، نيل الأوطار)؛ ٧٨٨٨ حديثا من المسند بشرحها",
+      "المصطلح: كتب العلل، العلو، الزيادة؛ دليل المصطلحات؛ الجرح والتعديل",
+      "الملاحظات المحذوفة لم تعد تعود بالمزامنة",
+      "لا حاجة لإعادة التشغيل بعد تحديث حزمة الحديث؛ أسرع في الهاتف"
     ]
   }
 }
