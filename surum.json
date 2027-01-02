@@ -1,17 +1,42 @@
 {
-  "version": "6.28",
-  "date": "2027-01-01",
+  "version": "6.29",
+  "date": "2027-01-02",
   "notes": [
-    "Hadis şerhleri: Delîlü'l-Fâlihîn, Sübülü's-Selâm, el-Müfhim, Neylü'l-Evtâr, Feyzü'l-Kadîr, Mirkât; şerhi olmayan hadiste başka kitaptaki şerhine köprü",
-    "Usul: ıstılah rehberi, âlî/nâzil, ziyâde adayları, İlel kaynakları, el-Cerh ve't-ta'dîl",
-    "Usul ıstılahları ve Şer'î ölçüler sayfaları yenilendi; ölçü çevirici",
-    "Eşitlemede silinen notlar geri gelmiyor",
-    "iOS'ta hadis bölümünün açılış hatası giderildi"
+    "Sözlükte seçilen metin de çevrilebiliyor",
+    "Çeviri bağlantısı aksarsa kendiliğinden yeniden deneniyor; uzun metinler parça parça çevriliyor",
+    "Çeviri kutusunda «Yeniden dene» düğmesi"
   ],
-  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Kurulum.exe",
-  "sha256": "bc346eb0a75c6c398953e6e8652d13824ac94100924264e64e158896b72c8842",
-  "size": 48491008,
+  "kurulum": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Kurulum.exe",
+  "sha256": "5113770bb64959e9b493d857b9c1e2433d3e7e72ddc189e6d5cd46c4d2ddac1c",
+  "size": 48496128,
   "history": [
+    {
+      "version": "6.28",
+      "date": "2027-01-01",
+      "notes": [
+        "Hadis şerhleri: Delîlü'l-Fâlihîn, Sübülü's-Selâm, el-Müfhim, Neylü'l-Evtâr, Feyzü'l-Kadîr, Mirkât; şerhi olmayan hadiste başka kitaptaki şerhine köprü",
+        "Usul: ıstılah rehberi, âlî/nâzil, ziyâde adayları, İlel kaynakları, el-Cerh ve't-ta'dîl",
+        "Usul ıstılahları ve Şer'î ölçüler sayfaları yenilendi; ölçü çevirici",
+        "Eşitlemede silinen notlar geri gelmiyor",
+        "iOS'ta hadis bölümünün açılış hatası giderildi"
+      ],
+      "notes_i18n": {
+        "en": [
+          "Hadith commentaries: Dalil al-Falihin, Subul al-Salam, al-Mufhim, Nayl al-Awtar, Fayd al-Qadir, Mirqat; a bridge to the same hadith's commentary in another book",
+          "Usul: terms guide, high/low chains, possible additions, 'Ilal sources, al-Jarh wa al-Ta'dil",
+          "Redesigned usul terms and Islamic measures pages; measure converter",
+          "Deleted notes no longer come back after sync",
+          "Fixed the hadith section crash on iOS"
+        ],
+        "ar": [
+          "شروح الحديث: دليل الفالحين، سبل السلام، المفهم، نيل الأوطار، فيض القدير، مرقاة المفاتيح؛ وجسر إلى شرح الحديث نفسه في كتاب آخر",
+          "المصطلح: دليل المصطلحات، العالي والنازل، الزيادات المحتملة، كتب العلل، الجرح والتعديل",
+          "تصميم جديد لصفحتي المصطلح والمقادير الشرعية مع محوّل المقادير",
+          "الملاحظات المحذوفة لا تعود بعد المزامنة",
+          "إصلاح خطأ فتح قسم الحديث على iOS"
+        ]
+      }
+    },
     {
       "version": "6.27",
       "date": "2027-01-01",
@@ -3561,31 +3586,27 @@
     }
   ],
   "diger": {
-    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
-    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
-    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
-    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Android.apk"
+    "darwin-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Tefsir-Hadis-macOS-arm64.zip",
+    "darwin-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Tefsir-Hadis-macOS-amd64.zip",
+    "linux-amd64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Tefsir-Hadis-Linux-amd64.tar.gz",
+    "android-arm64": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Tefsir-Hadis-Android.apk"
   },
   "apk": {
-    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.28/Guncelleme-Tefsir-Hadis-Android.apk",
-    "sha256": "fe15d3649c1b0ab90ac49620e172ca76f184c3c782736808ed09a65e7e2126ba",
-    "size": 24111579
+    "url": "https://github.com/fehimdaduk2/tefsir-surum/releases/download/v6.29/Guncelleme-Tefsir-Hadis-Android.apk",
+    "sha256": "3517f0ae5d755df226f4b72c1f576c3121b0f9c1293ba8b879f3724495d412bc",
+    "size": 24115675
   },
   "destek": "",
   "notes_i18n": {
     "en": [
-      "Hadith commentaries: Dalil al-Falihin, Subul al-Salam, al-Mufhim, Nayl al-Awtar, Fayd al-Qadir, Mirqat; a bridge to the same hadith's commentary in another book",
-      "Usul: terms guide, high/low chains, possible additions, 'Ilal sources, al-Jarh wa al-Ta'dil",
-      "Redesigned usul terms and Islamic measures pages; measure converter",
-      "Deleted notes no longer come back after sync",
-      "Fixed the hadith section crash on iOS"
+      "Text selected in the dictionary can now be translated",
+      "Translation retries on its own when the connection drops; long texts are translated in parts",
+      "A «Try again» button in the translation box"
     ],
     "ar": [
-      "شروح الحديث: دليل الفالحين، سبل السلام، المفهم، نيل الأوطار، فيض القدير، مرقاة المفاتيح؛ وجسر إلى شرح الحديث نفسه في كتاب آخر",
-      "المصطلح: دليل المصطلحات، العالي والنازل، الزيادات المحتملة، كتب العلل، الجرح والتعديل",
-      "تصميم جديد لصفحتي المصطلح والمقادير الشرعية مع محوّل المقادير",
-      "الملاحظات المحذوفة لا تعود بعد المزامنة",
-      "إصلاح خطأ فتح قسم الحديث على iOS"
+      "يمكن الآن ترجمة النص المحدد في المعجم",
+      "تعاد محاولة الترجمة تلقائيا عند انقطاع الاتصال، وتترجم النصوص الطويلة على أجزاء",
+      "زر «أعد المحاولة» في نافذة الترجمة"
     ]
   }
 }
